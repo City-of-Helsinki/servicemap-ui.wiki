@@ -25,9 +25,10 @@ Accessibility requirements are based on European directive [EN 301 549 ](https:/
 * Make sure user can't leave modal element with tab or arrow keys.
 * Have close button that closes the modal and returns user to previous position
 ### Links
-* Links are elements that take the user to either new page or completely different part of the current site.
+* Links are elements that take the user to either new page or completely different part of the current page.
 * If element is not a link element it should have a role="link" to pass the information to screen readers
 * Link should describe what it does. (example "from here" -> "Buy tickets from here")
+* Avoid multiple subsequent links to same page
 ### Icons
 * If element contains only icon it should have a aria-label to describe the action
 ### Images
