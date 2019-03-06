@@ -31,6 +31,8 @@ Accessibility requirements are based on European directive [EN 301 549 ](https:/
 * If element contains only icon it should have a aria-label to describe the action
 ### Images
 * Image should contain descriptive alt text or be hidden from screen readers
+### Search results
+* Links with heading text which is read first for fast browsing capabilities and small description text for further information if required
 
 ## Useful tricks
 * Using transparent outline on focus elements shows focus indicator on windows high contrast mode without changing visually anything in normal page
