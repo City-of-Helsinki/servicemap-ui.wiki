@@ -2,6 +2,8 @@
 Accessibility requirements are based on European directive [EN 301 549 ](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/01.01.02_60/en_301549v010102p.pdf), which uses [WCAG 2.1](https://www.w3.org/TR/WCAG21/) (Web Content Accessibility Guidelines) as basis for web accessibility.
 
 ## Useful links
+[https://vm.fi/saavutettavuusdirektiivi](https://vm.fi/saavutettavuusdirektiivi)
+
 [https://webaim.org/techniques/keyboard/](https://webaim.org/techniques/keyboard/)
 
 [https://www.w3.org/TR/WCAG20-TECHS/](https://www.w3.org/TR/WCAG20-TECHS/)
