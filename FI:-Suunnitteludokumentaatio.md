@@ -37,3 +37,7 @@ Palvelukartta on tiedonhakupalvelu. Palvelukartan kehittämisessä ei suosita yh
 ## Palvelukartta mukautuu sinun tarpeisiisi.
 
 Palvelukartalle voi kertoa aisti- ja liikkumisrajoitteista, jolloin Palvelukartta korostaa juuri näille rajoitteille merkityksellistä esteettömyystietoa.
+
+# Verrokkikartat maailmalta
+
+``Tähän verrokkikarttoja, niiden vahvuuksia ja heikkouksia``
