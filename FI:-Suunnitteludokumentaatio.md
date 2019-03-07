@@ -2,7 +2,7 @@
 
 Palvelukartasta löydät Pääkaupunkiseudun palvelujen tiedot. 
 
-Palvelukartta on ikkuna kaupunkien avoimiin tietolähteisiin eli niinsanottuun *PTR-perheeseen*.
+Palvelukartta on ikkuna kaupunkien avoimiin tietolähteisiin eli niin sanottuun *TPR-perheeseen*.
 
 # Periaatteet
 
@@ -18,7 +18,11 @@ Palvelukartan käyttöliittymässä huomioidaan jokaisessa vaiheessa:
 - ruudun osan zoomaaminen
 - suurikontrastinen käyttöliittymä
 
-Palvelukartassa käytetään selkeää kieltä. Palvelukarttaa voi käyttää kokonaan suomeksi, ruotsiksi tai englanniksi.
+Palvelukartassa käytetään selkeää kieltä. Palvelukarttaa voi käyttää suomeksi, ruotsiksi ja englanniksi.
+
+## Palvelukartasta löydät tietoa kaikista palveluista.
+
+Palvelukartta on tiedonhakupalvelu. Palvelukartan kehittämisessä ei suosita yhtäkään yksittäistä käyttötarkoitusta, vaan tehdään tiedon etsimisestä ja omaksumisesta helppoa kaikissa tilanteissa.
 
 ## Palvelukartta on arvokas myös ilman karttaa.
 
@@ -29,10 +33,6 @@ Palveluihin liittyvä tieto esitetään ensisijaisesti tekstinä. Navigointi sov
 Palvelukarttaa voi käyttää tietokoneen selaimessa kaikenkokoisilla näytöillä, sekä kaikilla iOS- ja Android-puhelimilla.
 
 Palvelukartan käyttö ei vaadi käyttäjätunnusta tai kirjautumista. 
-
-## Palvelukartasta löydät tietoa kaikista palveluista.
-
-Palvelukartta on tiedonhakupalvelu. Palvelukartan kehittämisessä ei suosita yhtäkään yksittäistä käyttötarkoitusta, vaan tehdään tiedon etsimisestä ja omaksumisesta helppoa kaikissa tilanteissa.
 
 ## Palvelukartta mukautuu sinun tarpeisiisi.
 
