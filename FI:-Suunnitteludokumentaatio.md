@@ -38,11 +38,11 @@ Palvelukartan käyttö ei vaadi käyttäjätunnusta tai kirjautumista.
 
 Palvelukartalle voi kertoa aisti- ja liikkumisrajoitteista, jolloin Palvelukartta korostaa juuri näille rajoitteille merkityksellistä esteettömyystietoa.
 
-## Palvelukartasta löytyy käyttäjälle merkityksellistätietoa
+## Palvelukartasta löytyy käyttäjälle merkityksellistä tietoa
 
 > Käyttäjää ei kiinnosta viemärinkansien ja mittauspoijujen sijainnit, ellei hän ole erityisesti tullut niitä etsimään. 
 
-# Löydettävyys
+# Käytön edistäminen
 
 Uskomme, että kun kaupunkilaiset tietävät
 1. että Palvelukartta on olemassa (markkinointi, hakukoneoptimointi, jakaminen),
@@ -50,6 +50,22 @@ Uskomme, että kun kaupunkilaiset tietävät
 1. että Palvelukartasta löytää helposti etsimänsä (saavutettavuus, helppokäyttöisyys),
 
 he valitsevat käyttävät Palvelukarttaa.
+
+# Jatkuvuus
+
+Palvelukartassa hyödynnetään tunnettuja teknologioita ja suunnittelumalleja, jotta uusien kehittäjien ja suunnittelijoiden mukaan ottaminen on mahdollisimman helppoa.
+
+Palvelukartan dokumentaatio on kaikille avointa.
+
+# Käyttötapaukset
+
+## Palvelun käyttäminen
+
+Esim. kirjastossa asiointi pyörätuolissa, 
+
+``Tarve palvelun käyttämiselle herää -> Käyttäjä saapuu Palvelukarttaan -> Käyttäjä etsii tietoa palveluista ja toimipisteistä -> Käyttäjä vertailee toimipisteitä -> Käyttäjä siirtyy Palvelukartan ulkopuolelle käyttämään etsimäänsä palvelua
+
+## 
 
 # Verrokkikartat maailmalta
 
