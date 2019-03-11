@@ -1,6 +1,6 @@
 # Tarkoitus
 
-Palvelukartasta löydät Pääkaupunkiseudun palvelujen tiedot. 
+> Palvelukartta tarjoaa esteettömyystietoa Pääkaupunkiseudun palveluista, saavutettavasti.
 
 Palvelukartta on ikkuna kaupunkien avoimiin tietolähteisiin eli niin sanottuun *TPR-perheeseen*.
 
@@ -38,6 +38,16 @@ Palvelukartan käyttö ei vaadi käyttäjätunnusta tai kirjautumista.
 
 Palvelukartalle voi kertoa aisti- ja liikkumisrajoitteista, jolloin Palvelukartta korostaa juuri näille rajoitteille merkityksellistä esteettömyystietoa.
 
+# Löydettävyys
+
+Uskomme, että kun kaupunkilaiset tietävät
+1. että Palvelukartta on olemassa (markkinointi, hakukoneoptimointi, jakaminen),
+1. mitä Palvelukartasta löytyy (tiedon laatu ja kattavuus, uudet tietolähteet), ja
+1. että Palvelukartasta löytää helposti etsimänsä (saavutettavuus, helppokäyttöisyys),
+
+he valitsevat käyttävät Palvelukarttaa.
+
 # Verrokkikartat maailmalta
 
 ``Tähän verrokkikarttoja, niiden vahvuuksia ja heikkouksia``
+
