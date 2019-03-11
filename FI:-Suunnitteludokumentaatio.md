@@ -61,9 +61,9 @@ Palvelukartan dokumentaatio on kaikille avointa.
 
 ## Palvelun käyttäminen
 
-Esim. kirjastossa asiointi pyörätuolissa, 
+Esim. kirjastossa asiointi pyörätuolissa, oman asuinalueen ulkoliikuntapaikkojen etsiminen
 
-``Tarve palvelun käyttämiselle herää -> Käyttäjä saapuu Palvelukarttaan -> Käyttäjä etsii tietoa palveluista ja toimipisteistä -> Käyttäjä vertailee toimipisteitä -> Käyttäjä siirtyy Palvelukartan ulkopuolelle käyttämään etsimäänsä palvelua
+``Tarve palvelun käyttämiselle herää -> Käyttäjä saapuu Palvelukarttaan -> Käyttäjä etsii tietoa palveluista ja toimipisteistä -> Käyttäjä vertailee toimipisteitä -> Käyttäjä siirtyy Palvelukartan ulkopuolelle käyttämään etsimäänsä palvelua``
 
 ## 
 
