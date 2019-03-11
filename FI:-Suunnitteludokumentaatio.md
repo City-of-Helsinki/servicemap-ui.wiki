@@ -38,6 +38,10 @@ Palvelukartan käyttö ei vaadi käyttäjätunnusta tai kirjautumista.
 
 Palvelukartalle voi kertoa aisti- ja liikkumisrajoitteista, jolloin Palvelukartta korostaa juuri näille rajoitteille merkityksellistä esteettömyystietoa.
 
+## Palvelukartasta löytyy käyttäjälle merkityksellistätietoa
+
+> Käyttäjää ei kiinnosta viemärinkansien ja mittauspoijujen sijainnit, ellei hän ole erityisesti tullut niitä etsimään. 
+
 # Löydettävyys
 
 Uskomme, että kun kaupunkilaiset tietävät
