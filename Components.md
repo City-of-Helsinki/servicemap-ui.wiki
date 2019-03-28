@@ -1,4 +1,24 @@
 # SearchBar
-* Props
-* *  onSubmit - function(event, inputValue) - Function run on search submit
-* * placeholder - string - Text for input placeholder
+## Props
+* onSubmit - function(event, inputValue) - Function run on search submit
+* placeholder - string - Text for input placeholder
+
+# Lists
+## ResultList
+Result list is a list container that uses MUIList and renders search results. Result list has a title text and result count as header. Title text and result is read as a single line with screen reader.
+### Props
+* data - array<object> - Array of data objects for rendering list items
+* listId - string - Unique id name for keeping list item id's unique for each list. Used for aria-labelledby
+* onItemClick - function(event, data) - Function which is run on list item click and receives event and data object for current item.
+* title - string - Title text that is shown with result count
+### Used component
+* **ResultItem**
+
+# List items
+## ResultItem
+ResultItem is a component that renders unit data to ResultList. ResultItem takes unit object as parameter and presents title, distance, type, and accessibility information to user.
+### Props
+* data - object - Data object for item.
+* icon - component - Icon component for rendering icon
+* listId - string - Identifier string given by list to differentiate list id's from each other
+* onClick - function - OnClick event for list item
