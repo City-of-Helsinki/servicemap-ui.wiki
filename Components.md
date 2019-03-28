@@ -18,7 +18,7 @@ Result list is a list container that uses MUIList and renders search results. Re
 ## ResultItem
 ResultItem is a component that renders unit data to ResultList. ResultItem takes unit object as parameter and presents title, distance, type, and accessibility information to user. 
 ### Accessibility
-For screen readers this item is read as a link(`<a>`-element). All elements within ResultItem are read by screen reader within the title heading element.
+For screen readers this item is read as a link(`<a>`-element). All elements within ResultItem are read by screen reader within the title heading element. Screen reader is meant to ignore divider elements from list count.
 ### Props
 * data - object - Data object for item.
 * icon - component - Icon component for rendering icon
