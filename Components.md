@@ -1,6 +1,6 @@
 # SearchBar
 ## Props
-* onSubmit - function(event, inputValue) - Function run on search submit
+* onSubmit - function(event, inputValue) - Function that is run on search submit with current input value as second argument
 * placeholder - string - Text for input placeholder
 
 # Lists
