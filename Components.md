@@ -3,11 +3,12 @@ Basic content wrapper with margin and padding from theme spacing units.
 ## Props
 * paper - boolean (default `false`)  - Set true if wrapper component should use MUIPaper component 
 * title - string (default `null`) - Title text for content if required
-* titleComponent - string (default `h3`) - Component for title Typography component should use  one of the following (`h1`,`h2`,`h3`,`h4`,`h5`,`h6`) 
+* titleComponent - string (default `h3`) - Component for title MUITypography component should use  one of the following (`h1`,`h2`,`h3`,`h4`,`h5`,`h6`)
+
 # SearchBar
 ## Props
-* onSubmit - function(event, inputValue) - Function that is run on search submit with current input value as second argument
-* placeholder - string - Text for input placeholder
+* onSubmit - function(event, inputValue) - `required` - Callback function that is run on search submit with current input value as second argument
+* placeholder - string - `required` - Text for input placeholder
 
 # Lists
 ## ResultList
