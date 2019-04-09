@@ -7,6 +7,7 @@ Basic content wrapper with margin and padding from theme spacing units.
 
 # SearchBar
 ## Props
+* hideBackButton - boolean - default `false` - Option to remove back button
 * onSubmit - function(event, inputValue) - `required` - Callback function that is run on search submit with current input value as second argument
 * placeholder - string - `required` - Text for input placeholder
 
