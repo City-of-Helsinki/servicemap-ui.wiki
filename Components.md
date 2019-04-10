@@ -7,13 +7,13 @@ Basic content wrapper with margin and padding from theme spacing units.
 
 # SearchBar
 ## Props
+* backButtonTarget - string - default null - If set changes back button to take people to target location rather than back in history.
 * hideBackButton - boolean - default `false` - Option to remove back button
 * onSubmit - function(event, inputValue) - `required` - Callback function that is run on search submit with current input value as second argument
 * placeholder - string - `required` - Text for input placeholder
 
 # TitleBar
 ## Props
-* target - string - default null - If set changes back button to take people to target location rather than back in history.
 * title - string - `required` - Text for title bar
 * titleComponent - string - default `h3` - Prop for title MUITypography component should use  one of the following (`h1`,`h2`,`h3`,`h4`,`h5`,`h6`)
 
