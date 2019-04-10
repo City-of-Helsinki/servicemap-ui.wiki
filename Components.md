@@ -13,6 +13,7 @@ Basic content wrapper with margin and padding from theme spacing units.
 
 # TitleBar
 ## Props
+* target - string - default null - If set changes back button to take people to target location rather than back in history.
 * title - string - `required` - Text for title bar
 * titleComponent - string - default `h3` - Prop for title MUITypography component should use  one of the following (`h1`,`h2`,`h3`,`h4`,`h5`,`h6`)
 
