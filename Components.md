@@ -51,3 +51,14 @@ Basic list item used to create simple single line text or link element.
 * handleItemClick - function - Function for onclick event
 * role - string - Accessiblity role for this item element
 * divider - bool - Should this element use divider below itself
+
+## ServiceItem
+ServiceItem is a component that represents a service. It is a list item that takes the user to service page on click. ServiceItem uses **SimpleListItem** to create the base component for itself.
+### Props
+* service - object - Service object received from backend API
+
+## UnitItem
+UnitItem is a component that represents a unit to user. It is a list item that takes the user to unit page and displays relative data such as name, distance and accessibility information of the unit. UnitItem uses **ResultItem** to create the base component for itself.
+### Props
+* unit - object - Unit object received from backend API
+* onClick - function - OnClick event for the item that replaces the base functionality of moving user to detail page.
