@@ -34,7 +34,20 @@ ResultItem is a component that renders unit data to ResultList. ResultItem takes
 ### Accessibility
 For screen readers this item is read as a link(`<a>`-element). All elements within ResultItem are read by screen reader within the title heading element. Screen reader is meant to ignore divider elements from list count.
 ### Props
-* data - object - Data object for item.
+* bottomRightText - string - Text for bottom right corner of list item
 * icon - component - Icon component for rendering icon
-* listId - string - Identifier string given by list to differentiate list id's from each other
 * onClick - function - OnClick event for list item
+* subtitle - string - Text for subtitle element under title
+* title - string - Text for title element
+
+## SimpleListItem
+Basic list item used to create simple single line text or link element.
+### Props
+* button - bool - If element is supposed to be button
+* component - string - What component MUIListItem is supposed to be
+* icon - component - Icon component for rendering icon
+* link - bool - Tells if this element should be shown as link text to user
+* text - string - Main text for this item
+* handleItemClick - function - Function for onclick event
+* role - string - Accessiblity role for this item element
+* divider - bool - Should this element use divider below itself
