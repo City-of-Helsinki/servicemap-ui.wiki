@@ -18,17 +18,15 @@ Basic content wrapper with margin and padding from theme spacing units.
 * titleComponent - string - default `h3` - Prop for title MUITypography component should use  one of the following (`h1`,`h2`,`h3`,`h4`,`h5`,`h6`)
 
 # Lists
+
 ## ResultList
 Result list is a list container that uses MUIList and renders search results. Result list has a title text and result count as header. Title text and result is read as a single line with screen reader.
 ### Props
-* data - array<object> - Array of data objects for rendering list items
-* listId - string - Unique id name for keeping list item id's unique for each list. Used for aria-labelledby
-* onItemClick - function(event, data) - Function which is run on list item click and receives event and data object for current item.
+* data - array<object> - Array of data objects for rendering list of units and services
 * title - string - Title text that is shown with result count
-### Used component
-* **ResultItem**
 
 # List items
+
 ## ResultItem
 ResultItem is a component that renders unit data to ResultList. ResultItem takes unit object as parameter and presents title, distance, type, and accessibility information to user. 
 ### Accessibility
