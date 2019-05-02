@@ -42,7 +42,6 @@ For screen readers this item is read as a link(`<a>`-element). ResultItem combin
 Basic list item used to create simple single line text or link element.
 ### Props
 * button - bool - If element is supposed to be button
-* component - string - What component MUIListItem is supposed to be
 * icon - component - Icon component for rendering icon
 * link - bool - Tells if this element should be shown as link text to user
 * text - string - Main text for this item
