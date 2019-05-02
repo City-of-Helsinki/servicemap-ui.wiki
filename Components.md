@@ -1,7 +1,9 @@
 # Container
 Basic content wrapper with margin and padding from theme spacing units.
 ## Props
-* paper - boolean - default `false`  - Set true if wrapper component should use MUIPaper component 
+* margin - boolean - default `false` - Set true for margin (Setting paper option to `true` will also add margin)
+* paper - boolean - default `false`  - Set true if wrapper component should use MUIPaper component
+* text - boolean - default `false` - Set true for text content stylings (text-align: left)
 * title - string - default `null` - Title text for content if required
 * titleComponent - string - default `h3` - Prop for title MUITypography component should use  one of the following (`h1`,`h2`,`h3`,`h4`,`h5`,`h6`)
 
