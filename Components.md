@@ -9,7 +9,7 @@ Basic content wrapper with margin and padding from theme spacing units.
 
 # SearchBar
 ## Props
-* backButtonTarget - string - default null - If set changes back button to take people to target location rather than back in history.
+* backButtonEvent - function - default null - If set run this callback function on back button click rather than going back in history.
 * hideBackButton - boolean - default `false` - Option to remove back button
 * onSubmit - function(event, inputValue) - `required` - Callback function that is run on search submit with current input value as second argument
 * placeholder - string - `required` - Text for input placeholder
