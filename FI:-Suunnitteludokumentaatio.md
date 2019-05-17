@@ -86,7 +86,7 @@ Esim. kirjastossa asiointi pyörätuolissa, oman asuinalueen ulkoliikuntapaikkoj
 # Haku
 
 * Haku ei anna nyt olennaisinta hakutulosta kärkeen. Esim. kun etsii "Kiasma" tulee ensin Kiasma-kirjasto. 
-    * Tarkat osumat kärkeen
+    * Sanatarkat osumat kärkeen
     * Analytiikkaa suosituimpien kohteiden nostamiseen kärkeen?
 * Ennustava haku helpottaisi hakemisen tarkentamista. 
 * Synonyymeilla hakeminen, esim. terveyskeskus ei toimi hakusanana ollenkaan.
