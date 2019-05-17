@@ -71,3 +71,22 @@ Esim. kirjastossa asiointi pyörätuolissa, oman asuinalueen ulkoliikuntapaikkoj
 
 ``Tähän verrokkikarttoja, niiden vahvuuksia ja heikkouksia``
 
+# Palautetta, johon ei vielä ole reagoitu
+
+* Kuulokarttojen näyttäminen toimipisteen tiedoissa, esim. linkki ulkoiseen palveluun (Kuulokartta = kartta sisätiloista, joissa näkee missä induktiosilmukka toimii parhaiten)
+* Lähellä olevat pysäkkitiedot pitäisi näkyä käyttäjälle toimipisteen valinnan jälkeen.
+* Hakutuloksen toimipiste-listauksessa ei jokaisen toimipisteen nimen alla tarvitse toistaa toimipiste-termiä? 
+* Toimipisteen aukioloajat eivät välttämättä kata kaikkia tarjolla olevat palveluja kuten kirjaston digitukea -> mistä löytää tämän tiedon?
+* 
+
+# Tunnetut valinnat
+
+* Toimipisteen puhelinnumero on linkki (ei voi kopioida tai selailla ruudunlukijalla) vs. toimipisteen puhelinnumero on tekstiä (ei voi soittaa yhdellä klikkauksella) 
+
+# Haku
+
+* Haku ei anna nyt olennaisinta hakutulosta kärkeen. Esim. kun etsii "Kiasma" tulee ensin Kiasma-kirjasto. 
+    * Tarkat osumat kärkeen
+    * Analytiikkaa suosituimpien kohteiden nostamiseen kärkeen?
+* Ennustava haku helpottaisi hakemisen tarkentamista. 
+* Synonyymeilla hakeminen, esim. terveyskeskus ei toimi hakusanana ollenkaan.
