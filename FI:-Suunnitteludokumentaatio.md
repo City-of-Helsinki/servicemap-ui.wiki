@@ -82,6 +82,7 @@ Esim. kirjastossa asiointi pyörätuolissa, oman asuinalueen ulkoliikuntapaikkoj
 # Tunnetut valinnat
 
 * Toimipisteen puhelinnumero on linkki (ei voi kopioida tai selailla ruudunlukijalla) vs. toimipisteen puhelinnumero on tekstiä (ei voi soittaa yhdellä klikkauksella) 
+* Ei näytetä palveluita, joilla on 0 toimipistettä siitäkin huolimatta että se herättää kysymyksiä onko kyseisiä palveluita ikinä olemassa. (21.5.2019 viikkopalaveri)
 
 # Haku
 
