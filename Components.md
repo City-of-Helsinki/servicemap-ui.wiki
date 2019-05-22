@@ -60,3 +60,11 @@ UnitItem is a component that represents a unit to user. It is a list item that t
 ### Props
 * unit - object - Unit object received from backend API
 * onClick - function - OnClick event for the item that replaces the base functionality of moving user to detail page.
+
+# Navigator
+Navigator is a helper component made to solve problem with react-router history not having proper middleware to handle redirection on history events. Navigator set's reference to itself into redux as navigator. You can access it by connecting component to redux store.
+## Functions
+* generatePath - (target, data) - Accepts target (string) parameter that is equivalent to a key in paths config and data parameter related to view and specified in paths config.
+* goBack - () - Goes back in browser history if breadcrumb has entries otherwise redirect to home. Breadcrumb is emptied on page load
+* push - (target, data) - Push current location in history. Target can either be location object used by react router's history or a string representing a key in path config. Data parameter is related to view and specified in paths config
+* replace - (target, data) - Replace current location in history. Target can either be location object used by react router's history or a string representing a key in path config. Data parameter is related to view and specified in paths config 
