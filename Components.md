@@ -34,6 +34,7 @@ ResultItem is a component that renders unit data to ResultList. ResultItem takes
 #### Accessibility
 For screen readers this item is read as a link(`<a>`-element). ResultItem combines all the texts and presents them to screen reader using single srOnly element for screen reader. Visually, all 4 text element are separate and hidden from screen reader. Screen reader is meant to ignore divider elements from list count.
 #### Props
+* bottomRightColor - string - CSS color for bottom right text
 * bottomRightText - string - Text for bottom right corner of list item
 * icon - component - Icon component for rendering icon
 * onClick - function - OnClick event for list item
