@@ -1,47 +1,48 @@
-# Container
+# General
+## Container
 Basic content wrapper with margin and padding from theme spacing units.
-## Props
+### Props
 * margin - boolean - default `false` - Set true for margin (Setting paper option to `true` will also add margin)
 * paper - boolean - default `false`  - Set true if wrapper component should use MUIPaper component
 * text - boolean - default `false` - Set true for text content stylings (text-align: left)
 * title - string - default `null` - Title text for content if required
 * titleComponent - string - default `h3` - Prop for title MUITypography component should use  one of the following (`h1`,`h2`,`h3`,`h4`,`h5`,`h6`)
 
-# SearchBar
-## Props
+## SearchBar
+### Props
 * backButtonEvent - function(event) - default `null` - If set run this callback function on back button click rather than going back in history.
 * hideBackButton - boolean - default `false` - Option to remove back button
 * placeholder - string - `required` - Text for input placeholder
 
-# TitleBar
-## Props
+## TitleBar
+### Props
 * title - string - `required` - Text for title bar
 * titleComponent - string - default `h3` - Prop for title MUITypography component should use  one of the following (`h1`,`h2`,`h3`,`h4`,`h5`,`h6`)
 
-# Lists
+## Lists
 
-## ResultList
+### ResultList
 Result list is a list container that uses MUIList and renders search results. Result list has a title text and result count as header. Title text and result is read as a single line with screen reader.
 ### Props
 * data - array<object> - Array of data objects for rendering list of units and services
 * title - string - Title text that is shown with result count
 
-# List items
+## List items
 
-## ResultItem
+### ResultItem
 ResultItem is a component that renders unit data to ResultList. ResultItem takes unit object as parameter and presents title, distance, type, and accessibility information to user. 
-### Accessibility
+#### Accessibility
 For screen readers this item is read as a link(`<a>`-element). ResultItem combines all the texts and presents them to screen reader using single srOnly element for screen reader. Visually, all 4 text element are separate and hidden from screen reader. Screen reader is meant to ignore divider elements from list count.
-### Props
+#### Props
 * bottomRightText - string - Text for bottom right corner of list item
 * icon - component - Icon component for rendering icon
 * onClick - function - OnClick event for list item
 * subtitle - string - Text for subtitle element under title
 * title - string - Text for title element
 
-## SimpleListItem
+### SimpleListItem
 Basic list item used to create simple single line text or link element.
-### Props
+#### Props
 * button - bool - If element is supposed to be button
 * icon - component - Icon component for rendering icon
 * link - bool - Tells if this element should be shown as link text to user
@@ -50,20 +51,22 @@ Basic list item used to create simple single line text or link element.
 * role - string - Accessiblity role for this item element
 * divider - bool - Should this element use divider below itself
 
-## ServiceItem
+### ServiceItem
 ServiceItem is a component that represents a service. It is a list item that takes the user to service page on click. ServiceItem uses **SimpleListItem** to create the base component for itself.
-### Props
+#### Props
 * service - object - Service object received from backend API
 
-## UnitItem
+### UnitItem
 UnitItem is a component that represents a unit to user. It is a list item that takes the user to unit page and displays relative data such as name, distance and accessibility information of the unit. UnitItem uses **ResultItem** to create the base component for itself.
-### Props
+#### Props
 * unit - object - Unit object received from backend API
 * onClick - function - OnClick event for the item that replaces the base functionality of moving user to detail page.
 
-# Navigator
+# Utility
+
+## Navigator
 Navigator is a helper component made to solve problem with react-router history not having proper middleware to handle redirection on history events. Navigator sets reference to itself into redux as navigator. You can access it by connecting your component to redux and accessing navigator in store.
-## Functions
+### Functions
 * generatePath - (target, data) - Accepts target (string) parameter that is equivalent to a key in paths config and data parameter related to view and specified in paths config.
 * goBack - () - Goes back in browser history if breadcrumb has entries otherwise redirect to home. Breadcrumb is emptied on page load
 * push - (target, data) - Push current location in history. Target can either be location object used by react router's history or a string representing a key in path config. Data parameter is related to view and specified in paths config
