@@ -19,6 +19,12 @@ Basic content wrapper with margin and padding from theme spacing units.
 * title - string - `required` - Text for title bar
 * titleComponent - string - default `h3` - Prop for title MUITypography component should use  one of the following (`h1`,`h2`,`h3`,`h4`,`h5`,`h6`)
 
+## Icons
+### UnitIcon
+UnitIcon is an icon components that handles retrieval of right icon based on given unit and current accessibility settings. Icons come in 3 colors: default, shortcomings, and noInfo.
+#### Props
+* unit - object - Unit data object for figuring out color based on accessibility shortcomings
+
 ## Lists
 
 ### ResultList
