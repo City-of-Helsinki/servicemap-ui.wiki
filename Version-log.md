@@ -2,6 +2,7 @@
 
 ## develop
 - Prevent unit items' distance from being rendered as 0
+- Fix address tooltip not showing address text
 
 ## v1.0.5
 - Fix handling of street address municipalities in different languages.
