@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+
+## v1.0.6
 - Prevent unit items' distance from being rendered as 0
 - Fix address tooltip not showing address text
 
