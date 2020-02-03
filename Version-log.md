@@ -1,17 +1,19 @@
-develop
+# Version log
+
+## develop
 - 
 
-v1.0.5
+## v1.0.5
 - Fix handling of street address municipalities in different languages.
 
-v1.0.4
+## v1.0.4
 - Some critical fixes to street address handling functionality.
 
-v1.0.3
+## v1.0.3
 - Some critical fixes to education district handling in the address view.
 
-v1.0.2
+## v1.0.2
 - Added website analytics using Matomo.
 
-v1.0.1
+## v1.0.1
 - New servicemap UI
