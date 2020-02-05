@@ -2,6 +2,12 @@
 
 ## develop
 
+## v1.0.7
+- Add high res and swedish map tile options
+- Fix address popup not showing text
+- Fix address popup breaking address view for addresses with letter with number
+- Fix IE issue with broken script
+
 ## v1.0.6
 - Prevent unit items' distance from being rendered as 0
 - Fix address tooltip not showing address text
