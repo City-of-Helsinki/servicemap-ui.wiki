@@ -2,6 +2,8 @@
 
 ## develop
 
+## v1.0.8
+- Added unit web-links to unit page
 ## v1.0.7
 - Add high res and swedish map tile options
 - Fix address popup not showing text
