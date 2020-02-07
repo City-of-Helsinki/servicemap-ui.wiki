@@ -1,6 +1,6 @@
 # Design decisions
 ## Settings
-- We decided to remove Close-button from settings snackbar because people assumed it closed whole settings window rather than snackbar itself. Also we decided that this wouldn't cause problems since user at this point would be leaving settings or if they decide to change settings snackbar would dissapear.
+We decided to remove Close-button from settings snackbar because people assumed it closed whole settings window rather than snackbar itself. Also we decided that this wouldn't cause problems since user at this point would be leaving settings or if they decide to change settings snackbar would dissapear.
 ## Unit
 Unit page sticky elements should have only tabs-element. This because on devices with smaller heights usable area get too small. 07.02.2020
 ### Unit - Services and Events
