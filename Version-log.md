@@ -2,6 +2,11 @@
 
 ## develop
 
+## v1.0.9
+- Fix IE polyfill problem breaking page
+- New bbox parameter feature to focus map to given bbox parameters
+- Fix accessibility issues with search view settings info
+
 ## v1.0.8
 - Added unit web-links to unit page
 ## v1.0.7
