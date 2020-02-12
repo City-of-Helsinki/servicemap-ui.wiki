@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- Fix to division view to show units
 
 ## v1.0.9
 - Fix IE polyfill problem breaking page
