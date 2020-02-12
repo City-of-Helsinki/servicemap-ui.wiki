@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+
+## v1.0.10
 - Fix to division view to show units
 - Fix issue with singular accessibility sentence not showing
 - Improved user experience in settings view
