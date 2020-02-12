@@ -3,7 +3,7 @@
 ## develop
 - Fix to division view to show units
 - Fix issue with singular accessibility sentence not showing
-- Improved user experience with setting view snackbar
+- Improved user experience in settings view
 
 ## v1.0.9
 - Fix IE polyfill problem breaking page
