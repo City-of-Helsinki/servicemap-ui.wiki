@@ -2,6 +2,7 @@
 
 ## develop
 - Fix to division view to show units
+- Fix issue with singular accessibility sentence not showing
 
 ## v1.0.9
 - Fix IE polyfill problem breaking page
