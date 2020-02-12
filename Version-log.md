@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+- New contrast markers
+- Adjustments to unit markers and clusters.
 
 ## v1.0.10
 - Fix to division view to show units
