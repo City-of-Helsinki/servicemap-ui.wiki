@@ -7,6 +7,8 @@
 - Accessibility: added new keyboard focus styles with better contrast
 - Accessibility: added new more accessible disabled style to front page buttons
 - Improved front page button icons and hover styles
+- Change address district marker based on theme
+
 ## v1.0.11
 - Fix issue with undefined name breaking unit view
 - New contrast markers
