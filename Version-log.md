@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+## v1.0.11
+- Fix issue with undefined name breaking unit view
 - New contrast markers
 - Adjustments to unit markers and clusters.
 
