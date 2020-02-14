@@ -8,6 +8,7 @@
 - Accessibility: added new more accessible disabled style to front page buttons
 - Improved front page button icons and hover styles
 - Change address district marker based on theme
+- Change unit view sticky elements to include only tabs
 
 ## v1.0.11
 - Fix issue with undefined name breaking unit view
