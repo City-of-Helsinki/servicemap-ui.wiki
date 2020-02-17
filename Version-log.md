@@ -3,6 +3,16 @@
 ## develop
 
 ## v1.0.13
+- Accessibility: settings page is now dialog
+- Accessibility: added lang parameters to change language buttons
+- Accessibility: removed wrong heading numbers from settings bar
+- Accessibility: added new keyboard focus styles with better contrast
+- Accessibility: added new more accessible disabled style to front page buttons
+- Improved front page button icons and hover styles
+- Change address district marker based on theme
+- Change unit view sticky elements to include only tabs
+- Fix url handling in legacy redirector and fix API url configuration
+- Change order of tabs in address view
 
 ## v1.0.11
 - Fix issue with undefined name breaking unit view
