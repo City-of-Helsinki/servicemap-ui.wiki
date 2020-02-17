@@ -1,14 +1,8 @@
 # Version log
 
 ## develop
-- Accessibility: settings page is now dialog
-- Accessibility: added lang parameters to change language buttons
-- Accessibility: removed wrong heading numbers from settings bar
-- Accessibility: added new keyboard focus styles with better contrast
-- Accessibility: added new more accessible disabled style to front page buttons
-- Improved front page button icons and hover styles
-- Change address district marker based on theme
-- Change unit view sticky elements to include only tabs
+
+## v1.0.13
 
 ## v1.0.11
 - Fix issue with undefined name breaking unit view
