@@ -3,6 +3,7 @@
 ## develop
 - Opening settings page from search view settings link will now put focus correctly on top of settings dialog. Closing settings will put focus back to the link.
 - Settings page is now visually on top of sidebar instead of replacing sidebar content
+- Improve Tab-element focus indicator
 
 ## v1.0.13
 - Accessibility: settings page is now dialog
