@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- Server side sentry error handling
 
 ## v1.0.14 (pre-release)
 - Opening settings page from search view settings link will now put focus correctly on top of settings dialog. Closing settings will put focus back to the link.
