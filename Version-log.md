@@ -5,6 +5,7 @@
 - Version text to info view
 - Improve focus indicator contrast in service tree view and back buttons
 - Fix screen reader losing focus in settings view cancel and save buttons
+- Fix server-side-rendering not rendering correct title
 
 ## v1.0.15
 - Server side sentry error handling
