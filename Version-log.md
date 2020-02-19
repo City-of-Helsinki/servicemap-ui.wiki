@@ -2,6 +2,9 @@
 
 ## develop
 - Log sentry initialization
+- Version text to info view
+- Improve focus indicator contrast in service tree view and back buttons
+- Fix screen reader losing focus in settings view cancel and save buttons
 
 ## v1.0.15
 - Server side sentry error handling
