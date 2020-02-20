@@ -1,11 +1,16 @@
 # Version log
 
 ## develop
-- Log sentry initialization
-- Version text to info view
-- Improve focus indicator contrast in service tree view and back buttons
-- Fix screen reader losing focus in settings view cancel and save buttons
-- Fix server-side-rendering not rendering correct title
+- Fix missing contact info on unit page
+
+## v1.0.16 (Pre-release)
+- Fix focus loss on settings confirmation click
+- Add correct focus contrast to top area buttons
+- Add correct focus to title bar back button
+- Prevent minimization on server side
+- Add version text to info page
+- Add some logs detailing configured sentry setup
+- Add missing html title
 
 ## v1.0.15
 - Server side sentry error handling
