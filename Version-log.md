@@ -12,7 +12,7 @@
 - Add some logs detailing configured sentry setup
 - Add missing html title
 - Fix missing contact info on unit page
-- Update accessibility info
+- Update accessibility statement
 
 ## v1.0.15
 - Server side sentry error handling
