@@ -1,7 +1,8 @@
 # Version log
 
 ## develop
-
+- Fix embed search view redirect
+- Change embed markers to open servicemap on new tab
 
 ## v1.0.16
 - Fix focus loss on settings confirmation click
