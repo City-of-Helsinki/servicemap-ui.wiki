@@ -1,7 +1,7 @@
 # Version log
 
 ## develop
-- Fix missing contact info on unit page
+
 
 ## v1.0.16 (Pre-release)
 - Fix focus loss on settings confirmation click
@@ -11,6 +11,8 @@
 - Add version text to info page
 - Add some logs detailing configured sentry setup
 - Add missing html title
+- Fix missing contact info on unit page
+- Update accessibility info
 
 ## v1.0.15
 - Server side sentry error handling
