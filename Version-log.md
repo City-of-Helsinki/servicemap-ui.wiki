@@ -3,7 +3,7 @@
 ## develop
 
 
-## v1.0.16 (Pre-release)
+## v1.0.16
 - Fix focus loss on settings confirmation click
 - Add correct focus contrast to top area buttons
 - Add correct focus to title bar back button
