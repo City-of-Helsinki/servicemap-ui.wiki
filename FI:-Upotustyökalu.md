@@ -1,14 +1,11 @@
----
-title: Palvelukartan upotusohjeet
-layout: post
----
+# Palvelukartan upotusohjeet
 
 Palvelukartan yksittäisiä näkymiä voi upottaa osaksi mitä tahansa
 verkkosivua.
 
 # Upotustyökalu
 
-Yksittäiset upotukset on helpointa tehdä Palvelukartan upotustyökalun
+Toistaiseksi upotustyökalu löytyy vain vanhasta palvelukartasta. Yksittäiset upotukset on helpointa tehdä vanhan Palvelukartan upotustyökalun
 avulla. Kun kartta on haluamassasi näkymässä, klikkaa kartan oikeassa
 alakulmassa olevaa nappia jossa on upotuskoodin kaltainen kuvake
 </>. Pääset esikatselemaan, miltä äskeisen näkymän upotettu versio
@@ -16,10 +13,10 @@ näyttäisi. Voit myös säätää upotuksen kokoa ja muita
 asetuksia. Lopuksi voit kopioida sivun alalaidassa olevan upotuskoodin
 osaksi haluamaasi sivua.
 
-Pääkaupunkiseudun palvelukartta on osoitteessa
-[http://palvelukartta.hel.fi](http://palvelukartta.hel.fi). Ruotsinkielinen
-versio palvelukartasta löytyy osoitteesta [http://servicekarta.hel.fi](http://servicekarta.hel.fi) ja
-englanninkielinen osoitteesta [http://servicemap.hel.fi](http://servicemap.hel.fi).
+Pääkaupunkiseudun palvelukartan vanhan versio on osoitteessa
+[http://palvelukartta-vanha.hel.fi](http://palvelukartta-vanha.hel.fi). Ruotsinkielinen
+versio palvelukartasta löytyy osoitteesta [http://palvelukartta-vanha.hel.fi/?lang=sv](http://palvelukartta-vanha.hel.fi/?lang=sv) ja
+englanninkielinen osoitteesta [http://palvelukartta-vanha.hel.fi/?lang=en](http://palvelukartta-vanha.hel.fi/?lang=en).
 
 # Upotusnäkymien osoitteet
 
@@ -31,11 +28,11 @@ upotuskoodista.
 
 ## Upotuksen kieli
 
-Upotuksen kieli määräytyy sen osoitteen subdomainin mukaan, kuten
+Upotuksen kieli määräytyy sen osoitteen kieliparametrin mukaan, kuten
 itse palvelukartallakin. Suomenkieliset upotusosoitteet alkavat siis
- `http://palvelukartta.hel.fi/embed/`, ruotsinkieliset
- `http://servicekarta.hel.fi/embed/` ja englanninkieliset
- `http://servicemap.hel.fi/embed/`
+ `http://palvelukartta.hel.fi/fi/embed/`, ruotsinkieliset
+ `http://palvelukartta.hel.fi/sv/embed/` ja englanninkieliset
+ `http://palvelukartta.hel.fi/en/embed/`
 
 ## Yleiset parametrit
 
@@ -92,23 +89,23 @@ käyttöliittymässä tai upotustyökalussa.
 
 ### Yksittäinen toimipiste
 
-    http://palvelukartta.hel.fi/embed/unit/:id
+    http://palvelukartta.hel.fi/fi/embed/unit/:id
 
 `:id` on toimipisteen tunnus.
 
 ### Toimipisteet, jotka tarjoavat tiettyjä palveluita
 
-    http://palvelukartta.hel.fi/embed/unit?service=:id
+    http://palvelukartta.hel.fi/fi/embed/unit?service=:id
 
 `:id` on palvelun tunnus.
 
 ### Kaupunginosan toimipisteet
 
-    http://palvelukartta.hel.fi/embed/division/:municipality/:id
+    http://palvelukartta.hel.fi/fi/embed/division/:municipality/:id
 
 tai
 
-    http://palvelukartta.hel.fi/embed/division?ocd_id=:ocd_ids
+    http://palvelukartta.hel.fi/fi/embed/division?ocd_id=:ocd_ids
 
 `:municipality` voi tällä hetkellä olla vain `helsinki`.
 `:id` on muotoa `kaupunginosa:KAUPUNGINOSAN_NIMI`. Jälkimmäinen
@@ -117,13 +114,13 @@ muoto tukee pilkulla eroteltuna useaa kaupunginosaa, esimerkiksi
 
 ### Tekstihaku
 
-    http://palvelukartta.hel.fi/embed/search?q=:hakutermi
+    http://palvelukartta.hel.fi/fi/embed/search?q=:hakutermi
 
 `:hakutermi` on vapaatekstihaun parametri.
 
 ### Katuosoite
 
-    http://palvelukartta.hel.fi/address/:municipality/:street/:number
+    http://palvelukartta.hel.fi/fi/embed/address/:municipality/:street/:number
 
 `:municipality` on kunta, `:street` kadunnimi ja `:number` osoitteen
 numero-osa.
