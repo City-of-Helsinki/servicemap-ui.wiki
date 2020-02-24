@@ -1,7 +1,5 @@
-## React
-### Libraries
-#### react-intl
-[React Intl](https://github.com/yahoo/react-intl) for internationalization (i18n). Intl was chosen for it's capabilities of localizing date objects and changing them to relative format. Compared to i18next this provided us with a translation and localization library in one package. i18next would have required us to implement a time formatting library and required functionality.
+
+
 
 ## Leaflet
 Leaflet was chosen for it's simplicity and maintainability for what it's meant for. OpenLayers was also considered but since servicemap doesn't require complex drawing tools, Leaflet was chosen for it's easier usability.
@@ -27,3 +25,8 @@ Material UI was chosen for this project for it's great accessibility features. C
 * Themes for building unified stylings and easy high contrast mode
 ### Links
 * [MaterialUI](https://material-ui.com/)
+
+## Other integral libraries
+#### react-intl
+[React Intl](https://github.com/yahoo/react-intl) for internationalization (i18n). Intl was chosen for it's capabilities of localizing date objects and changing them to relative format. Compared to i18next this provided us with a translation and localization library in one package. i18next would have required us to implement a time formatting library and required functionality.
+### [Sentry](https://sentry.io/welcome/) for error logging (currently only server side)
