@@ -10,8 +10,13 @@ Accessibility requirements are based on European directive [EN 301 549 ](https:/
 
 [https://www.powermapper.com/tests/screen-readers/aria/](https://www.powermapper.com/tests/screen-readers/aria/)
 
+## Contrast
+Must make sure elements, texts and interactive properties like hover and focus have proper contrast. 
+You can read more [here](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-contrast.html).
+
+Tool for checking contrast [https://webaim.org/resources/contrastchecker/](https://webaim.org/resources/contrastchecker/)
 ## Screen readers
-* Screen reader focus has been on NVDA
+* Screen reader focus has been on NVDA and VoiceOver
 
 ## Elements
 ### Headings
@@ -35,9 +40,11 @@ Accessibility requirements are based on European directive [EN 301 549 ](https:/
 * If element contains only icon it should have a aria-label to describe the action
 ### Images
 * Image should contain descriptive alt text or be hidden from screen readers
-### Search results
+### Search results (list elements)
 * Links with heading text which is read first for fast browsing capabilities
 * Small description text for further information if required
+* For long lists use pagination for easier browsing. Long lists don't work well for screen reader users since they have to browse through everything when moving back and forth. Pagination helps this by reducing "visible" result size and allowing user to easily jump through content by just choosing page.
 
 ## Useful tricks
-* Using transparent outline on focus elements shows focus indicator on windows high contrast mode without changing visually anything in normal page
+* Using transparent outline on focus elements shows focus indicator on windows high contrast mode without changing visually anything in normal view
+* Good trick for custom modal dialogs is having and element that loops focus back to start automatically in onFocus event
