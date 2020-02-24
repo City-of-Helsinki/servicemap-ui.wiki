@@ -2,7 +2,7 @@
 
 
 ## Leaflet
-Leaflet was chosen for it's simplicity and maintainability for what it's meant for. OpenLayers was also considered but since servicemap doesn't require complex drawing tools, Leaflet was chosen for it's easier usability.
+Leaflet was chosen for it's simplicity and maintainability for what it's meant for. OpenLayers was also considered but since servicemap doesn't require complex drawing tools, Leaflet was chosen for it's easier usability. Using combination of pure leaflet and react-leaflet because react-leaflet couldn't handle marker clustering
 
 ### Considered options
 * OpenLayers was considered but deemed unnecessary for this project because of it's complexity wasn't required
