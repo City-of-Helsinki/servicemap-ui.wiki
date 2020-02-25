@@ -7,8 +7,7 @@ verkkosivua.
 
 Toistaiseksi upotustyökalu löytyy vain vanhasta palvelukartasta. Yksittäiset upotukset on helpointa tehdä vanhan Palvelukartan upotustyökalun
 avulla. Kun kartta on haluamassasi näkymässä, klikkaa kartan oikeassa
-alakulmassa olevaa nappia jossa on upotuskoodin kaltainen kuvake
-</>. Pääset esikatselemaan, miltä äskeisen näkymän upotettu versio
+alakulmassa olevaa nappia jossa on upotuskoodin kaltainen kuvake. Pääset esikatselemaan, miltä äskeisen näkymän upotettu versio
 näyttäisi. Voit myös säätää upotuksen kokoa ja muita
 asetuksia. Lopuksi voit kopioida sivun alalaidassa olevan upotuskoodin
 osaksi haluamaasi sivua.
@@ -17,6 +16,8 @@ Pääkaupunkiseudun palvelukartan vanhan versio on osoitteessa
 [http://palvelukartta-vanha.hel.fi](http://palvelukartta-vanha.hel.fi). Ruotsinkielinen
 versio palvelukartasta löytyy osoitteesta [http://palvelukartta-vanha.hel.fi/?lang=sv](http://palvelukartta-vanha.hel.fi/?lang=sv) ja
 englanninkielinen osoitteesta [http://palvelukartta-vanha.hel.fi/?lang=en](http://palvelukartta-vanha.hel.fi/?lang=en).
+
+Upotuslinkistä pitää vain muistaa vaihtaa `palvelukartta-vanha.hel.fi` uuteen osoitteeseen `palvelukartta.hel.fi/:kieli` jossa :kieli on `fi`, `en` tai `sv`
 
 # Upotusnäkymien osoitteet
 
@@ -95,7 +96,7 @@ käyttöliittymässä tai upotustyökalussa.
 
 ### Toimipisteet, jotka tarjoavat tiettyjä palveluita
 
-    http://palvelukartta.hel.fi/fi/embed/unit?service=:id
+    http://palvelukartta.hel.fi/fi/embed/service/:id
 
 `:id` on palvelun tunnus.
 
