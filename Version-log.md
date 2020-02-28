@@ -5,6 +5,7 @@
 - Improve tab element focus contrast
 - Fix feedback page dark theme styles and improved form accessibility
 - Improve tab element attributes to follow WCAG standard
+- Remove keyboard focus from all map markers
 - Fix mobile version accessibility
 - Improve expanded suggestions page accessibility
 - Improve user location accuracy
