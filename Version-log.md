@@ -2,7 +2,7 @@
 
 ## develop
 - Improved keyboard map interaction
-
+- Improved tab element focus contrast
 ## v1.0.18
 - Hide route data if location doesn't exist
 
