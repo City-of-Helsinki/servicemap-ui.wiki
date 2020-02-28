@@ -1,10 +1,13 @@
 # Version log
 
 ## develop
-- Improved keyboard map interaction
-- Improved tab element focus contrast
-- Fixed feedback page dark theme styles and improved form accessibility
+- Improve keyboard map interaction
+- Improve tab element focus contrast
+- Fix feedback page dark theme styles and improved form accessibility
 - Improve tab element attributes to follow WCAG standard
+- Fix mobile version accessibility
+- Improve expanded suggestions page accessibility
+- Improve user location accuracy
 
 ## v1.0.18
 - Hide route data if location doesn't exist
