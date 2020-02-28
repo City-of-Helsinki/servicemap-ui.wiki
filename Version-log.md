@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- Improved keyboard map interaction
 
 ## v1.0.18
 - Hide route data if location doesn't exist
