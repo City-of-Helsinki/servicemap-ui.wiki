@@ -4,6 +4,7 @@
 - Improved keyboard map interaction
 - Improved tab element focus contrast
 - Fixed feedback page dark theme styles and improved form accessibility
+- Improve tab element attributes to follow WCAG standard
 
 ## v1.0.18
 - Hide route data if location doesn't exist
