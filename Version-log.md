@@ -1,8 +1,16 @@
 # Version log
 
 ## develop
-- Fix embed search view redirect
-- Change embed markers to open servicemap on new tab
+
+## v1.0.18
+- Hide route data if location doesn't exist
+
+## v1.0.17
+- Maintain embed on search redirect
+- Link open functionality to markers and logo
+- Prevent markercluster zoom functionality on embed view
+- Do not bundle external node_modules dependencies in webpack for the node server
+- Fix unit marker click on embed view with single unit
 
 ## v1.0.16
 - Fix focus loss on settings confirmation click
