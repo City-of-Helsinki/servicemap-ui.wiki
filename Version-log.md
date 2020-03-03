@@ -1,6 +1,10 @@
 # Version log
 
 ## develop
+- New sub pages for unit view for handling unit events and reservations listing
+- Changes to unit events and reservation fetching and redux structure
+
+## v1.0.19
 - Improve keyboard map interaction
 - Improve tab element focus contrast
 - Fix feedback page dark theme styles and improved form accessibility
