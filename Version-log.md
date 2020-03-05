@@ -4,6 +4,7 @@
 - New sub pages for unit view for handling unit events and reservations listing
 - Changes to unit events and reservation fetching and redux structure
 - New components: PaginatedList, ReservationItem, EventItem
+- New coordinate parameters for service view for customized user location
 
 ## v1.0.19
 - Improve keyboard map interaction
