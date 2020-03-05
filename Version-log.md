@@ -5,7 +5,7 @@
 - Changes to unit events and reservation fetching and redux structure
 - New components: PaginatedList, ReservationItem, EventItem
 - New coordinate parameters for service view for customized user location
-- Update swedish translations
+- Update Swedish translations
 
 ## v1.0.19
 - Improve keyboard map interaction
