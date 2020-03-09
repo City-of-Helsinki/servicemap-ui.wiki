@@ -1,7 +1,8 @@
 # Version log
-- Refactored distance calculations
 
 ## develop
+- Refactored distance calculations
+
 ## v.1.0.20
 - New sub pages for unit view for handling unit events and reservations listing
 - Changes to unit events and reservation fetching and redux structure
