@@ -2,6 +2,7 @@
 
 ## develop
 - Refactored distance calculations
+- Update service view stylings
 
 ## v.1.0.21
 - New suggestions APi endpoint
