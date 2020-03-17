@@ -100,6 +100,14 @@ käyttöliittymässä tai upotustyökalussa.
 
 `:id` on palvelun tunnus.
 
+Vaihtoehtoisia parametreja palvelusivulle.
+
+|  Parametri | Oletusarvo | Kuvaus |
+|------------|-------------|----------|
+| `lat`      |             | Lat ja lon tiedot keskittää kartan kyseisen koordinaattiin ja zoomaa lähitasolle. latitude tieto tarvitaan longitude tiedon kanssa |
+| `lon`      |             | Lat ja lon tiedot keskittää kartan kyseisen koordinaattiin ja zoomaa lähitasolle. longitude tieto tarvitaan latitude tiedon kanssa |
+| `hide_marker` | `false` |  hide_marker `true` tieto piilottaa oletusarvoisen punaisen karttamerkin |
+
 ### Kaupunginosan toimipisteet
 
     http://palvelukartta.hel.fi/fi/embed/division/:municipality/:id
