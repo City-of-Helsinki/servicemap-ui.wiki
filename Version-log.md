@@ -4,6 +4,7 @@
 - Refactored distance calculations
 - Update service view stylings
 - New cluster hover popups and added extra info to marker tooltips
+- Update transit stop info styles
 
 ## v.1.0.21
 - New suggestions APi endpoint
