@@ -1,6 +1,6 @@
 # Version log
 
-## develop
+## v.1.0.22
 - Refactored distance calculations
 - Update service view stylings
 - New cluster hover popups and added extra info to marker tooltips
