@@ -1,5 +1,8 @@
 # Version log
 
+## develop
+- Fix LocalStorageUtility bug crashing app
+
 ## v.1.0.22
 - Refactored distance calculations
 - Update service view stylings
