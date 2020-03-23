@@ -2,6 +2,7 @@
 
 ## develop
 - Fix LocalStorageUtility bug crashing app
+- Fix issue where service redirect fetch error breaks search
 
 ## v.1.0.22
 - Refactored distance calculations
