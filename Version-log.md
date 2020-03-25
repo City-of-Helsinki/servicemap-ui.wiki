@@ -5,6 +5,7 @@
 - Fix issue where service redirect fetch error breaks embed fetching
 - Refactoring folder structure
 - Remove feedback button from non-municipal units
+- Add alert box to display important messages to users
 
 ## v.1.0.22
 - Refactored distance calculations
