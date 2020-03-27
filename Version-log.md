@@ -3,6 +3,9 @@
 ## develop
 
 ## v.1.0.23
+- Fix missing contract type id error
+
+## v.1.0.23
 - Fix LocalStorageUtility bug crashing app
 - Fix issue where service redirect fetch error breaks embed fetching
 - Refactoring folder structure
