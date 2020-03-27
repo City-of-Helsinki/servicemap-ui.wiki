@@ -2,7 +2,7 @@
 
 ## develop
 
-## v.1.0.23
+## v.1.0.24
 - Fix missing contract type id error
 
 ## v.1.0.23
