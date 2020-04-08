@@ -69,15 +69,6 @@ UnitItem is a component that represents a unit to user. It is a list item that t
 * unit - object - Unit object received from backend API
 * onClick - function - OnClick event for the item that replaces the base functionality of moving user to detail page.
 
-# Utility
-
-## Navigator
-Navigator is a helper component made to solve problem with react-router history not having proper middleware to handle redirection on history events. Navigator sets reference to itself into redux as navigator. You can access it by connecting your component to redux and accessing navigator in store.
-### Functions
-* generatePath - (target, data) - Accepts target (string) parameter that is equivalent to a key in paths config and data parameter related to view and specified in paths config.
-* goBack - () - Goes back in browser history if breadcrumb has entries otherwise redirect to home. Breadcrumb is emptied on page load
-* push - (target, data) - Push current location in history. Target can either be location object used by react router's history or a string representing a key in path config. Data parameter is related to view and specified in paths config
-* replace - (target, data) - Replace current location in history. Target can either be location object used by react router's history or a string representing a key in path config. Data parameter is related to view and specified in paths config 
 
 ## ServiceMapButton
 ServiceMapButton is a basic button component that utilizes MUIButtonBase component as it's template. 
@@ -92,7 +83,7 @@ Accepted props are
 | className |  null | string | Class string passed to root component  |  
 | small | false  | boolean | If small is set to true component inserts stylings for small button  |  
 | color  | default  | primary, secondary, default | Allows change of button theme color based on theme |
-| icon  | null |  |  Icon element for button |
+| icon  | null | react element |  Icon element for button |
 | messageID  | null | string | React intl message id for getting translated text |
 | onClick  | null | function | Click event |
 | margin  | false | boolean |  |
@@ -107,3 +98,13 @@ Reserved props are
   intl,
 ```
 Rest of the arguments are passed to MUIButtonBase component directly.
+
+# Utility
+
+## Navigator
+Navigator is a helper component made to solve problem with react-router history not having proper middleware to handle redirection on history events. Navigator sets reference to itself into redux as navigator. You can access it by connecting your component to redux and accessing navigator in store.
+### Functions
+* generatePath - (target, data) - Accepts target (string) parameter that is equivalent to a key in paths config and data parameter related to view and specified in paths config.
+* goBack - () - Goes back in browser history if breadcrumb has entries otherwise redirect to home. Breadcrumb is emptied on page load
+* push - (target, data) - Push current location in history. Target can either be location object used by react router's history or a string representing a key in path config. Data parameter is related to view and specified in paths config
+* replace - (target, data) - Replace current location in history. Target can either be location object used by react router's history or a string representing a key in path config. Data parameter is related to view and specified in paths config 
