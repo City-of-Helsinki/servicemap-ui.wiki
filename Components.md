@@ -86,8 +86,8 @@ Accepted props are
 | icon  | null | react element |  Icon element for button |
 | messageID  | null | string | React intl message id for getting translated text |
 | onClick  | null | function | Click event |
-| margin  | false | boolean |  |
-| srText  | null | string |  |
+| margin  | false | boolean | Adds margins for button element if set true |
+| srText  | null | string | Aria label text for screen readers |
 | style  | null | object | JSS style object for ButtonBase component |
 | role  | link | link, button | Role for button element |
 
