@@ -78,3 +78,32 @@ Navigator is a helper component made to solve problem with react-router history 
 * goBack - () - Goes back in browser history if breadcrumb has entries otherwise redirect to home. Breadcrumb is emptied on page load
 * push - (target, data) - Push current location in history. Target can either be location object used by react router's history or a string representing a key in path config. Data parameter is related to view and specified in paths config
 * replace - (target, data) - Replace current location in history. Target can either be location object used by react router's history or a string representing a key in path config. Data parameter is related to view and specified in paths config 
+
+## ServiceMapButton
+ServiceMapButton is a basic button component that utilizes MUIButtonBase component as it's template. 
+
+### Accessibility
+If button text should be informative and have a instructive verb to describe it's action. Text can be improved and expanded for screen readers with aria-label attribute. If visible text becomes too long aria-label becomes mandatory. 
+
+### Props
+Accepted props are
+| Parameter  | Default | Description | 
+|---|---|---|
+| className |  null |  |  
+| small | false  |   |  |  
+| color  | default  |  |  
+| icon  | null |  |  
+| messageID  | null |  |  
+| onClick  | null |  |  
+| margin  | false |  |  
+| srText  | null |  |  
+| style  | null |  |  
+| role  | link |  |
+
+Reserved props are
+```
+ children,
+  classes,
+  intl,
+```
+Rest of the arguments are passed to MUIButtonBase component directly.
