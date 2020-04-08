@@ -87,18 +87,18 @@ If button text should be informative and have a instructive verb to describe it'
 
 ### Props
 Accepted props are
-| Parameter  | Default | Description | 
-|---|---|---|
-| className |  null |  |  
-| small | false  |   |  |  
-| color  | default  |  |  
-| icon  | null |  |  
-| messageID  | null |  |  
-| onClick  | null |  |  
-| margin  | false |  |  
-| srText  | null |  |  
-| style  | null |  |  
-| role  | link |  |
+| Parameter  | Default | Accepted | Description | 
+|---|---|---|---|
+| className |  null | any string | Class string passed to root component  |  
+| small | false  | If small is set to true component inserts stylings for small button  |  
+| color  | default  | primary, secondary, default | Allows change of button theme color based on theme |
+| icon  | null |  |  Icon for button |
+| messageID  | null |  |  |
+| onClick  | null |  |  |
+| margin  | false |  |  |
+| srText  | null |  |  |
+| style  | null |  |  |
+| role  | link |  |  |
 
 Reserved props are
 ```
