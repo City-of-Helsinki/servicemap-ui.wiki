@@ -36,7 +36,7 @@ Result list is a list container that uses MUIList and renders search results. Re
 ## List items
 
 ### ResultItem
-ResultItem is a component that renders unit data to ResultList. ResultItem takes unit object as parameter and presents title, distance, type, and accessibility information to user. 
+ResultItem is a base component used by many list item components that renders data in 4 sections (top-left, top-right, bottom-left, bottom-right). 
 #### Accessibility
 For screen readers this item is read as a link(`<a>`-element). ResultItem combines all the texts and presents them to screen reader using single srOnly element for screen reader. Visually, all 4 text element are separate and hidden from screen reader. Screen reader is meant to ignore divider elements from list count.
 #### Props
@@ -64,7 +64,7 @@ ServiceItem is a component that represents a service. It is a list item that tak
 * service - object - Service object received from backend API
 
 ### UnitItem
-UnitItem is a component that represents a unit to user. It is a list item that takes the user to unit page and displays relative data such as name, distance and accessibility information of the unit. UnitItem uses **ResultItem** to create the base component for itself.
+UnitItem is a component that represents a unit to user. It is a list item that takes the user to unit page and displays relative unit data such as name, distance and accessibility information of the unit. UnitItem uses **ResultItem** to create the base component for itself.
 #### Props
 * unit - object - Unit object received from backend API
 * onClick - function - OnClick event for the item that replaces the base functionality of moving user to detail page.
