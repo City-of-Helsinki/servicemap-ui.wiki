@@ -91,13 +91,12 @@ Accepted props are
 | style  | null | object | JSS style object for ButtonBase component |
 | role  | link | link, button | Role for button element |
 
-Reserved props are
+Injected props are the following
 ```
- children,
-  classes,
-  intl,
+ classes,
+ intl,
 ```
-Rest of the arguments are passed to MUIButtonBase component directly.
+Rest of the arguments are passed to MUIButtonBase component directly. And child conetn is passed to MUIButtonBase content.
 
 # Utility
 
