@@ -69,12 +69,19 @@ UnitItem is a component that represents a unit to user. It is a list item that t
 * unit - object - Unit object received from backend API
 * onClick - function - OnClick event for the item that replaces the base functionality of moving user to detail page.
 
+## BackButton
+BackButton is a simple button based on MUIIconButton that takes user back to previous page or to home view.
+
+### Accessibility
+BackButton should always be a link since it takes user to previous page and moving user to completely new point in site.
 
 ## ServiceMapButton
 ServiceMapButton is a basic button component that utilizes MUIButtonBase component as it's template. 
 
 ### Accessibility
-Button text should be informative and have a instructive verb to describe it's action. Text can be improved and expanded for screen readers with aria-label attribute. If visible text can't be too long, longer text must be in aria-label and it should include visible text as part of the string if possible. 
+Button text should be informative and have a instructive verb to describe it's action. Text can be improved and expanded for screen readers with aria-label attribute. If visible text can't be too long, longer text must be in aria-label and it should include visible text as part of the string if possible.
+
+By default ServiceMapButton has a role link. Role changed to button if button doesn't take user to another point in site or change the current content.
 
 ### Props
 Accepted props are
