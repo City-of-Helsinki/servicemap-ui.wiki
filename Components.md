@@ -90,7 +90,7 @@ Accepted props are
 | Parameter  | Default | Accepted | Description | 
 |---|---|---|---|
 | className |  null | any string | Class string passed to root component  |  
-| small | false  | If small is set to true component inserts stylings for small button  |  
+| small | false  |  | If small is set to true component inserts stylings for small button  |  
 | color  | default  | primary, secondary, default | Allows change of button theme color based on theme |
 | icon  | null |  |  Icon for button |
 | messageID  | null |  |  |
