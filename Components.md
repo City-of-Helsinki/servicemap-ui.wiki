@@ -83,22 +83,22 @@ Navigator is a helper component made to solve problem with react-router history 
 ServiceMapButton is a basic button component that utilizes MUIButtonBase component as it's template. 
 
 ### Accessibility
-If button text should be informative and have a instructive verb to describe it's action. Text can be improved and expanded for screen readers with aria-label attribute. If visible text becomes too long aria-label becomes mandatory. 
+Button text should be informative and have a instructive verb to describe it's action. Text can be improved and expanded for screen readers with aria-label attribute. If visible text can't be too long, longer text must be in aria-label and it should include visible text as part of the string if possible. 
 
 ### Props
 Accepted props are
-| Parameter  | Default | Accepted | Description | 
+| Parameter  | Default | Type | Description | 
 |---|---|---|---|
-| className |  null | any string | Class string passed to root component  |  
-| small | false  |  | If small is set to true component inserts stylings for small button  |  
+| className |  null | string | Class string passed to root component  |  
+| small | false  | boolean | If small is set to true component inserts stylings for small button  |  
 | color  | default  | primary, secondary, default | Allows change of button theme color based on theme |
-| icon  | null |  |  Icon for button |
-| messageID  | null |  |  |
-| onClick  | null |  |  |
-| margin  | false |  |  |
-| srText  | null |  |  |
-| style  | null |  |  |
-| role  | link |  |  |
+| icon  | null |  |  Icon element for button |
+| messageID  | null | string | React intl message id for getting translated text |
+| onClick  | null | function | Click event |
+| margin  | false | boolean |  |
+| srText  | null | string |  |
+| style  | null | object | JSS style object for ButtonBase component |
+| role  | link | link, button | Role for button element |
 
 Reserved props are
 ```
