@@ -117,6 +117,12 @@ BoldedText component renders string and bolds part of the text based on given ar
 | text | null | required - string | Text scope for inspection  |
 | shouldBeBold | null | string | Text that should be bolded within scope text |
 
+## DesktopComponent
+DesktopComponent component is a wrapper component that renders only on non small screen widths. This uses media query to calculate minimum width based on configured mobileUiBreakpoint value.
+
+## MobileComponent
+MobileComponent component is a wrapper component that renders only on specified small screen widths. This uses media query to figure out maximum width based on configured mobileUiBreakpoint value.
+
 ## Navigator
 Navigator is a helper component made to solve problem with react-router history not having proper middleware to handle redirection on history events. Navigator sets reference to itself into redux as navigator. You can access it by connecting your component to redux and accessing navigator in store.
 ### Functions
