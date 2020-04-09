@@ -114,7 +114,7 @@ BoldedText component renders string and bolds part of the text based on given ar
 
 | Parameter  | Default | Type | Description | 
 |---|---|---|---|
-| text | null | required - string | Text scope  |
+| text | null | required - string | Text scope for inspection  |
 | shouldBeBold | null | string | Text that should be bolded within scope text |
 
 ## Navigator
