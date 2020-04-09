@@ -107,6 +107,16 @@ Rest of the arguments are passed to MUIButtonBase component directly. And child 
 
 # Utility
 
+## BoldedText
+BoldedText component renders string and bolds part of the text based on given arguments.
+
+### Props
+
+| Parameter  | Default | Type | Description | 
+|---|---|---|---|
+| text | null | required - string | Text scope  |
+| shouldBeBold | null | string | Text that should be bolded within scope text |
+
 ## Navigator
 Navigator is a helper component made to solve problem with react-router history not having proper middleware to handle redirection on history events. Navigator sets reference to itself into redux as navigator. You can access it by connecting your component to redux and accessing navigator in store.
 ### Functions
