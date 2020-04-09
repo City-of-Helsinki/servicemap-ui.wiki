@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+- Removing unused components
+- Add search view regression tests 
 
 ## v.1.0.24
 - Fix missing contract type id error
