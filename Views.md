@@ -1,4 +1,7 @@
 ## Home view
+General text
+### Accessibility
+### Design decisions
 
 ## Map view
 
