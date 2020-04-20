@@ -3,6 +3,17 @@ General text
 ### Accessibility
 ### Design decisions
 
+## Address view
+Address view shows data divided into 2 sections with tabs. 
+- Services for current address which shows most integral services (like schools, hospital etc) for people living in this address.
+- Close-by - which shows a list of all units close to current address
+### Accessibility
+We are using tabs to divide information to give best browsing experience for screen readers.
+
+### Design decisions
+- Area tab will be moved to it's own view and address view will offer a link to it
+- Add most common services tab for address view similar to old UI version
+
 ## Map view
 
 ## Mobile map view
