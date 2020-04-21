@@ -4,7 +4,6 @@ Entry-point with links to the important sections of the site. Main tool will be 
 ### Accessibility
 
 ### Design decisions
--
 
 ## Address view
 Address view shows data divided into 2 sections with tabs. 
@@ -22,6 +21,9 @@ We are using tabs to divide information to give best browsing experience for scr
 ## Mobile map view
 
 ## Search view
+Search view is the primary way for browsing data.
+### Accessibility
+### Design decisions
 
 ## Service view
 
