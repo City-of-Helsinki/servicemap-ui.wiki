@@ -19,8 +19,7 @@ We are using tabs to divide information to give best browsing experience for scr
 ## Map view
 
 ### Design decisions
-###¤ Map - Markers
-Make markers and clusters same size so clusters don't overshadow markers. Also both need to be bigger than transit markers since we want unit markers to be more recognizable on map. 07.02.2020
+- Make markers and clusters same size so clusters don't overshadow markers. Also both need to be bigger than transit markers since we want unit markers to be more recognizable on map. 07.02.2020
 
 ## Mobile map view
 
