@@ -41,6 +41,9 @@ Unit view lists the following details of a unit:
 * E-services
 * Unit description
 * Service categories
+* Accessibility shortcomings and information
+* Events
+* Reservable objects
 
 
 ### Design decisions
