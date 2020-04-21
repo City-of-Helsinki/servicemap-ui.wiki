@@ -5,8 +5,10 @@ Welcome to the servicemap-ui wiki!
 **[Accessibility](https://github.com/City-of-Helsinki/servicemap-ui/wiki/Accessibility)**
 
 ## Project
-**[Views](https://github.com/City-of-Helsinki/servicemap-ui/wiki/Views)**
+Information about used libraries and technologies can be found in [Technology](https://github.com/City-of-Helsinki/servicemap-ui/wiki/Technology) section
 
-**[Components](https://github.com/City-of-Helsinki/servicemap-ui/wiki/Components)**
+Information about views and related accessibility concerns can be found in [Views](https://github.com/City-of-Helsinki/servicemap-ui/wiki/Views) section
+
+Information about component functionality and accessibility concerns can be found in [Components](https://github.com/City-of-Helsinki/servicemap-ui/wiki/Components) section
 
 **[Version Log](https://github.com/City-of-Helsinki/servicemap-ui/wiki/Version-log)**
