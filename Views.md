@@ -59,6 +59,9 @@ Main concern when creating unit view was how to divide unit data in more digesti
 Events and reservable objects required a new page for browsing data. Initially we tried using dynamic loading for these information sets. But it ended up becoming unusable for screen readers. We decided that a paginated listing was the best solution. Having 2 paginated lists within a single tab made the page hard to navigate with screen readers. In the end we decided the best solution would be showing only small amount of data and giving user option to start browsing data in a separate page. 
 - Clicking "show more events/reservable objects"-button should take user to new browsing page and place focus on back button for easy navigation back. Browsing page's back button click should place focus back to relative "show more..." button so navigation can continue easily and screen reader user doesn't lose sense of direction
 
+Checklist
+- Ensure headings are in correct level orders
+
 ### Design decisions
 Unit page sticky elements should have only tabs-element. This because on devices with smaller heights usable area get too small. 07.02.2020
 #### Unit - Services and Events
