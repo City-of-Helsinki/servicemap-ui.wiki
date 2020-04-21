@@ -1,7 +1,10 @@
 ## Home view
-General text
+Entry-point with links to the important sections of the site. Main tool will be the search field from which users will look for data.
+
 ### Accessibility
+
 ### Design decisions
+-
 
 ## Address view
 Address view shows data divided into 2 sections with tabs. 
