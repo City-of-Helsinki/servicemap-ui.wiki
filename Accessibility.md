@@ -38,8 +38,11 @@ Tool for checking contrast [https://webaim.org/resources/contrastchecker/](https
 * Avoid multiple subsequent links to same page
 ### Icons
 * If element contains only icon it should have a aria-label to describe the action
+
 ### Images
 * Image should contain descriptive alt text or be hidden from screen readers
+* Texts over images must follow color contrast standard
+
 ### Search results (list elements)
 * Links with heading text which is read first for fast browsing capabilities
 * Small description text for further information if required
