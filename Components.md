@@ -39,7 +39,21 @@ Basic content wrapper with margin and padding extended from theme
 | title | null | string | Title text for content if required |
 | titleComponent | h3 | string | Prop for title MUITypography component should use  one of the  following (`h1`,`h2`,`h3`,`h4`,`h5`,`h6`) |
 
+## DescriptionText
+Titled text component for rendering titled text data.
 
+### Accessibility
+When using DescriptionText component make sure to set correct heading level with titleComponent prop. Title should be in correct semantic relation. If this content is part of a parent heading of h3 use h4 to keep semantic cohesion.
+
+If description text contains HTML make sure elements work well with screen readers.
+
+### Props
+| Parameter  | Default | Type | Description | 
+|---|---|---|---|
+| description | null | required - string | Text to be rendered as text content can be HTML if `html` prop is set true |
+| html | false | boolean | Option to set description content as HTML using dangerouslySetInnerHTML attribute of MUITypography. |
+| title | null | required - node | Renderable react element for title |
+| titleComponent | `h4` | `h1`, `h2`, `h3`, `h4`, `h5`, `h6` | Component tag passed to MUITypography's component prop |
 
 ## SearchBar
 ### Props
