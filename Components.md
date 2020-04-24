@@ -33,7 +33,7 @@ Basic content wrapper with margin and padding extended from theme
 | Parameter  | Default | Type | Description | 
 |---|---|---|---|
 | margin | false | boolean | Set true for margin (Setting paper option to `true` will also add margin) |
-| noMargin | false |  boolean | |
+| noMargin | false |  boolean | Option to set margin to 0 overrides margin and paper options |
 | paper | false | boolean | Set true if wrapper component should use MUIPaper component |
 | text | false | boolean | Set true for text content stylings (text-align: left) |
 | title | null | string | Title text for content if required |
