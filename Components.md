@@ -11,15 +11,6 @@ Accepted props are
 | title |  null | required - node | Title text for alert box  |  
 | text | null  | required - node | Text content for alert box  | 
 
-## Container
-Basic content wrapper with margin and padding from theme spacing units.
-### Props
-* margin - boolean - default `false` - Set true for margin (Setting paper option to `true` will also add margin)
-* paper - boolean - default `false`  - Set true if wrapper component should use MUIPaper component
-* text - boolean - default `false` - Set true for text content stylings (text-align: left)
-* title - string - default `null` - Title text for content if required
-* titleComponent - string - default `h3` - Prop for title MUITypography component should use  one of the following (`h1`,`h2`,`h3`,`h4`,`h5`,`h6`)
-
 ## BackButton
 BackButton is a simple button based on MUIIconButton that takes user back to previous page or to home view.
 
@@ -34,7 +25,19 @@ BackButton should always be a link since it takes user to previous page and movi
 | onClick | null  | function | OnClick function for button element  | 
 | variant | null  | 'container', 'icon', null | Variant for BackButton. `container` makes the button have wrapping text container. `icon` makes the button an icon without accompanying text. Leaving this out gives a basic rectangle shaped button  | 
 | srHidden | false  | bool | Tells if button should be hidden from screen readers  |
-| focusVisibleClassName | null | string | **Only for Icon variant** Class name passed to IconButton when button is focused
+| focusVisibleClassName | null | string | **Only for Icon variant** Class name passed to IconButton when button is focused |
+
+## Container
+Basic content wrapper with margin and padding extended from theme
+### Props
+| Parameter  | Default | Type | Description | 
+|---|---|---|---|
+| margin | false | boolean | Set true for margin (Setting paper option to `true` will also add margin) |
+| noMargin | false |  boolean | |
+| paper | false | boolean | Set true if wrapper component should use MUIPaper component |
+| text | false | boolean | Set true for text content stylings (text-align: left) |
+| title | null | string | Title text for content if required |
+| titleComponent | h3 | string | Prop for title MUITypography component should use  one of the  following (`h1`,`h2`,`h3`,`h4`,`h5`,`h6`) |
 
 
 
