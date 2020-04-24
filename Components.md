@@ -1,4 +1,16 @@
 # General
+## AlertBox
+AlertBox is a black information snackbar for purpose of giving important information to user. For example issues with service etc.
+
+### Accessibility
+
+### Props
+Accepted props are
+| Parameter  | Default | Type | Description | 
+|---|---|---|---|
+| title |  null | required - node | Title text for alert box  |  
+| text | null  | required - node | Text content for alert box  | 
+
 ## Container
 Basic content wrapper with margin and padding from theme spacing units.
 ### Props
