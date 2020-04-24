@@ -53,7 +53,7 @@ If description text contains HTML make sure elements work well with screen reade
 | description | null | required - string | Text to be rendered as text content can be HTML if `html` prop is set true |
 | html | false | boolean | Option to set description content as HTML using dangerouslySetInnerHTML attribute of MUITypography. |
 | title | null | required - node | Renderable react element for title |
-| titleComponent | `h4` | `h1`, `h2`, `h3`, `h4`, `h5`, `h6` | Component tag passed to MUITypography's component prop |
+| titleComponent | null | required - `h1`, `h2`, `h3`, `h4`, `h5`, `h6` | Component tag passed to MUITypography's component prop |
 
 ## SearchBar
 ### Props
