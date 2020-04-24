@@ -20,6 +20,24 @@ Basic content wrapper with margin and padding from theme spacing units.
 * title - string - default `null` - Title text for content if required
 * titleComponent - string - default `h3` - Prop for title MUITypography component should use  one of the following (`h1`,`h2`,`h3`,`h4`,`h5`,`h6`)
 
+## BackButton
+BackButton is a simple button based on MUIIconButton that takes user back to previous page or to home view.
+
+### Accessibility
+BackButton should always be a link since it takes user to previous page and moving user to completely new point in site.
+
+### Props
+| Parameter  | Default | Type | Description | 
+|---|---|---|---|
+| ariaLabel | null | string | Text for screen readers passed to button as aria-label |
+| className |  '' | string | Class texts passed to button  |  
+| onClick | null  | function | OnClick function for button element  | 
+| variant | null  | 'container', 'icon', null | Variant for BackButton. `container` makes the button have wrapping text container. `icon` makes the button an icon without accompanying text. Leaving this out gives a basic rectangle shaped button  | 
+| srHidden | false  | bool | Tells if button should be hidden from screen readers  |
+| focusVisibleClassName | null | string | **Only for Icon variant** Class name passed to IconButton when button is focused
+
+
+
 ## SearchBar
 ### Props
 * backButtonEvent - function(event) - default `null` - If set run this callback function on back button click rather than going back in history.
@@ -80,12 +98,6 @@ UnitItem is a component that represents a unit to user. It is a list item that t
 #### Props
 * unit - object - Unit object received from backend API
 * onClick - function - OnClick event for the item that replaces the base functionality of moving user to detail page.
-
-## BackButton
-BackButton is a simple button based on MUIIconButton that takes user back to previous page or to home view.
-
-### Accessibility
-BackButton should always be a link since it takes user to previous page and moving user to completely new point in site.
 
 ## ServiceMapButton
 ServiceMapButton is a basic button component that utilizes MUIButtonBase component as it's template. 
