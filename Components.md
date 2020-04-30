@@ -92,6 +92,21 @@ Title text and result count should be read as single line with screen reader.
 | title | string | null | Title text that is shown with result count |
 | titleComponent | required - `h1`, `h2`, `h3`, `h4`, `h5`, `h6` | null | Prop for title MUITypography component |
 
+### TitledList
+TitledList is a list that wraps any MUIListItems to a MUIList component. This list has a title and subtitle text side by side. You can add button to the end of the list.
+#### Props
+| Parameter | Type | Default | Description | 
+|---|---|---|---|
+| buttonID | string | null | ID for button element if  |
+| buttonMessageID | string | Button message id used by intl to figure which translated text to use |
+| subtitle | node | null | Subtitle element for rendering |
+| title | required - node | null | Title element for rendering |
+| divider | boolean | false | Should divider element be placed between title and list |
+| loading | boolean | false | Used to show loading text |
+| onButtonClick | function | null | Function to be run on button click |
+
+
+
 ## List items
 
 ### ResultItem
