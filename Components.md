@@ -98,12 +98,12 @@ TitledList is a list that wraps any MUIListItems to a MUIList component. This li
 | Parameter | Type | Default | Description | 
 |---|---|---|---|
 | buttonID | string | null | ID for button element if  |
-| buttonMessageID | string | Button message id used by intl to figure which translated text to use |
+| buttonMessageID | string | Button message id used by intl to figure which translated text to use. Required with onButtonClick to show button |
 | subtitle | node | null | Subtitle element for rendering |
 | title | required - node | null | Title element for rendering |
 | divider | boolean | false | Should divider element be placed between title and list |
 | loading | boolean | false | Used to show loading text |
-| onButtonClick | function | null | Function to be run on button click |
+| onButtonClick | function | null | Function to be run on button click. Required with buttonMessageID to show button |
 
 
 
