@@ -70,18 +70,27 @@ PaginatedList is a list utilizing ResultList component with sliced data based on
 | Parameter | Type | Default | Description | 
 |---|---|---|---|
 | customComponent | function | null | Function that is directly passed to ResultList. Read ResultList documentation |
-| data | required - array | null | Array of data to be listed  |
+| data | required - array<object> | null | Array of data to be listed  |
 | id | required - string | null | String `paginatedList-${id}` to be passed to ResultList `listId`. Read ResultList documentation |
 | itemsPerPage | required - number | 10 | Defined number of items rendered per page |
 | title | string | null | String to be passed to ResultItem title prop |
 | titleComponent | required - `h1`, `h2`, `h3`, `h4`, `h5`, `h6` | null | TitleComponent to be passed to ResultList. Read ResultList documentation |
 
-
 ### ResultList
-Result list is a list container that uses MUIList and renders search results. Result list has a title text and result count as header. Title text and result is read as a single line with screen reader.
+Result list is a list container that uses MUIList and renders data in a list format. Result list has a title text and result count as header. By default this component can read data with object_types: `unit`, `service`, and `address`. Using customComponent prop you can set your own list item to be rendered
+
+#### Accessibility
+Title text and result count should be read as single line with screen reader.
+
 #### Props
-* data - array<object> - Array of data objects for rendering list of units and services
-* title - string - Title text that is shown with result count
+| Parameter | Type | Default | Description | 
+|---|---|---|---|
+| customComponent | function | null | Custom component is a function that receives data item as parameter and returns JSX component to be rendered. |
+| data | required - array<object> | null | Array of data objects for rendering  |
+| listId | required - string | null | String id for list element to  |
+| resultCount | number | null | Result count number used to render info about total data count | 
+| title | string | null | Title text that is shown with result count |
+| titleComponent | required - `h1`, `h2`, `h3`, `h4`, `h5`, `h6` | null | Prop for title MUITypography component |
 
 ## List items
 
