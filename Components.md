@@ -55,28 +55,31 @@ If description text contains HTML make sure elements work well with screen reade
 | title | null | required - node | Renderable react element for title |
 | titleComponent | null | required - `h1`, `h2`, `h3`, `h4`, `h5`, `h6` | Prop for title MUITypography component should use one of the following (h1,h2,h3,h4,h5,h6) |
 
-## SearchBar
-### Props
-* backButtonEvent - function(event) - default `null` - If set run this callback function on back button click rather than going back in history.
-* hideBackButton - boolean - default `false` - Option to remove back button
-* placeholder - string - `required` - Text for input placeholder
+## DrawerMenu
+Drawer menu for mobile.
 
-## TitleBar
-### Props
-* title - string - `required` - Text for title bar
-* titleComponent - string - default `h3` - Prop for title MUITypography component should use  one of the following (`h1`,`h2`,`h3`,`h4`,`h5`,`h6`)
-
-## Icons
-### UnitIcon
-UnitIcon is an icon components that handles retrieval of right icon based on given unit and current accessibility settings. Icons come in 3 colors: default, shortcomings, and noInfo.
-#### Props
-* unit - object - Unit data object for figuring out color based on accessibility shortcomings
+## ExpandedSuggestions
+Component for showing search suggestion list. Used in search view to give new search suggestions for users.
 
 ## Lists
 
+### PaginatedList
+PaginatedList is a list utilizing ResultList component with sliced data based on pagination.
+
+#### Props
+| Parameter | Type | Default | Description | 
+|---|---|---|---|
+| customComponent | function | null | Function that is directly passed to ResultList. Read ResultList documentation |
+| data | required - array | null | Array of data to be listed  |
+| id | required - string | null | String `paginatedList-${id}` to be passed to ResultList `listId`. Read ResultList documentation |
+| itemsPerPage | required - number | 10 | Defined number of items rendered per page |
+| title | string | null | String to be passed to ResultItem title prop |
+| titleComponent | required - `h1`, `h2`, `h3`, `h4`, `h5`, `h6` | null | TitleComponent to be passed to ResultList. Read ResultList documentation |
+
+
 ### ResultList
 Result list is a list container that uses MUIList and renders search results. Result list has a title text and result count as header. Title text and result is read as a single line with screen reader.
-### Props
+#### Props
 * data - array<object> - Array of data objects for rendering list of units and services
 * title - string - Title text that is shown with result count
 
@@ -115,6 +118,25 @@ UnitItem is a component that represents a unit to user. It is a list item that t
 #### Props
 * unit - object - Unit object received from backend API
 * onClick - function - OnClick event for the item that replaces the base functionality of moving user to detail page.
+
+
+## SearchBar
+### Props
+* backButtonEvent - function(event) - default `null` - If set run this callback function on back button click rather than going back in history.
+* hideBackButton - boolean - default `false` - Option to remove back button
+* placeholder - string - `required` - Text for input placeholder
+
+## TitleBar
+### Props
+* title - string - `required` - Text for title bar
+* titleComponent - string - default `h3` - Prop for title MUITypography component should use  one of the following (`h1`,`h2`,`h3`,`h4`,`h5`,`h6`)
+
+## Icons
+### UnitIcon
+UnitIcon is an icon components that handles retrieval of right icon based on given unit and current accessibility settings. Icons come in 3 colors: default, shortcomings, and noInfo.
+#### Props
+* unit - object - Unit data object for figuring out color based on accessibility shortcomings
+
 
 ## ServiceMapButton
 ServiceMapButton is a basic button component that utilizes MUIButtonBase component as it's template. 
