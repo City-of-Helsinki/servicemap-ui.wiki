@@ -110,16 +110,28 @@ TitledList is a list that wraps any MUIListItems to a MUIList component. This li
 ## List items
 
 ### ResultItem
-ResultItem is a base component used by many list item components that renders data in 4 sections (top-left, top-right, bottom-left, bottom-right). 
+ResultItem is a base component used by many other list item components.
+
 #### Accessibility
-For screen readers this item is read as a link(`<a>`-element). ResultItem combines all the texts and presents them to screen reader using single srOnly element for screen reader. Visually, all 4 text element are separate and hidden from screen reader. Screen reader is meant to ignore divider elements from list count.
+For screen readers this item is read as a link(`<a>`-element). ResultItem combines all the texts and presents them to screen reader using single srOnly element for screen reader. Visually, all text elements are separate and hidden from screen reader. Screen reader is meant to ignore divider elements from list count.
+
 #### Props
-* bottomRightColor - string - CSS color for bottom right text
-* bottomRightText - string - Text for bottom right corner of list item
-* icon - component - Icon component for rendering icon
-* onClick - function - OnClick event for list item
-* subtitle - string - Text for subtitle element under title
-* title - string - Text for title element
+| Parameter | Type | Default | Description | 
+|---|---|---|---|
+| bottomHighlight | boolean | false | Defines how bottomText will be highlighted with boxed element |
+| bottomText | string | null | Bottom text |
+| extendedClasses | | | |
+| icon | node | null | Icon for element |
+| onClick | function | null | Click event for list item element |
+| onKeyPress | function | null | onKeyPress function for list item element |
+| subtitle | string | null | Subtitle text for element |
+| title | required - string |  null | Title text for element |
+| distance | object | null | Distance object with text and srText used to render distance text for element. |
+| divider | boolean | true | Define if this element should use divider below itself |
+| role | string | link | Role prop passed to MUIListItem element |
+| srLabel | string | null | Extra screen reader only text passed to srOnly element |
+| selected | boolean | false | Determine if element is selected. Prop passed to MUIListItem element |
+| padded | boolean | Determine if element should have padding |
 
 ### SimpleListItem
 Basic list item used to create simple single line text or link element.
