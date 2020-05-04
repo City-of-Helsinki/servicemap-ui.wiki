@@ -5,6 +5,7 @@
 - Add search view regression tests
 - New nearby services tab for address view
 - Hearing maps added to unit page
+- New sticky title bars added to some pages
 
 ## v.1.0.24
 - Fix missing contract type id error
