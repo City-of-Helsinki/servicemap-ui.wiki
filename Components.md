@@ -122,8 +122,7 @@ For screen readers this item is read as a link(`<a>`-element). ResultItem combin
 | bottomText | string | null | Bottom text |
 | extendedClasses | | | |
 | icon | node | null | Icon for element |
-| onClick | function | null | Click event for list item element |
-| onKeyPress | function | null | onKeyPress function for list item element |
+| onClick | function | null | Click and keydown (run on enter or space) event for list item element. |
 | subtitle | string | null | Subtitle text for element |
 | title | required - string |  null | Title text for element |
 | distance | object | null | Distance object with text and srText used to render distance text for element. |
