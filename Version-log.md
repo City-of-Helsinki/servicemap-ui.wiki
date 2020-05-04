@@ -2,7 +2,8 @@
 
 ## develop
 - Removing unused components
-- Add search view regression tests 
+- Add search view regression tests
+- New nearby services tab for address view
 
 ## v.1.0.24
 - Fix missing contract type id error
