@@ -135,13 +135,18 @@ For screen readers this item is read as a link(`<a>`-element). ResultItem combin
 
 
 ### ServiceItem
-ServiceItem is a component that represents a service. It is a list item that takes the user to service page on click. ServiceItem utilizes SimpleListItem component for rendering element.
+_Updated: 05.05.2020_
+
+ServiceItem is a component that represents a service. ServiceItem utilizes SimpleListItem component for rendering element.
+
+#### Accessibility
+Currently we have 2 ways we show services in lists. Firstly is search result in which case elements are considered links and should have required aria attributes to show screen readers it's a link. Second way is showing unit's services in which case this element is used to just represent data. In this case element should not be considered a link and should represent ordinary list item.
 
 #### Props
 | Parameter | Type | Default | Description | 
 |---|---|---|---|
 | service | object | null | Service data object to be rendered | 
-| link | boolean | true | Defines if element should be considered a link for screen readers |
+| link | boolean | true | Defines if element should be considered a link that takes user to service view |
 
 ### SimpleListItem
 _Updated: 05.05.2020_
@@ -165,6 +170,24 @@ If list item element is interactive make sure it has related role and aria-attri
 | divider | boolean | false | Should element render divider after it |
 | selected | boolean | false | Prop passed to MUIListItem to indicate selected element |
 
+
+### SuggestionItem
+SuggestionItem is a component used for representing search suggestions to user. Utilizes MUIListItem component for rendering.
+
+#### Accessibility
+Element should have role link.
+
+#### Props
+| Parameter | Type | Default | Description | 
+|---|---|---|---|
+| text | required - node | null | Text content for element |
+| icon | node | null | Icon for element |
+| handleArrowClick | function | null | Function run on arrow button click |
+| handleItemClick | function | null | Function run when element is clicked |
+| divider | boolean | false | Defines if divider should be rendered after list element |
+| selected | boolean | false | Prop passed to MUIListItem to indicate selected element |
+| subtitle | string | null | Text presented as subtitle |
+| query | string | null | Text to indicate which part of text prop is to be bolded |
 
 ### UnitItem
 UnitItem is a component that represents a unit to user. It is a list item that takes the user to unit page and displays relative unit data such as name, distance and accessibility information of the unit. UnitItem uses **ResultItem** to create the base component for itself.
