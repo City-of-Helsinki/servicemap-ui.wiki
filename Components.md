@@ -110,6 +110,7 @@ TitledList is a list that wraps any MUIListItems to a MUIList component. This li
 ## List items
 
 ### ResultItem
+_Updated: 04.05.2020_
 ResultItem is a base component used by many other list item components.
 
 #### Accessibility
@@ -133,6 +134,8 @@ For screen readers this item is read as a link(`<a>`-element). ResultItem combin
 | padded | boolean | Determine if element should have padding |
 
 ### SimpleListItem
+_Updated: 05.05.2020_
+
 Basic list item used to create simple single line text or link element.
 #### Props
 | Parameter | Type | Default | Description | 
