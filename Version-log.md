@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+
+## v.1.0.25
 - Removing unused components
 - Add search view regression tests
 - New nearby services tab for address view
