@@ -133,6 +133,16 @@ For screen readers this item is read as a link(`<a>`-element). ResultItem combin
 | selected | boolean | false | Determine if element is selected. Prop passed to MUIListItem element |
 | padded | boolean | Determine if element should have padding |
 
+
+### ServiceItem
+ServiceItem is a component that represents a service. It is a list item that takes the user to service page on click. ServiceItem utilizes SimpleListItem component for rendering element.
+
+#### Props
+| Parameter | Type | Default | Description | 
+|---|---|---|---|
+| service | object | null | Service data object to be rendered | 
+| link | boolean | true | Defines if element should be considered a link for screen readers |
+
 ### SimpleListItem
 _Updated: 05.05.2020_
 
@@ -155,10 +165,6 @@ If list item element is interactive make sure it has related role and aria-attri
 | divider | boolean | false | Should element render divider after it |
 | selected | boolean | false | Prop passed to MUIListItem to indicate selected element |
 
-### ServiceItem
-ServiceItem is a component that represents a service. It is a list item that takes the user to service page on click. ServiceItem uses **SimpleListItem** to create the base component for itself.
-#### Props
-* service - object - Service object received from backend API
 
 ### UnitItem
 UnitItem is a component that represents a unit to user. It is a list item that takes the user to unit page and displays relative unit data such as name, distance and accessibility information of the unit. UnitItem uses **ResultItem** to create the base component for itself.
