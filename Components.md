@@ -182,7 +182,7 @@ Element should have `link` role.
 |---|---|---|---|
 | text | required - node | null | Text content for element |
 | icon | node | null | Icon for element |
-| handleArrowClick | function | null | Function run on arrow button click |
+| handleArrowClick | function | null | Function run on arrow click |
 | handleItemClick | function | null | Function run when element is clicked |
 | divider | boolean | false | Defines if divider should be rendered after list element |
 | selected | boolean | false | Prop passed to MUIListItem to indicate selected element |
