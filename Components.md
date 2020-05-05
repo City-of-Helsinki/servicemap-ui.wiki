@@ -137,6 +137,10 @@ For screen readers this item is read as a link(`<a>`-element). ResultItem combin
 _Updated: 05.05.2020_
 
 Basic list item used to create simple single line text or link element.
+
+#### Accessibility
+If list item element is interactive make sure it has related role and aria-attributes. For example links should contain role `link`
+
 #### Props
 | Parameter | Type | Default | Description | 
 |---|---|---|---|
