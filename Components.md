@@ -135,13 +135,18 @@ For screen readers this item is read as a link(`<a>`-element). ResultItem combin
 ### SimpleListItem
 Basic list item used to create simple single line text or link element.
 #### Props
-* button - bool - If element is supposed to be button
-* icon - component - Icon component for rendering icon
-* link - bool - Tells if this element should be shown as link text to user
-* text - string - Main text for this item
-* handleItemClick - function - Function for onclick event
-* role - string - Accessiblity role for this item element
-* divider - bool - Should this element use divider below itself
+| Parameter | Type | Default | Description | 
+|---|---|---|---|
+| className | string | null | Class for element |
+| button | boolean | false |
+| text | required - string | null | Text content for element |
+| srText | string | null | Additional screen reader only text read with `text` content |
+| link | boolean | false | Defines if element should act like a link by adding role and stylings  |
+| icon | node | null | Icon element for list item |
+| handleItemClick | function | null | Function for clicking the item |
+| role | string | null | Optional role for element |
+| divider | boolean | false | Should element render divider after it |
+| selected | boolean | false | Prop passed to MUIListItem to indicate selected element |
 
 ### ServiceItem
 ServiceItem is a component that represents a service. It is a list item that takes the user to service page on click. ServiceItem uses **SimpleListItem** to create the base component for itself.
