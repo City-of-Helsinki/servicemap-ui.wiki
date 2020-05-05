@@ -175,7 +175,7 @@ If list item element is interactive make sure it has related role and aria-attri
 SuggestionItem is a component used for representing search suggestions to user. Utilizes MUIListItem component for rendering.
 
 #### Accessibility
-Element should have role link.
+Element should have `link` role.
 
 #### Props
 | Parameter | Type | Default | Description | 
