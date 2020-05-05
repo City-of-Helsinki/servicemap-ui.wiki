@@ -172,10 +172,12 @@ If list item element is interactive make sure it has related role and aria-attri
 
 
 ### SuggestionItem
+_Updated: 05.05.2020_
+
 SuggestionItem is a component used for representing search suggestions to user. Utilizes MUIListItem component for rendering.
 
 #### Accessibility
-Element should have `link` role.
+Element should have role `link`.
 
 #### Props
 | Parameter | Type | Default | Description | 
@@ -190,10 +192,16 @@ Element should have `link` role.
 | query | string | null | Text to indicate which part of text prop is to be bolded |
 
 ### UnitItem
+_Updated: 05.05.2020_
+
 UnitItem is a component that represents a unit to user. It is a list item that takes the user to unit page and displays relative unit data such as name, distance and accessibility information of the unit. UnitItem uses **ResultItem** to create the base component for itself.
+
 #### Props
-* unit - object - Unit object received from backend API
-* onClick - function - OnClick event for the item that replaces the base functionality of moving user to detail page.
+| Parameter | Type | Default | Description | 
+|---|---|---|---|
+| unit | object | null | Unit data object to be rendered |
+| onClick | function | null | Function for onClick event that replaces the base functionality of moving user to unit view |
+| padded | boolean | false | Defines if element should have padding |
 
 
 ## SearchBar
