@@ -111,7 +111,7 @@ TitledList is a list that wraps any MUIListItems to a MUIList component. This li
 
 
 ### AddressItem
-_Updated: 04.05.2020_
+_Updated: 05.05.2020_
 
 List element that utilizes SimpleListItem. 
 
@@ -120,10 +120,25 @@ List element that utilizes SimpleListItem.
 |---|---|---|---|
 | address | required - object | null | Address object from API for rendering component |
 | selected | boolean | false | Prop passed to SimpleListItem |
-| className | string | null | Classes for element |
+| className | string | null | Class text for element |
+
+
+### EventItem
+_Updated: 05.05.2020_
+
+List element that utilizes ResultItem and renders list element based on event data given.
+
+### Accessibility
+Element should be considered link by screen readers since it takes user to another view.
+
+#### Props
+| Parameter | Type | Default | Description | 
+|---|---|---|---|
+| event | required - object | null | Event object from API for rendering component |
 
 ### ResultItem
 _Updated: 04.05.2020_
+
 ResultItem is a base component used by many other list item components.
 
 #### Accessibility
