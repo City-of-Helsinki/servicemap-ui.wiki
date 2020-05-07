@@ -273,10 +273,23 @@ PaperButton is a button component meant for highlighting button with elevation.
 
 
 ## SearchBar
+SearchBar is the main element for searching information.
+
+### Accessibility
+Search suggestion implementation requires input to be a combobox. This indicates user that element has extra content related to input. Element should also change aria-haspopup value based on if dropdown elements are shown.
+
+Input should not have placeholder because the text doesn't have good enough contrast. And with good enough contrast it can confuse user to mistakenly think placeholder text is actual input text. We decided to move informative "placeholder" texts out of input element itself.
+
 ### Props
-* backButtonEvent - function(event) - default `null` - If set run this callback function on back button click rather than going back in history.
-* hideBackButton - boolean - default `false` - Option to remove back button
-* placeholder - string - `required` - Text for input placeholder
+| Parameter | Type | Default | Description | 
+|---|---|---|---|
+| background | `default`, `none` | `default` | Background stylings variation. By default background is using theme's primary color. Setting `none` makes background transparent |
+| className | string | null | Class string to be passed to root element |
+| header | boolean | false | Define if header text should be shown to user |
+| hideBackButton | boolean | false | Define if back button should be hidden |
+| initialValue | string | null | Initial text for SearchBar. Used if not previous search exists when component is called |
+| isSticky | number | null | Define if element should be a sticky element and sets top value for element with this number. |
+| margin | boolean | false | Define if element should have extra margin |
 
 ## TitleBar
 ### Props
