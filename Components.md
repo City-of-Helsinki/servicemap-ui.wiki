@@ -257,6 +257,21 @@ Selected page number element should be disabled and tabindex set to -1 to preven
 | maxShownPages | number | 7 | Maximum shown pages in pagination component. Pages after this number will be hidden until user selectes deeper page. |
 | pageCount | required - number | null | Total page count |
 
+
+## PaperButton
+PaperButton is a button component meant for highlighting button with elevation.
+
+### Props
+| Parameter | Type | Default | Description | 
+|---|---|---|---|
+| disabled | boolean | false | Sets button to disabled |
+| icon | node | null | Icon element for button |
+| link | boolean | false | Sets button to be considered link for screen readers |
+| onClick | function | null | Function to be run with onClick event |
+| messageID | required - string | null | Intl message id string for getting translated text |
+| subtitleID | string | null | Intl message id string for getting translated text |
+
+
 ## SearchBar
 ### Props
 * backButtonEvent - function(event) - default `null` - If set run this callback function on back button click rather than going back in history.
