@@ -333,6 +333,14 @@ Injected props are the following
 ```
 Rest of the arguments are passed to MUIButtonBase component directly. And child conetn is passed to MUIButtonBase content.
 
+## Settings
+Settings view component that allows user to change settings.
+
+### Props
+| Parameter  | Default | Type | Description | 
+|---|---|---|---|
+| isMobile | boolean | false | Define if rendering should consider element to be in mobile mode |
+
 # Utility
 
 ## BoldedText
