@@ -235,7 +235,7 @@ UnitItem is a component that represents a unit to user. It is a list item that t
 ## Loading
 Loader component shows loading bar with appropriate text.
 
-#### Props
+### Props
 | Parameter | Type | Default | Description | 
 |---|---|---|---|
 | text | string | null | Text shown to user on top of loading bar |
@@ -244,8 +244,12 @@ Loader component shows loading bar with appropriate text.
 ## PaginationComponent
 Pagination component for handling paginated list pages navigation.
 
+### Accessibility
+Page number elements are considered links since we have decided to move user to start of the list when page is changed. Number elements should also include more descriptive text for screen readers since numbers alone are not informative enough.
 
-#### Props
+Selected page number element should be disabled and tabindex set to -1 to prevent tab functionality.
+
+### Props
 | Parameter | Type | Default | Description | 
 |---|---|---|---|
 | current | required - number | null | Page number of currently selected page |
