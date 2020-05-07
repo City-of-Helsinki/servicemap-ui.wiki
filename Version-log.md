@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- Fix embed window scaling crash
 
 ## v.1.0.25
 - Removing unused components
