@@ -232,6 +232,27 @@ UnitItem is a component that represents a unit to user. It is a list item that t
 | padded | boolean | false | Defines if element should have padding |
 
 
+## Loading
+Loader component shows loading bar with appropriate text.
+
+#### Props
+| Parameter | Type | Default | Description | 
+|---|---|---|---|
+| text | string | null | Text shown to user on top of loading bar |
+| progress | required - number | 0 | Percentage number (1-100) for loading bar |
+
+## PaginationComponent
+Pagination component for handling paginated list pages navigation.
+
+
+#### Props
+| Parameter | Type | Default | Description | 
+|---|---|---|---|
+| current | required - number | null | Page number of currently selected page |
+| handlePageChange | required - function | null | Function to handle page changing logic |
+| maxShownPages | number | 7 | Maximum shown pages in pagination component. Pages after this number will be hidden until user selectes deeper page. |
+| pageCount | required - number | null | Total page count |
+
 ## SearchBar
 ### Props
 * backButtonEvent - function(event) - default `null` - If set run this callback function on back button click rather than going back in history.
