@@ -366,7 +366,8 @@ SettingsInfo is a component that shows user currently selected settings. Setting
 | beforePagination | node | null | Element to be rendered before pagination element |
 | component | node | null | Component for content |
 | title | string | null | Title text for shown in tab |
-| data | required - array<object> | null | Array of objects to be rendered into list |
+| data | array<object> | null | Array of objects to be rendered into list |
+| noOrderer | boolean | null | Define if ResultOrderer should be hidden |
 
 
 # Utility
