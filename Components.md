@@ -334,7 +334,14 @@ Injected props are the following
 Rest of the arguments are passed to MUIButtonBase component directly. And child conetn is passed to MUIButtonBase content.
 
 ## Settings
-Settings view component that allows user to change settings.
+Settings dialog component that allows user to change settings.
+
+### Accessibility
+Settings element is considered a dialog and should imitate a dialog. This means focus should never leave this element and should loop back to start. When closed focus should also move back to element which opened Settings dialog.
+
+Snackbar should not have close button since it confused users to think snackbar close would leave settings dialog.
+
+Settings should have aria-live dynamic text element for giving user information about the state current operation.
 
 ### Props
 | Parameter  | Default | Type | Description | 
