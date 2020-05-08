@@ -348,6 +348,13 @@ Settings should have aria-live dynamic text element for giving user information 
 |---|---|---|---|
 | isMobile | boolean | false | Define if rendering should consider element to be in mobile mode |
 
+## SettingsInfo
+SettingsInfo is a component that shows user currently selected settings. SettingsInfo renders information in rows of 4. Each element includes logo and text. Component also has a link to settings if user has to change anything
+
+ 
+
+
+
 # Utility
 
 ## BoldedText
