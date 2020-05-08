@@ -344,15 +344,29 @@ Snackbar should not have close button since it confused users to think snackbar 
 Settings should have aria-live dynamic text element for giving user information about the state current operation.
 
 ### Props
-| Parameter  | Default | Type | Description | 
+| Parameter  | Type | Default | Description | 
 |---|---|---|---|
 | isMobile | boolean | false | Define if rendering should consider element to be in mobile mode |
 
 ## SettingsInfo
 SettingsInfo is a component that shows user currently selected settings. SettingsInfo renders information in rows of 4. Each element includes logo and text. Component also has a link to settings if user has to change anything
 
- 
+## TabLists
 
+### Props
+| Parameter  | Type | Default | Description | 
+|---|---|---|---|
+| data | required - array<object> | null | Array of tab objects for rendering tabs and related content |
+| headerComponents | node | null | Extra elements to be rendered in header |
+
+#### Tab object
+| Parameter  | Type | Default | Description | 
+|---|---|---|---|
+| ariaLabel | string | null | Aria label string for Tab element |
+| beforePagination | node | null | Element to be rendered before pagination element |
+| component | node | null | Component for content |
+| title | string | null | Title text for shown in tab |
+| data | required - array<object> | null | Array of objects to be rendered into list |
 
 
 # Utility
