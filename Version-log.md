@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- Refactoring components: SearchBar
 
 ## v1.0.26
 - Fix embed window scaling crash
