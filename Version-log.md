@@ -1,35 +1,37 @@
 # Version log
 
 ## develop
+
+## v1.0.26
 - Fix embed window scaling crash
 
-## v.1.0.25
+## v1.0.25
 - Removing unused components
 - Add search view regression tests
 - New nearby services tab for address view
 - Hearing maps added to unit page
 - New sticky title bars added to some pages
 
-## v.1.0.24
+## v1.0.24
 - Fix missing contract type id error
 
-## v.1.0.23
+## v1.0.23
 - Fix LocalStorageUtility bug crashing app
 - Fix issue where service redirect fetch error breaks embed fetching
 - Refactoring folder structure
 - Remove feedback button from non-municipal units
 - Add alert box to display important messages to users
 
-## v.1.0.22
+## v1.0.22
 - Refactored distance calculations
 - Update service view stylings
 - New cluster hover popups and added extra info to marker tooltips
 - Update transit stop info styles
 
-## v.1.0.21
+## v1.0.21
 - New suggestions APi endpoint
 
-## v.1.0.20
+## v1.0.20
 - New sub pages for unit view for handling unit events and reservations listing
 - Changes to unit events and reservation fetching and redux structure
 - New components: PaginatedList, ReservationItem, EventItem
