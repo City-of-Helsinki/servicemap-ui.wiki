@@ -378,6 +378,8 @@ SettingsInfo is a component that shows user currently selected settings. Setting
 
 
 ## TitleBar
+_Updated: 11.05.2020_
+
 TitleBar is a main title component for each view.
 
 ### Accessibility
@@ -397,6 +399,8 @@ TitleBar title component should be required prop so developers have to specifica
 | sticky | boolean | false | Define if TitleBar should be considered a sticky element |
 
 ## TopBar
+_Updated: 11.05.2020_
+
 TopBar is component used in layouts to render top bar with language and settings options.
 
 ### Accessibility
