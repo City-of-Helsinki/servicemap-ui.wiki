@@ -1,3 +1,9 @@
+# General
+## Accessibility
+
+
+# Views
+
 ## Home view
 Entry-point with links to the important sections of the site. Main tool will be the search field from which users will look for data.
 
