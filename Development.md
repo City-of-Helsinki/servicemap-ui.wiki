@@ -4,7 +4,7 @@ The coding style uses conventions defined by [Airbnb](https://github.com/airbnb/
 ### Definition of Done:
 - Design - Mobile + Web
 - Acessibility done - elements have aria-labels and appropiate roles
-- Testing done with screen readers: NVDA
+- Testing done with screen readers: NVDA, VoiceOver
 - Features are documented
 - Translations have been added and used
 - Components are built using existing themes
