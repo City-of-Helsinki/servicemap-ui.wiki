@@ -304,11 +304,6 @@ Input should not have placeholder because the text doesn't have good enough cont
 | isSticky | number | null | Define if element should be a sticky element and sets top value for element with this number. |
 | margin | boolean | false | Define if element should have extra margin |
 
-## TitleBar
-### Props
-* title - string - `required` - Text for title bar
-* titleComponent - string - default `h3` - Prop for title MUITypography component should use  one of the following (`h1`,`h2`,`h3`,`h4`,`h5`,`h6`)
-
 ## Icons
 ### UnitIcon
 UnitIcon is an icon components that handles retrieval of right icon based on given unit and current accessibility settings. Icons come in 3 colors: default, shortcomings, and noInfo.
@@ -381,6 +376,25 @@ SettingsInfo is a component that shows user currently selected settings. Setting
 | data | array<object> | null | Array of objects to be rendered into list |
 | noOrderer | boolean | null | Define if ResultOrderer should be hidden |
 
+
+## TitleBar
+TitleBar is a main title component for each view.
+
+### Accessibility
+TitleBar title component should be required prop so developers have to specifically set it correctly based on view context.
+
+### Props
+| Parameter  | Type | Default | Description | 
+|---|---|---|---|
+| ariaHidden | boolean | false | Defines if title should have aria-hidden attribute |
+| backButton | boolean | false | Defines if back button should be shown |
+| backButtonOnClick | function | null | Allow overridden custom functionality to be set for back button | 
+| backButtonSrText | string | null | Allow custom screen reader text to be set for back button |
+| className | string | null | Class name to be passed to root element |
+| distance | string | null | Distance text to be shown next to title |
+| title | required - node | null | Title text element |
+| titleComponent | required - `h1`, `h2`, `h3`, `h4`, `h5`, `h6` | null | Prop for title MUITypography component | icon | node | null | Icon element to be shown if back button is present |
+| sticky | boolean | false | Define if TitleBar should be considered a sticky element |
 
 # Utility
 
