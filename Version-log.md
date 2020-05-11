@@ -2,6 +2,7 @@
 
 ## develop
 - Refactoring components: SearchBar, Lists, ListItems, ResultOrderer
+- Fix problem with unit markers not rendering in address view
 
 ## v1.0.26
 - Fix embed window scaling crash
