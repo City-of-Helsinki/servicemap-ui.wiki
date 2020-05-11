@@ -1,7 +1,7 @@
 # Version log
 
 ## develop
-- Refactoring components: SearchBar
+- Refactoring components: SearchBar, Lists, ListItems, ResultOrderer
 
 ## v1.0.26
 - Fix embed window scaling crash
