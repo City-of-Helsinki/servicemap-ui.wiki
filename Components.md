@@ -271,6 +271,19 @@ PaperButton is a button component meant for highlighting button with elevation.
 | messageID | required - string | null | Intl message id string for getting translated text |
 | subtitleID | string | null | Intl message id string for getting translated text |
 
+## ResultOrderer
+ResultOrderer component handles order in which getOrderedData selector sorts data.
+
+### Accessibility
+Make sure select options are clear descriptive texts.
+
+### Props
+| Parameter | Type | Default | Description | 
+|---|---|---|---|
+| initialValue | 'match-desc', 'alphabetical-desc', 'alphabetical-asc', 'accessibility-desc', 'distance-asc' | 
+null | Using initialValue you can set initial value for ordering |
+| disabled | boolean | false | Defines if select element should be disabled |
+
 
 ## SearchBar
 SearchBar is the main element for searching information.
@@ -301,7 +314,6 @@ Input should not have placeholder because the text doesn't have good enough cont
 UnitIcon is an icon components that handles retrieval of right icon based on given unit and current accessibility settings. Icons come in 3 colors: default, shortcomings, and noInfo.
 #### Props
 * unit - object - Unit data object for figuring out color based on accessibility shortcomings
-
 
 ## ServiceMapButton
 ServiceMapButton is a basic button component that utilizes MUIButtonBase component as it's template. 
