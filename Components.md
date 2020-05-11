@@ -396,6 +396,23 @@ TitleBar title component should be required prop so developers have to specifica
 | titleComponent | required - `h1`, `h2`, `h3`, `h4`, `h5`, `h6` | null | Prop for title MUITypography component | icon | node | null | Icon element to be shown if back button is present |
 | sticky | boolean | false | Define if TitleBar should be considered a sticky element |
 
+## TopBar
+TopBar is component used in layouts to render top bar with language and settings options.
+
+### Accessibility
+Desktop settings buttons should open a settings dialog while moving focus to start of dialog. Focus should also return back to related button on dialog close.
+
+Contrast change should change map type and element colors.
+
+Top bar should have anchor link for screen readers to skip to content right after title text. 
+
+### Props
+| Parameter  | Type | Default | Description | 
+|---|---|---|---|
+| i18n | object | null | Custom i18n class object for language validation |
+| settingsOpen | `citySettings`, `mapSettings`, `accessibilitySettings` | null | String for figuring out opened settings value |
+| smallScreen | required - boolean | null | Define if top bar should small screen mode and related components |
+
 # Utility
 
 ## BoldedText
