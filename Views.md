@@ -40,7 +40,7 @@ Search view is the primary way for browsing data. Search view has 3 sections: un
 ### Accessibility
 We decided to separate data into sections for easier browsing especially for screen readers. More information about the reasoning can be found in Unit view's accessibility section.
 
-List elements should have screen reader text that 
+Tabs should have understandable aria-label texts explaining content more specifically ie. explaining that numbers in tabs are matches.
 
 ### Design decisions
 
