@@ -24,6 +24,11 @@ We are using tabs to divide information to give best browsing experience for scr
 
 ## Map view
 
+Map view renders data to map using leaflet markers and polygons.
+
+### Accessibility
+Currently we've decided to keep map usable only for screen readers. Markers and polygons should not be focusable and should have aria-hidden so user cannot end up in map. Map container element should have informative text to describe that map cannot be used by screen readers
+
 ### Design decisions
 - Make markers and clusters same size so clusters don't overshadow markers. Also both need to be bigger than transit markers since we want unit markers to be more recognizable on map. 07.02.2020
 
