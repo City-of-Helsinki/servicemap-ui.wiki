@@ -42,6 +42,14 @@ We decided to separate data into sections for easier browsing especially for scr
 
 Tabs should have understandable aria-label texts explaining content more specifically ie. explaining that numbers in tabs are matches.
 
+Settings info element's link should take user to settings page and move focus to title. Moving back from settings should take user back to search page and move focus to same settings link.
+
+Search view should have a dynamic aria-live element for giving information about the search status to screen reader users.
+
+Make sure search bar works according to SearchBar component's accessibility definitions.
+
+Make sure pagination element works according to Pagination component's accessibility definitions.
+
 ### Design decisions
 
 ## Service view
