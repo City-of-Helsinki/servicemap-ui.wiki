@@ -69,7 +69,9 @@ Unit view lists the following details of a unit:
   - Address 
   - Opening hours
   - Phone numbers
+  - Email address
   - Contact persons
+  - Social media links
 * E-services
 * Unit description
 * Service categories
