@@ -22,6 +22,27 @@ We are using tabs to divide information to give best browsing experience for scr
 - Area tab will be moved to it's own view and address view will offer a link to it
 - Add most common services tab for address view similar to old UI version
 
+## Area view
+Area view displays different types of divisions and districts on the map, based on the user’s selection. User can also input their own address, so that the area data is localized to the area where the user belongs. This can help users to find which district they belong, while also seeing neighbouring districts and their services. Services tab displays units that are linked to the area type. This can help user to find, for example, their helath station or schools.
+
+An example use-case for this view is: a user wants to measure if a service of a neighbouring district is closer to home address than the service of the district where tthe address is assigned to.
+
+Design decicions
+* A second tab for services was used, because listing the same information that is displayed on the map (units for each area) is accessible to all user, unlike just displaying the info on the map.
+* Another solution to use buttons intead of radio buttons in the area list was discussed (more of this below on Accessibility-section). If original solution causes porblems, this idea can be revisited.
+
+Accessibility
+
+The problem reagarding the view’s accessibility was that the area data is mostly visual data and focused on displaying it on map. Since the map is unaccessible for some users, a different approach was needed to provide the same data for all users. The second tab to display the service data was a solution to this, since it allows users to see the local district services as well as the neigbouring services and their distances realtive to the user’s chosen home address. 
+
+Another solution was also proposed to the district list on the first tab: radio buttons could be replaced by buttons, that open the second tab when pressed. This would help users (especially screen reader users) to get to the list of services more easier. This would fix the issue, where screen reader users need to navigate all the way to the top of the page to change the tab after selecting a radio button. However the address input bar location would need to be rethought in this implemetation.
+
+Other accessibility notes:
+* The address search box results list must be browsable by up and down arrows while the textfield is active 
+* The number of address results must be informed to the user by aria-live when they appear (over two letters have been inputted)
+* The drawer buttons must display their open state by aria-expanded value
+
+
 ## Map view
 
 Map view renders data to map using leaflet markers and polygons.
