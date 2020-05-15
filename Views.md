@@ -74,6 +74,11 @@ Make sure pagination element works according to Pagination component's accessibi
 ### Design decisions
 
 ## Service view
+Service view shows units related to certain service. 
+
+### Accessibility
+
+### Design decisions
 
 ## Settings
 
