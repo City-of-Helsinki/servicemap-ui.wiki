@@ -1,7 +1,8 @@
 # Version log
 
 ## develop
-- Refactoring components: SearchBar, Lists, ListItems, ResultOrderer
+- Regression tests for search view
+- Refactoring components: SearchBar, Lists, ListItems, ResultOrderer, TitleBar, Settings
 - Fix problem with unit markers not rendering in address view
 
 ## v1.0.26
