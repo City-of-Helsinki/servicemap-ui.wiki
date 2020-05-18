@@ -55,8 +55,9 @@ Currently we've decided to keep map usable only for screen readers. Markers and 
 
 ## Mobile map view
 
+
 ## Search view
-Search view is the primary way for browsing data. Search view has 3 sections: units, addresses, and services. Search data is distributed to these sections and sections are shown as tabs.
+Search view is the primary way for browsing data. Our main search method is through free-form text search. Search view results are divided into 3 sections: units, addresses, and services. Search data is distributed to these sections and sections are shown as tabs. If only single result is provided by the search, it automatically redirects the user to related result page.
 
 ### Accessibility
 We decided to separate data into sections for easier browsing especially for screen readers. More information about the reasoning can be found in Unit view's accessibility section.
