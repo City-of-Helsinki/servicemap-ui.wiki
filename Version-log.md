@@ -4,7 +4,7 @@
 - Regression tests for search view
 - Refactoring components: SearchBar, Lists, ListItems, ResultOrderer, TitleBar, Settings
 - Fix problem with unit markers not rendering in address view
-- Add swedish localized accessibility map tiles
+- Add Swedish localized accessibility map tiles
 
 ## v1.0.26
 - Fix embed window scaling crash
