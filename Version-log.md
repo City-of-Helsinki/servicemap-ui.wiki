@@ -5,6 +5,7 @@
 - Refactoring components: SearchBar, Lists, ListItems, ResultOrderer, TitleBar, Settings
 - Fix problem with unit markers not rendering in address view
 - Add Swedish localization for accessibility map
+- Fix incorrect Finnish text for preschool education
 
 ## v1.0.26
 - Fix embed window scaling crash
