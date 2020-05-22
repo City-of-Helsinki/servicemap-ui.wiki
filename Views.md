@@ -88,8 +88,7 @@ Since Settings view works like a dialog it should prevent user from leaving the 
 
 Make sure radio elements are grouped under an element with role="radiogroup" with aria-label or aria-labelledby. Make sure checkbox elements are grouped under an element with role="group" and have aria-label or aria-labelledby.
 
-Check that heading levels are correct.
-
+Make sure heading levels are correct.
 
 
 ### Design decisions
