@@ -78,9 +78,19 @@ Make sure pagination element works according to Pagination component's accessibi
 Service view shows list of units related to service.
 
 ### Accessibility
-Make sure pagination and list works according to component specifications. 
+Make sure pagination and list works according to component specifications.
 
 ## Settings
+Settings is a dialog view that gives user an interface to access their personal settings: city restriction, accessibility settings, map type. 
+
+### Accessibility
+Since Settings view works like a dialog it should prevent user from leaving the view. This means that user shouldn't be able go past the last element. View should have invisible last element that automatically moves focus back to first element. When closing settings element focus should move back to original opening button.
+
+Make sure radio elements are grouped under an element with role="radiogroup" with aria-label or aria-labelledby. Make sure checkbox elements are grouped under an element with role="group" and have aria-label or aria-labelledby.
+
+Check that heading levels are correct.
+
+
 
 ### Design decisions
 - We decided to remove Close-button from settings snackbar because people assumed it closed whole settings window rather than snackbar itself. Also we decided that this wouldn't cause problems since user at this point would be leaving settings or if they decide to change settings snackbar would disappear. 07.02.2020
