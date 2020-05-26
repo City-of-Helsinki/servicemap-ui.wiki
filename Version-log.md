@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+
+## v1.0.28
 - AppDynamics tracking code
 - Regression tests for service view
 
