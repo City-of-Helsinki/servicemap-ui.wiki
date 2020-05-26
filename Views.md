@@ -8,6 +8,7 @@
 Entry-point with links to the important sections of the site. Main tool will be the search field from which users will look for data.
 
 ### Accessibility
+Make sure buttons stick out (has proper contrast and borders) from background image.
 
 ### Design decisions
 
