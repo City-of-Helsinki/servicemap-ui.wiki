@@ -2,6 +2,7 @@
 
 ## develop
 - AppDynamics tracking code
+- Regression tests for service view
 
 ## v1.0.27
 - Regression tests for search view
