@@ -1,6 +1,9 @@
 # Version log
 
 ## develop
+- AppDynamics tracking code
+
+## v1.0.27
 - Regression tests for search view
 - Refactoring components: SearchBar, Lists, ListItems, ResultOrderer, TitleBar, Settings
 - Fix problem with unit markers not rendering in address view
