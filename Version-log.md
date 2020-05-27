@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- Settings view regression tests
 
 ## v1.0.28
 - AppDynamics tracking code
