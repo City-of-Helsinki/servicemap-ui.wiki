@@ -1,7 +1,7 @@
 # Version log
 
 ## develop
-- Settings view regression tests
+- Regression tests for home view, settings view, and appbar elements
 
 ## v1.0.28
 - AppDynamics tracking code
