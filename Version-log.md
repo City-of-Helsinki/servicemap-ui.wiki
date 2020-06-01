@@ -2,7 +2,7 @@
 
 ## develop
 - Regression tests for home view, settings view, and appbar elements
-- Remove temporary alert from front page
+- Remove temporary alert
 
 ## v1.0.28
 - AppDynamics tracking code
