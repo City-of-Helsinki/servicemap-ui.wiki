@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+
+## v1.0.29
 - Regression tests for home view, settings view, and appbar elements
 - Remove temporary alert
 
