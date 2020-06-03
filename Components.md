@@ -326,12 +326,12 @@ Accepted props are
 | className |  null | string | Class string passed to root component  |  
 | small | false  | boolean | If small is set to true component inserts stylings for small button  |  
 | color  | default  | primary, secondary, default | Allows change of button theme color based on theme |
-| icon  | null | react element |  Icon element for button |
+| icon  | null | node |  Icon element for button |
 | messageID  | null | string | React intl message id for getting translated text |
 | onClick  | null | function | Click event |
 | margin  | false | boolean | Adds margins for button element if set true |
 | style  | null | object | JSS style object for ButtonBase component |
-| role  | required - link | link, button | Role for button element |
+| role  | required - null | link, button | Role for button element |
 
 Injected props are the following
 ```
