@@ -316,12 +316,13 @@ ServiceMapButton is a basic button component that utilizes MUIButtonBase compone
 ### Accessibility
 Button text should be informative and have a instructive verb to describe it's action. Text can be improved and expanded for screen readers with aria-label attribute. If visible text can't be too long, longer text must be in aria-label and it should include visible text as part of the string if possible.
 
-By default ServiceMapButton has a role link. Role changed to button if button doesn't take user to another point in site or change the current content.
+By default ServiceMapButton has a role button. Use role link if button takes user to another point in site or changes the current content.
 
 ### Props
 Accepted props are
 | Parameter  | Default | Type | Description | 
 |---|---|---|---|
+| aria-label  | null | string | Aria label text for screen readers |
 | className |  null | string | Class string passed to root component  |  
 | small | false  | boolean | If small is set to true component inserts stylings for small button  |  
 | color  | default  | primary, secondary, default | Allows change of button theme color based on theme |
@@ -329,9 +330,8 @@ Accepted props are
 | messageID  | null | string | React intl message id for getting translated text |
 | onClick  | null | function | Click event |
 | margin  | false | boolean | Adds margins for button element if set true |
-| srText  | null | string | Aria label text for screen readers |
 | style  | null | object | JSS style object for ButtonBase component |
-| role  | link | link, button | Role for button element |
+| role  | required - link | link, button | Role for button element |
 
 Injected props are the following
 ```
