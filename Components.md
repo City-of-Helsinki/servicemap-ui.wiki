@@ -314,7 +314,7 @@ UnitIcon is an icon components that handles retrieval of right icon based on giv
 ServiceMapButton is a basic button component that utilizes MUIButtonBase component as it's template. 
 
 ### Accessibility
-Button text should be informative and have a instructive verb to describe it's action. Text can be improved and expanded for screen readers with aria-label attribute. If visible text can't be too long, longer text must be in aria-label and it should include visible text as part of the string if possible.
+Button text should be informative and have a instructive verb to describe it's action. Text can be improved and expanded for screen readers with aria-label attribute. Visible text can't be too long, longer text must be in aria-label and it should include visible text as part of the string if possible.
 
 By default ServiceMapButton has a role button. Use role link if button takes user to another point in site or changes the current content.
 
