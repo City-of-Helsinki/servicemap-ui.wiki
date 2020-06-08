@@ -5,6 +5,7 @@
 - Fix problem with Swedish address suggestions taking to empty page
 - Unit tests for button component
 - Prevent user location request on embeded views
+- Add area view
 
 ## v1.0.29
 - Regression tests for home view, settings view, and appbar elements
