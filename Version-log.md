@@ -4,6 +4,7 @@
 - Fix missing contract type info when searching with service tree
 - Fix problem with Swedish address suggestions taking to empty page
 - Unit tests for button component
+- Prevent user location request on embeded views
 
 ## v1.0.29
 - Regression tests for home view, settings view, and appbar elements
