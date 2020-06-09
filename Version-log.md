@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- Update travis build environment
 
 ## v1.0.30
 - Fix missing contract type info when searching with service tree
