@@ -1,10 +1,10 @@
 # Version log
 
 ## develop
-- Add missing roles to buttons
+- Add unit tests for list item components: ResultItem, SimpleListItem, and SuggestionItem
 - Fix map mobile map change bug
+- Fix missing roles for buttons
 - Pagination and PageElement components unit tests
-- Unit tests for list item components: ResultItem, SimpleListItem, and SuggestionItem
 - Update travis build environment
 
 ## v1.0.30
