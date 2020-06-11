@@ -1,10 +1,11 @@
 # Version log
 
 ## develop
-- Update travis build environment
+- Add missing roles to buttons
 - Fix map mobile map change bug
-- Unit tests for list item components: ResultItem, SimpleListItem, and SuggestionItem
 - Pagination and PageElement components unit tests
+- Unit tests for list item components: ResultItem, SimpleListItem, and SuggestionItem
+- Update travis build environment
 
 ## v1.0.30
 - Fix missing contract type info when searching with service tree
