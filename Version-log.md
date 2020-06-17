@@ -6,6 +6,8 @@
 - Fix missing roles for buttons
 - Pagination and PageElement components unit tests
 - Update travis build environment
+- Fix TabList font sizes on small screens
+- Fix address result ordering bug
 
 ## v1.0.30
 - Fix missing contract type info when searching with service tree
