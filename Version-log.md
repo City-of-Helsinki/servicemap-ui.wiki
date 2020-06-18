@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+
+## v1.0.31
 - Add unit tests for list item components: ResultItem, SimpleListItem, and SuggestionItem
 - Fix map mobile map change bug
 - Fix missing roles for buttons
