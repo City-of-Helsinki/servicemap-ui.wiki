@@ -1,10 +1,10 @@
 # Version log
 
 ## develop
-- Update link texts for hearing map links
 - Add treenode parameter redirect middleware
 - Fix paper button stylings
 - Increased default map bound area
+- Update link texts for hearing map links
 
 ## v1.0.31
 - Add unit tests for list item components: ResultItem, SimpleListItem, and SuggestionItem
