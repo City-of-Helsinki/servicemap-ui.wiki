@@ -1,7 +1,6 @@
 # Version log
 
 ## develop
-- Activate SPA2 tracking for AppDynamics
 
 ## v1.0.32
 - Activate SPA2 tracking for AppDynamics
