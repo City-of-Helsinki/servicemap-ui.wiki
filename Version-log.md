@@ -4,6 +4,7 @@
 - Activate SPA2 tracking for AppDynamics
 
 ## v1.0.32
+- Activate SPA2 tracking for AppDynamics
 - Add treenode parameter redirect middleware
 - Fix paper button stylings
 - Increased default map bound area
