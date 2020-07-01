@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+- Activate SPA2 tracking for AppDynamics
+
 ## v1.0.32
 - Add treenode parameter redirect middleware
 - Fix paper button stylings
