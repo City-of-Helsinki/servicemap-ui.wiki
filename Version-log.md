@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- Fix bug with map clustering changing when list order is changed
 
 ## v1.0.32
 - Activate SPA2 tracking for AppDynamics
