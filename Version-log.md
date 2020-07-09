@@ -2,6 +2,8 @@
 
 ## develop
 - Fix bug with map clustering changing when list order is changed
+- Fix search view stylings
+- Fix topbar strylings
 - New address relation search that allows user to write an address and compare distances based on given address
 
 ## v1.0.32
