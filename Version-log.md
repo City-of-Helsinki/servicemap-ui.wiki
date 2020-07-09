@@ -2,6 +2,7 @@
 
 ## develop
 - Fix bug with map clustering changing when list order is changed
+- New address relation search that allows user to write an address and compare distances based on given address
 
 ## v1.0.32
 - Activate SPA2 tracking for AppDynamics
