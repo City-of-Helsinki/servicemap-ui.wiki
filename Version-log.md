@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- Change english and swedish children's hospital links
 - Fix bug with map clustering changing when list order is changed
 - Fix area view translation texts
 - Fix search view stylings
