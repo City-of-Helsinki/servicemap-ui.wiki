@@ -6,6 +6,7 @@
 - Fix search view stylings
 - Fix topbar strylings
 - New address relation search that allows user to write an address and compare distances based on given address
+- Update react-intl library
 
 ## v1.0.32
 - Activate SPA2 tracking for AppDynamics
