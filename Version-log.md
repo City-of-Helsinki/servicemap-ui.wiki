@@ -5,7 +5,7 @@
 - Fix bug with map clustering changing when list order is changed
 - Fix area view translation texts
 - Fix search view stylings
-- Fix topbar strylings
+- Fix topbar stylings
 - New address relation search that allows user to write an address and compare distances based on given address
 - Update react-intl library
 
