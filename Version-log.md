@@ -3,6 +3,7 @@
 ## develop
 - Count only units on search results count
 - When ordering units by distance, show units without location last
+- Update jest tests
 
 ## v1.0.33
 - Change english and swedish children's hospital links
