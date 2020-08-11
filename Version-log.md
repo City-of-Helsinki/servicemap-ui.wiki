@@ -4,6 +4,7 @@
 - Count only units on search results count
 - When ordering units by distance, show units without location last
 - Update jest tests
+- Always show search result units with no municipality data, regardless of city filter
 
 ## v1.0.33
 - Change english and swedish children's hospital links
