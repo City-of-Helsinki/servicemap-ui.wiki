@@ -1,4 +1,5 @@
 # Version log
+- Count only units on search results count
 
 ## develop
 
