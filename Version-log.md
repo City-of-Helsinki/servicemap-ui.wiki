@@ -1,5 +1,6 @@
 # Version log
 - Count only units on search results count
+- When ordering units by distance, show units without location last
 
 ## develop
 
