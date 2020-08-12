@@ -6,6 +6,7 @@
 - Update jest tests
 - Always show search result units with no municipality data, regardless of city filter
 - Added focus border contrast tests
+- Added component contrast tests for button components
 
 ## v1.0.33
 - Change english and swedish children's hospital links
