@@ -7,6 +7,7 @@
 - Always show search result units with no municipality data, regardless of city filter
 - Added focus border contrast tests
 - Added component contrast tests for button components
+- Added automatic axe tests to service tree view
 
 ## v1.0.33
 - Change english and swedish children's hospital links
