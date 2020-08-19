@@ -9,6 +9,7 @@
 - Added component contrast tests for button components
 - Added automatic axe tests to service tree view
 - Hide old school years from area view and address view
+- New Readspeaker feature for unit page
 
 ## v1.0.33
 - Change english and swedish children's hospital links
