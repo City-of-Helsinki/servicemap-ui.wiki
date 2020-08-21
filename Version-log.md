@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- Change jumplinks to be visible on focus
 
 ## v1.0.34
 - Count only units on search results count
