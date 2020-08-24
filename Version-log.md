@@ -2,6 +2,7 @@
 
 ## develop
 - Change jumplinks to be visible on focus
+- Dynamic cluster icon size based on cluster size
 
 ## v1.0.34
 - Count only units on search results count
