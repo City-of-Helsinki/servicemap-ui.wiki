@@ -6,6 +6,7 @@
 - Update English translations
 - Configurable initial map position
 - Configurable domain based map position
+- Make accessibility statement more visible
 
 ## v1.0.34
 - Count only units on search results count
