@@ -6,6 +6,7 @@
 - Update English translations
 - Configurable initial map position
 - Configurable domain based map position
+- Hide accessibility info if no accessibility settings have been selected
 - Make accessibility statement more visible
 
 ## v1.0.34
