@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+- Add new state to address popup when no address is found
+
 ## v1.0.35
 - Change jumplinks to be visible on focus
 - Dynamic cluster icon size based on cluster size
