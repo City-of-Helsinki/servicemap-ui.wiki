@@ -2,6 +2,7 @@
 
 ## develop
 - Add new state to address popup when no address is found
+- Configurable allowed map types
 
 ## v1.0.35
 - Change jumplinks to be visible on focus
