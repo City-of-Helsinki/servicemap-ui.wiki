@@ -5,6 +5,7 @@
 - Configurable allowed map types
 - Configurable allowed map types
 - Configurable cities
+- New ToolMenu component
 
 ## v1.0.35
 - Change jumplinks to be visible on focus
