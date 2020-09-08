@@ -6,6 +6,7 @@
 - Configurable cities
 - New ToolMenu component
 - Disable refined search on service tree searches
+- Change address not found text on address popup
 
 ## v1.0.36
 - Add new state to address popup when no address is found
