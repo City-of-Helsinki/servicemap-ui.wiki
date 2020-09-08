@@ -1,11 +1,14 @@
 # Version log
 
 ## develop
-- Add new state to address popup when no address is found
 - Configurable allowed map types
 - Configurable allowed map types
 - Configurable cities
 - New ToolMenu component
+- Disable refined search on service tree searches
+
+## v1.0.36
+- Add new state to address popup when no address is found
 
 ## v1.0.35
 - Change jumplinks to be visible on focus
