@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+
+## v1.0.37
 - Configurable allowed map types
 - Configurable allowed map types
 - Configurable cities
