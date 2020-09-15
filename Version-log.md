@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- Download tool
 - Embedder tool
 - Measuring tool
 - Updated MaterialUI from v3 to v4
