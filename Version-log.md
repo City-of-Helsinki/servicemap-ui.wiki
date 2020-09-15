@@ -1,6 +1,9 @@
 # Version log
 
 ## develop
+- Embedder tool
+- Measuring tool
+- Updated MaterialUI from v3 to v4
 
 ## v1.0.37
 - Configurable allowed map types
