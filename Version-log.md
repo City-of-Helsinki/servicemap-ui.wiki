@@ -1,9 +1,13 @@
 # Version log
 
 ## develop
-- Download tool
-- Embedder tool
-- Measuring tool
+- Add external translations and merge them with current translations
+- Add feedback additional info link dynamically
+- New Download tool
+- New Embedder tool
+- New Measuring tool
+- Show/Hide area selection and nearby services dynamically
+- Show/Hide read speaker button in unit view dynamically
 - Updated MaterialUI from v3 to v4
 
 ## v1.0.37
