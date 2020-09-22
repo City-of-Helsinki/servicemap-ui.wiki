@@ -9,6 +9,7 @@
 - Show/Hide area selection and nearby services dynamically
 - Show/Hide read speaker button in unit view dynamically
 - Updated MaterialUI from v3 to v4
+- Improve area view district order
 
 ## v1.0.37
 - Configurable allowed map types
