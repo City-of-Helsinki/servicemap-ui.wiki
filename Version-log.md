@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+
+## v1.1.0
 - Add external translations and merge them with current translations
 - Add feedback additional info link dynamically
 - New Download tool
