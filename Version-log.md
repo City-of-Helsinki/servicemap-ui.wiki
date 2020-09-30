@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- Fix incorrect school year data on area view
 
 ## v1.1.1
 - Fix broken search bar clear button
