@@ -2,7 +2,7 @@
 
 ## develop
 
-# v.1.1.2
+# v1.1.2
 - Added configuration option to get accessibility sentences from PTV
 - Fix incorrect school year data on area view
 - Change marker clustering to use react-like solution
