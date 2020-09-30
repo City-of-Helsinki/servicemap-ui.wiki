@@ -1,7 +1,12 @@
 # Version log
 
 ## develop
+
+# v.1.1.2
+- Added configuration option to get accessibility sentences from PTV
 - Fix incorrect school year data on area view
+- Change marker clustering to use react-like solution
+- Improved map marker handling by changing when map is zoomed and when search results are shown
 
 ## v1.1.1
 - Fix broken search bar clear button
