@@ -5,6 +5,7 @@ Since servicemap-ui is in use for multiple organizations we have multiple featur
 
 | Variable  | Default | Description | 
 |---|---|---|
+| DOMAIN_MAP_POSITIONS | null | `DOMAIN_MAP_POSITIONS` is array of arrays in string format. Using format `domain1,lat1,lon1;domain2,lat2,lon2`. This compares domain name to request hostname and in case of true sets given latitude and longitude values as initial map position. |
 | FEEDBACK_IS_PUBLISHED | true | Defines if feedback form should have `can_be_published` field. If set to false form will always send `can_be_published` as `false` | 
 | USE_PTV_ACCESSIBILITY_API | false | Defines if accessibility sentences are set to fetch from PTV API or not. Requires that `ACCESSIBILITY_SENTENCE_API` is also set to point to PTV API. |
 | REITTIOPAS_URL | `https://reittiopas.hsl.fi/reitti/` | Root URL for Journey Planner used for creating Journey Planner links for location page.  |
