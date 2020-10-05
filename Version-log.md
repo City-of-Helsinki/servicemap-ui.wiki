@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- Improve distance measuring line accessibility
 
 # v1.1.2
 - Added configuration option to get accessibility sentences from PTV
