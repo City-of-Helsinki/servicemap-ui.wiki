@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- Fixed division fetching to use proper ocd_id
 - Improve distance measuring line accessibility
 
 # v1.1.2
