@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- Changed DOMAIN_MAP_POSITIONS array splitting to use standardized format
 - Fixed division fetching to use proper ocd_id
 - Improve distance measuring line accessibility
 
