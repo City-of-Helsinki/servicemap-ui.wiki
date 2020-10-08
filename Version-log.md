@@ -2,9 +2,9 @@
 
 ## develop
 - Changed DOMAIN_MAP_POSITIONS array splitting to use standardized format
+- Fixed breaking mobile sticky element
 - Fixed division fetching to use proper ocd_id
 - Fixed unit geometry drawing to show when highlighted unit selected
-- Fixed breaking mobile sticky element
 - Improve distance measuring line accessibility
 
 # v1.1.2
