@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+
+# v1.1.3
 - Changed DOMAIN_MAP_POSITIONS array splitting to use standardized format
 - Fixed breaking mobile sticky element
 - Fixed division fetching to use proper ocd_id
