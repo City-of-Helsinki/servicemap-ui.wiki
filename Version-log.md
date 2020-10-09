@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- Fixed feedback view showing flashing error message after success message
 
 # v1.1.3
 - Changed DOMAIN_MAP_POSITIONS array splitting to use standardized format
