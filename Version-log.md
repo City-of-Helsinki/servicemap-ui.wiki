@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- New sentry client handling
 - Fixed feedback view showing flashing error message after success message
 
 # v1.1.3
