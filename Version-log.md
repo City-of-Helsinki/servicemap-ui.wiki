@@ -3,6 +3,7 @@
 ## develop
 - New sentry client handling
 - Fixed feedback view showing flashing error message after success message
+- Improved address and transit markers on high contrast map
 
 # v1.1.3
 - Changed DOMAIN_MAP_POSITIONS array splitting to use standardized format
