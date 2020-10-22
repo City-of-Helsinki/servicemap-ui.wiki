@@ -1,10 +1,12 @@
 # Version log
 
 ## develop
-- New sentry client handling
-- Fixed feedback view showing flashing error message after success message
-- Improved address and transit markers on high contrast map
-- Fixed error caused by changing map to high contrast
+- [#500](https://github.com/City-of-Helsinki/servicemap-ui/pull/500) New sentry client handling
+- [#499](https://github.com/City-of-Helsinki/servicemap-ui/pull/499) Fixed feedback view showing flashing error message after success message
+- [#504](https://github.com/City-of-Helsinki/servicemap-ui/pull/504) Fixed error caused by changing map to high contrast
+- [#503](https://github.com/City-of-Helsinki/servicemap-ui/pull/503) Fixed highlight popup not showing when selected from list
+- [#503](https://github.com/City-of-Helsinki/servicemap-ui/pull/503) Fixed highlighted popup not showing properly on zoom change
+- [#502](https://github.com/City-of-Helsinki/servicemap-ui/pull/502) Improved address and transit markers on high contrast map
 
 # v1.1.3
 - Changed DOMAIN_MAP_POSITIONS array splitting to use standardized format
