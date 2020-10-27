@@ -1,6 +1,12 @@
 # Version log
 
 ## develop
+
+
+## v1.1.5
+- Set Sentry to ignore AbortErrors
+
+## v1.1.4
 - [#500](https://github.com/City-of-Helsinki/servicemap-ui/pull/500) New sentry client handling
 - [#499](https://github.com/City-of-Helsinki/servicemap-ui/pull/499) Fixed feedback view showing flashing error message after success message
 - [#504](https://github.com/City-of-Helsinki/servicemap-ui/pull/504) Fixed error caused by changing map to high contrast
