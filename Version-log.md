@@ -1,7 +1,7 @@
 # Version log
 
 ## develop
-
+- Added condition to hearing map fetch to fix 404 fetch errors.
 
 ## v1.1.5
 - Set Sentry to ignore AbortErrors
