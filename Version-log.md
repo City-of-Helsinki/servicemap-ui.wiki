@@ -5,7 +5,8 @@
 - [#501](https://github.com/City-of-Helsinki/servicemap-ui/pull/501) New printing tool
 - [#508](https://github.com/City-of-Helsinki/servicemap-ui/pull/508) Call charge information added to unit view
 - [#506](https://github.com/City-of-Helsinki/servicemap-ui/pull/506) Added geographical district units to area view
-- [#515](https://github.com/City-of-Helsinki/servicemap-ui/pull/514) Fixed wrong divider on call charge info
+- [#514](https://github.com/City-of-Helsinki/servicemap-ui/pull/514) Fixed wrong divider on call charge info
+- [#515](https://github.com/City-of-Helsinki/servicemap-ui/pull/515) Added visual highlights for markers on UnitItem hovering
 
 ## v1.1.5
 - Set Sentry to ignore AbortErrors
