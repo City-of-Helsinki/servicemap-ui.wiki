@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+
+## v1.1.6
 - [#509](https://github.com/City-of-Helsinki/servicemap-ui/pull/509) Added condition to hearing map fetch to fix 404 fetch errors.
 - [#501](https://github.com/City-of-Helsinki/servicemap-ui/pull/501) New printing tool
 - [#508](https://github.com/City-of-Helsinki/servicemap-ui/pull/508) Call charge information added to unit view
