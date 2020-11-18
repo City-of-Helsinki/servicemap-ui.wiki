@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- [#525](https://github.com/City-of-Helsinki/servicemap-ui/pull/525) Change UnitGeometry to show MultiPolygon data
 - [#523](https://github.com/City-of-Helsinki/servicemap-ui/pull/523) Fix TabLists out of bound index by defaulting to 0
 - [#522](https://github.com/City-of-Helsinki/servicemap-ui/pull/522) Fix safari + leaflet map click issue
 
