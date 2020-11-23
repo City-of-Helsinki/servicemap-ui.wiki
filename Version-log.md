@@ -6,6 +6,7 @@
 - [#524](https://github.com/City-of-Helsinki/servicemap-ui/pull/524) Disable map click interactions while measuring
 - [#523](https://github.com/City-of-Helsinki/servicemap-ui/pull/523) Fix TabLists out of bound index by defaulting to 0
 - [#522](https://github.com/City-of-Helsinki/servicemap-ui/pull/522) Fix safari + leaflet map click issue
+- [#512](https://github.com/City-of-Helsinki/servicemap-ui/pull/512) Add are view embedding
 
 ## v1.1.6
 - [#509](https://github.com/City-of-Helsinki/servicemap-ui/pull/509) Added condition to hearing map fetch to fix 404 fetch errors.
