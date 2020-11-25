@@ -10,6 +10,7 @@
 - [#522](https://github.com/City-of-Helsinki/servicemap-ui/pull/522) Fix safari + leaflet map click issue
 - [#512](https://github.com/City-of-Helsinki/servicemap-ui/pull/512) Added area view embedding
 - [#527](https://github.com/City-of-Helsinki/servicemap-ui/pull/527) Fixed area view usability
+- [#510](https://github.com/City-of-Helsinki/servicemap-ui/pull/510) New feature news window
 
 
 ## v1.1.6
