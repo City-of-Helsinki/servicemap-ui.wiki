@@ -30,4 +30,4 @@ Material UI was chosen for this project for it's great accessibility features. C
 #### react-intl
 [React Intl](https://github.com/yahoo/react-intl) for internationalization (i18n). Intl was chosen for it's capabilities of localizing date objects and changing them to relative format. Compared to i18next this provided us with a translation and localization library in one package. i18next would have required us to implement a time formatting library and required functionality.
 #### Sentry
-[Sentry](https://sentry.io/welcome/) for error logging (currently only server side)
+[Sentry](https://sentry.io/welcome/) for error logging
