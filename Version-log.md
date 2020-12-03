@@ -6,6 +6,7 @@
 - [#537](https://github.com/City-of-Helsinki/servicemap-ui/pull/537) Hide ReadSpeaker button from screenreaders
 - [#519](https://github.com/City-of-Helsinki/servicemap-ui/pull/519) New download tool dialog 
 - [#534](https://github.com/City-of-Helsinki/servicemap-ui/pull/534) Fix info item accessibility
+- [#520](https://github.com/City-of-Helsinki/servicemap-ui/pull/520) Focus geographical districts that are out of map
 
 ## v1.1.7
 - [#526](https://github.com/City-of-Helsinki/servicemap-ui/pull/526) Fix sentry errors (fetch issues)
