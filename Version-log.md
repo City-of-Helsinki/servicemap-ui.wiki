@@ -5,6 +5,7 @@
 - [#536](https://github.com/City-of-Helsinki/servicemap-ui/pull/536) Parse duplicates away from adminDistrict mapUnits
 - [#537](https://github.com/City-of-Helsinki/servicemap-ui/pull/537) Hide ReadSpeaker button from screenreaders
 - [#519](https://github.com/City-of-Helsinki/servicemap-ui/pull/519) New download tool dialog 
+- [#534](https://github.com/City-of-Helsinki/servicemap-ui/pull/534) Fix info item accessibility
 
 ## v1.1.7
 - [#526](https://github.com/City-of-Helsinki/servicemap-ui/pull/526) Fix sentry errors (fetch issues)
