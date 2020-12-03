@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+
+## v1.1.8
 - [#535](https://github.com/City-of-Helsinki/servicemap-ui/pull/535) Change services nearby to service areas
 - [#536](https://github.com/City-of-Helsinki/servicemap-ui/pull/536) Parse duplicates away from adminDistrict mapUnits
 - [#537](https://github.com/City-of-Helsinki/servicemap-ui/pull/537) Hide ReadSpeaker button from screenreaders
