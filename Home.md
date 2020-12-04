@@ -13,7 +13,10 @@ Information about views and related accessibility concerns can be found in [View
 
 Information about component functionality and accessibility concerns can be found in [Components](https://github.com/City-of-Helsinki/servicemap-ui/wiki/Components) section
 
-## Support
-Supported browsers: Chrome, Safari, Firefox, Edge
+## Supported browsers and screen readers
+Servicemap is developed and tested mainly for NVDA screen reader but we are also checking accessibility with iOS VoiceOver.
+
+Supported browsers: Chrome, Safari, Firefox, Edge.
+
 Following hel.fi supported devices [link](https://www.hel.fi/helsinki/fi/kaupunki-ja-hallinto/hallinto/palvelut/Verkkoasiointi/tuetut-selaimet/)
 
