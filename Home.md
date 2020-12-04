@@ -18,5 +18,5 @@ Servicemap is developed and tested mainly for NVDA screen reader but we are also
 
 Supported browsers: Chrome, Safari, Firefox, Edge.
 
-Following hel.fi supported devices [link](https://www.hel.fi/helsinki/fi/kaupunki-ja-hallinto/hallinto/palvelut/Verkkoasiointi/tuetut-selaimet/)
+Following hel.fi supported browsers [link](https://www.hel.fi/helsinki/fi/kaupunki-ja-hallinto/hallinto/palvelut/Verkkoasiointi/tuetut-selaimet/)
 
