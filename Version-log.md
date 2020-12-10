@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+- [#540](https://github.com/City-of-Helsinki/servicemap-ui/pull/540) Add postal code to unit contact info and address text utility
+- [#542](https://github.com/City-of-Helsinki/servicemap-ui/pull/542) Fix testing
 
 ## v1.1.8
 - [#535](https://github.com/City-of-Helsinki/servicemap-ui/pull/535) Change services nearby to service areas
