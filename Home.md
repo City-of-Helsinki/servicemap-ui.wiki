@@ -16,7 +16,9 @@ Information about component functionality and accessibility concerns can be foun
 ## Supported browsers and screen readers
 Servicemap is developed and tested mainly for NVDA screen reader but we are also checking accessibility with iOS VoiceOver.
 
-Supported browsers: Chrome, Safari, Firefox, Edge.
+Supported browsers: Chrome, Safari, Firefox.
+
+NVDA doesn't have proper support for Microsoft Edge.
 
 Following hel.fi supported browsers [link](https://www.hel.fi/helsinki/fi/kaupunki-ja-hallinto/hallinto/palvelut/Verkkoasiointi/tuetut-selaimet/)
 
