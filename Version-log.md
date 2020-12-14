@@ -2,6 +2,7 @@
 
 ## develop
 - [#540](https://github.com/City-of-Helsinki/servicemap-ui/pull/540) Add postal code to unit contact info and address text utility
+- [#541](https://github.com/City-of-Helsinki/servicemap-ui/pull/541) Add nature areas to area view
 - [#542](https://github.com/City-of-Helsinki/servicemap-ui/pull/542) Fix jest tests
 - [#544](https://github.com/City-of-Helsinki/servicemap-ui/pull/544) Fix accessibility issue with result item not defaulting correctly
 
