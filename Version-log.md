@@ -1,6 +1,9 @@
 # Version log
 
 ## develop
+- [#543](https://github.com/City-of-Helsinki/servicemap-ui/pull/543) Add coordinate marker based on URL parameter
+
+## v1.1.9
 - [#540](https://github.com/City-of-Helsinki/servicemap-ui/pull/540) Add postal code to unit contact info and address text utility
 - [#541](https://github.com/City-of-Helsinki/servicemap-ui/pull/541) Add nature areas to area view
 - [#542](https://github.com/City-of-Helsinki/servicemap-ui/pull/542) Fix jest tests
