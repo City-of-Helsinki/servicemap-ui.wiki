@@ -73,6 +73,7 @@ PaginatedList is a list utilizing ResultList component with sliced data based on
 | data | required - array<object> | null | Array of data to be listed  |
 | id | required - string | null | String `paginatedList-${id}` to be passed to ResultList `listId`. Read ResultList documentation |
 | itemsPerPage | required - number | 10 | Defined number of items rendered per page |
+| srTitle | string | null | Will be used to generate screen reader text element which is passed as beforeList prop to ResultList. For example "Service Locations" would then give screen readers a text "Service Locations page 1 out of 5" which is read before list or on page change. |
 | title | string | null | String to be passed to ResultItem title prop |
 | titleComponent | required - `h1`, `h2`, `h3`, `h4`, `h5`, `h6` | null | TitleComponent to be passed to ResultList. Read ResultList documentation |
 
@@ -85,6 +86,7 @@ Title text and result count should be read as single line with screen reader.
 #### Props
 | Parameter | Type | Default | Description | 
 |---|---|---|---|
+| beforeList | node | null | Component to be rendered just before list of elements. |
 | customComponent | function | null | Custom component is a function that receives data item as parameter and returns JSX component to be rendered. |
 | data | required - array<object> | null | Array of data objects for rendering  |
 | listId | required - string | null | String id for list element to  |
