@@ -13,8 +13,10 @@ Accessibility is varied based on your device and screen reader. In this section 
 ### NVDA
 | Version  | Browser  | Information | 
 |---|---|---|
-|  | chrome | Chrome has been tested intensively with NVDA. Accessibility mostly works as inteded with NVDA and chrome. |  
-|  | firefox | Firefox has been tested intensively with NVDA. There are some issues reading checkboxes and radio inputs in 2 parts. |
+|  | Chrome | Chrome has been tested intensively with NVDA. Accessibility mostly works as inteded with NVDA and chrome. |  
+|  | Firefox | Firefox has been tested intensively with NVDA. There are some issues reading checkboxes and radio inputs in 2 parts. |
+| | Internet Explorer | Internet explorer is not supported. |
+| | Microsoft Edge | Edge does work somewhat but NVDA doesn't seem to support Edge properly. Mainly issue is NVDA arrows keys not working as inteded in Edge. |
 
 
 
