@@ -1,8 +1,28 @@
 # General
 Accessibility requirements are based on European directive [EN 301 549 ](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/01.01.02_60/en_301549v010102p.pdf), which uses [WCAG 2.1](https://www.w3.org/TR/WCAG21/) (Web Content Accessibility Guidelines) as basis for web accessibility.
 
-## Accessibility problem
-| |
+## Accessibility issues
+Accessibility is varied based on your device and screen reader. In this section we will try to open some of the issues we've found during our testing.
+
+### Android TalkBack
+| Android version  | Browser  | Information | 
+|---|---|---|
+| v7 |  chrome | Android 7 with TalkBack seems to not handle element selection well. If focus indicator is in a spot where the elment is not clickable click events are called on wrong elements. |  
+| v10 | chrome  | Android 10 seems to work mostly as intended.  |
+
+### NVDA
+| Version  | Browser  | Information | 
+|---|---|---|
+|  | chrome | Chrome has been tested intensively with NVDA. Accessibility mostly works as inteded with NVDA and chrome. |  
+|  | firefox | Firefox has been tested intensively with NVDA. There are some issues reading checkboxes and radio inputs in 2 parts. |
+
+
+
+
+| Android TalkBack  | Default | Type | Description | 
+|---|---|---|---|
+| title |  null | required - node | Title text for alert box  |  
+| text | null  | required - node | Text content for alert box  | 
 
 ## Useful links
 [https://vm.fi/saavutettavuusdirektiivi](https://vm.fi/saavutettavuusdirektiivi)
