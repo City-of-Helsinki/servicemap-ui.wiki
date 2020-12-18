@@ -19,13 +19,6 @@ Accessibility is varied based on your device and screen reader. In this section 
 | | Microsoft Edge | Edge does work somewhat but NVDA doesn't seem to support Edge properly. Mainly issue is NVDA arrows keys not working as inteded in Edge. |
 
 
-
-
-| Android TalkBack  | Default | Type | Description | 
-|---|---|---|---|
-| title |  null | required - node | Title text for alert box  |  
-| text | null  | required - node | Text content for alert box  | 
-
 ## Useful links
 [https://vm.fi/saavutettavuusdirektiivi](https://vm.fi/saavutettavuusdirektiivi)
 
