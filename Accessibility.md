@@ -19,6 +19,11 @@ Accessibility is varied based on your device and screen reader. In this section 
 | | Microsoft Edge | Edge does work somewhat but NVDA doesn't seem to support Edge properly. Mainly issue is NVDA arrows keys not working as inteded in Edge. |
 
 
+## Accessibility decisions
+### Features that rely on sight for usability
+There are certain features that do require sight to be used. We've come to decision that these features need to be hidden from screen readers in order to avoid unusable features for people that rely on screen reader. This causes issue with some users who might use both screen reader and sight to operate the site. In these cases these people will not be able to access these features with keyboard since these are hidden from screen readers. This happens because when element is hidden from screen readers the software decides to remove all functionality from element.
+
+
 ## Useful links
 [https://vm.fi/saavutettavuusdirektiivi](https://vm.fi/saavutettavuusdirektiivi)
 
