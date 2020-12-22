@@ -7,7 +7,7 @@ Accessibility is varied based on your device and screen reader. In this section 
 ### Android TalkBack
 | Android version  | Browser  | Information | 
 |---|---|---|
-| v7 |  chrome | Android 7 with TalkBack seems to not handle element selection well. If focus indicator is in a spot where the elment is not clickable click events are called on wrong elements. |  
+| v7 |  chrome | Android 7 with TalkBack seems to not handle element selection well. If focus indicator is in a spot where the elment is not clickable click events are called on wrong elements. Skip to main content link dosn't work on v7 TalkBack. |  
 | v10 | chrome  | Android 10 seems to work mostly as intended.  |
 
 ### NVDA
