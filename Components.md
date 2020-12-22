@@ -64,6 +64,7 @@ Component for showing search suggestion list. Used in search view to give new se
 ## Lists
 
 ### PaginatedList
+_Updated: 22.12.2020_
 PaginatedList is a list utilizing ResultList component with sliced data based on pagination.
 
 #### Props
@@ -362,6 +363,7 @@ Settings should have aria-live dynamic text element for giving user information 
 SettingsInfo is a component that shows user currently selected settings. SettingsInfo renders information in rows of 4. Each element includes logo and text. Component also has a link to settings if user has to change anything
 
 ## TabLists
+_Updated: 22.12.2020_
 
 ### Props
 | Parameter  | Type | Default | Description | 
