@@ -69,6 +69,7 @@ PaginatedList is a list utilizing ResultList component with sliced data based on
 #### Props
 | Parameter | Type | Default | Description | 
 |---|---|---|---|
+| beforePagination | node | null | Element to be place before pagination element |
 | customComponent | function | null | Function that is directly passed to ResultList. Read ResultList documentation |
 | data | required - array<object> | null | Array of data to be listed  |
 | id | required - string | null | String `paginatedList-${id}` to be passed to ResultList `listId`. Read ResultList documentation |
@@ -366,6 +367,8 @@ SettingsInfo is a component that shows user currently selected settings. Setting
 | Parameter  | Type | Default | Description | 
 |---|---|---|---|
 | data | required - array<object> | null | Array of tab objects for rendering tabs and related content |
+| focusClass | string | null | Class name for focus element. Requires both focusClass and focusElement to do anything |
+| focusText | string | null | Focus element text. Requires both focusClass and focusElement to do anything | 
 | headerComponents | node | null | Extra elements to be rendered in header |
 
 #### Tab object
