@@ -2,6 +2,8 @@
 
 ## develop
 - [#543](https://github.com/City-of-Helsinki/servicemap-ui/pull/543) Add coordinate marker based on URL parameter
+- [#547](https://github.com/City-of-Helsinki/servicemap-ui/pull/547) Fix pagination accessibility
+- [#550](https://github.com/City-of-Helsinki/servicemap-ui/pull/550) Fix alert box semantic order to show close button after screen reader title
 
 ## v1.1.9
 - [#540](https://github.com/City-of-Helsinki/servicemap-ui/pull/540) Add postal code to unit contact info and address text utility
