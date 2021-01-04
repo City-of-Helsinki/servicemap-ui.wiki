@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- [#552](https://github.com/City-of-Helsinki/servicemap-ui/pull/552) Fix service tree selection focus problem
 
 ## v1.1.10
 - [#543](https://github.com/City-of-Helsinki/servicemap-ui/pull/543) Add coordinate marker based on URL parameter
