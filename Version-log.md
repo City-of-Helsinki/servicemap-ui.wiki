@@ -4,6 +4,7 @@
 - [#548](https://github.com/City-of-Helsinki/servicemap-ui/pull/548) Add new screen reader texts for AddressSearchBar when cleared and extra info
 - [#552](https://github.com/City-of-Helsinki/servicemap-ui/pull/552) Fix service tree selection focus problem
 - [#549](https://github.com/City-of-Helsinki/servicemap-ui/pull/549) Fix search view focus by adding jump link and removing automatic focus
+- [#556](https://github.com/City-of-Helsinki/servicemap-ui/pull/556) Fix feedback view accessibility
 
 ## v1.1.10
 - [#543](https://github.com/City-of-Helsinki/servicemap-ui/pull/543) Add coordinate marker based on URL parameter
