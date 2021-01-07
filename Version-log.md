@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- [#548](https://github.com/City-of-Helsinki/servicemap-ui/pull/548) Add new screen reader texts for AddressSearchBar when cleared and extra info
 - [#552](https://github.com/City-of-Helsinki/servicemap-ui/pull/552) Fix service tree selection focus problem
 
 ## v1.1.10
