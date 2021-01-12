@@ -6,6 +6,8 @@
 - [#549](https://github.com/City-of-Helsinki/servicemap-ui/pull/549) Fix search view focus by adding jump link and removing automatic focus
 - [#556](https://github.com/City-of-Helsinki/servicemap-ui/pull/556) Fix feedback view accessibility
 - [#557](https://github.com/City-of-Helsinki/servicemap-ui/pull/557) Add back button to area view
+- [#560](https://github.com/City-of-Helsinki/servicemap-ui/pull/560) Hide address view map button from screen readers
+- [#561](https://github.com/City-of-Helsinki/servicemap-ui/pull/561) Fix element roles
 
 ## v1.1.10
 - [#543](https://github.com/City-of-Helsinki/servicemap-ui/pull/543) Add coordinate marker based on URL parameter
