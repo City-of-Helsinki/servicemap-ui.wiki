@@ -23,7 +23,9 @@ Accessibility is varied based on your device and screen reader. In this section 
 ### Features that rely on sight for usability
 There are certain features that do require sight to be used. We've come to decision that these features need to be hidden from screen readers in order to avoid unusable features for people that rely on screen reader. This causes issue with some users who might use both screen reader and sight to operate the site. In these cases these people will not be able to access these features with keyboard since these are hidden from screen readers. This happens because when element is hidden from screen readers the software decides to remove all functionality from element.
 
-There might be some users who use screen reader and sight in unison. This can cause issues in certain cases. For example some interactive elements like buttons which have been hidden from screen readers because the feature it opens doesn't work for people without sight. In these cases we've had to make a decision on which users to prioritize. We've decided to use the WCAG's perspective to follow the information assistive technology gives rather than information reliant on individual user. This means keeping these elements hidden from screen readers because these features are not meant to be used without sight. (Example features: Measuring tool, Map related functionality)
+There might be some users who use screen reader and sight in unison. This can cause issues in certain cases. For example some interactive elements like buttons which have been hidden from screen readers because the feature it opens doesn't work for people without sight. In these cases we've had to make a decision on which users to prioritize.
+
+We've decided to use the WCAG's perspective to follow the information given by assistive technology rather than information reliant on individual user. This means keeping these elements hidden from screen readers because these features are not meant to be used without sight. (Example features: Measuring tool, Map related functionality)
 
 
 ## Useful links
