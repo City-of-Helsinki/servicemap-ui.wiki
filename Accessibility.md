@@ -8,6 +8,7 @@ Accessibility is varied based on your device and screen reader. In this section 
 | Android version  | Browser  | Information | 
 |---|---|---|
 | v7 |  chrome | Android 7 with TalkBack seems to not handle element selection well. If focus indicator is in a spot where the elment is not clickable click events are called on wrong elements. Skip to main content link dosn't work on v7 TalkBack. |  
+| v7 | chrome | Android 7 with TalkBack has issues with texts with multiple links in them like in address view. Trying to select one link seems to inteact with another link in the same area. |
 | v10 | chrome  | Android 10 seems to work mostly as intended.  |
 
 ### NVDA
