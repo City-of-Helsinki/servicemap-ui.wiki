@@ -13,6 +13,7 @@
 - [#565](https://github.com/City-of-Helsinki/servicemap-ui/pull/565) Fix area view crash
 - [#567](https://github.com/City-of-Helsinki/servicemap-ui/pull/567) Add Dynamic embed title and hide leaflet zoom and attribution controls
 - [#551](https://github.com/City-of-Helsinki/servicemap-ui/pull/551) Focus user back to tool menu when coming back from print or embedder view
+- [#568](https://github.com/City-of-Helsinki/servicemap-ui/pull/568) Add information for area view unit tab when district doesn't have any units to show
 
 ## v1.1.11
 - [#569](https://github.com/City-of-Helsinki/servicemap-ui/pull/569) Make ReadSpeaker url configurable
