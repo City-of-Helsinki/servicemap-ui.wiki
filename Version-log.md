@@ -10,6 +10,7 @@
 - [#561](https://github.com/City-of-Helsinki/servicemap-ui/pull/561) Fix element roles
 - [#562](https://github.com/City-of-Helsinki/servicemap-ui/pull/562) Fix alert box focus loss on closing
 - [#553](https://github.com/City-of-Helsinki/servicemap-ui/pull/553) Fix settings save losing focus and cancel not resetting current selection
+- [#565](https://github.com/City-of-Helsinki/servicemap-ui/pull/565) Fix area view crash
 
 ## v1.1.10
 - [#543](https://github.com/City-of-Helsinki/servicemap-ui/pull/543) Add coordinate marker based on URL parameter
