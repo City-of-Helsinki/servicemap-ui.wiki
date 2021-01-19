@@ -11,6 +11,7 @@
 - [#562](https://github.com/City-of-Helsinki/servicemap-ui/pull/562) Fix alert box focus loss on closing
 - [#553](https://github.com/City-of-Helsinki/servicemap-ui/pull/553) Fix settings save losing focus and cancel not resetting current selection
 - [#565](https://github.com/City-of-Helsinki/servicemap-ui/pull/565) Fix area view crash
+- [#567](https://github.com/City-of-Helsinki/servicemap-ui/pull/567) Add Dynamic embed title and hide leaflet zoom and attribution controls
 
 ## v1.1.11
 - [#569](https://github.com/City-of-Helsinki/servicemap-ui/pull/569) Make ReadSpeaker url configurable
