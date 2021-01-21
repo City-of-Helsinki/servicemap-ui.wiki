@@ -16,6 +16,7 @@
 - [#568](https://github.com/City-of-Helsinki/servicemap-ui/pull/568) Add information for area view unit tab when district doesn't have any units to show
 - [#564](https://github.com/City-of-Helsinki/servicemap-ui/pull/564) Improve focus handling in InfoView
 - [#572](https://github.com/City-of-Helsinki/servicemap-ui/pull/572) Fix to news info external url handling
+- [#570](https://github.com/City-of-Helsinki/servicemap-ui/pull/570) Add outdoor exercise link to unit view
 
 ## v1.1.11
 - [#569](https://github.com/City-of-Helsinki/servicemap-ui/pull/569) Make ReadSpeaker url configurable
