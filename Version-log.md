@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- [#574](https://github.com/City-of-Helsinki/servicemap-ui/pull/574) Fix broken TestCafe tests
 
 ## v1.1.12
 - [#548](https://github.com/City-of-Helsinki/servicemap-ui/pull/548) Add new screen reader texts for AddressSearchBar when cleared and extra info
