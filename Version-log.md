@@ -2,6 +2,7 @@
 
 ## develop
 - [#574](https://github.com/City-of-Helsinki/servicemap-ui/pull/574) Fix broken TestCafe tests
+- [#571](https://github.com/City-of-Helsinki/servicemap-ui/pull/571) Add screen reader jump links for mobile search suggestion view to give option for user to close suggestion view
 
 ## v1.1.12
 - [#548](https://github.com/City-of-Helsinki/servicemap-ui/pull/548) Add new screen reader texts for AddressSearchBar when cleared and extra info
