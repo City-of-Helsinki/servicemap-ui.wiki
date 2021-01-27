@@ -7,6 +7,8 @@
 - [#545](https://github.com/City-of-Helsinki/servicemap-ui/pull/575) Disable orthographic map
 - [#577](https://github.com/City-of-Helsinki/servicemap-ui/pull/577) Remove area object type from search results
 - [#578](https://github.com/City-of-Helsinki/servicemap-ui/pull/578) Add info page for Internet Explorer
+- [#576](https://github.com/City-of-Helsinki/servicemap-ui/pull/576) Create accordion component and use it on area view and service tree view
+- [#563](https://github.com/City-of-Helsinki/servicemap-ui/pull/563) Fix feedback view accessibility
 
 ## v1.1.12
 - [#548](https://github.com/City-of-Helsinki/servicemap-ui/pull/548) Add new screen reader texts for AddressSearchBar when cleared and extra info
