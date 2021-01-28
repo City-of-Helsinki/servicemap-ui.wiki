@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+
+# v1.1.13
 - [#574](https://github.com/City-of-Helsinki/servicemap-ui/pull/574) Fix broken TestCafe tests
 - [#571](https://github.com/City-of-Helsinki/servicemap-ui/pull/571) Add screen reader jump links for mobile search suggestion view to give option for user to close suggestion view
 - [#545](https://github.com/City-of-Helsinki/servicemap-ui/pull/545) Add close sidebar functionality
