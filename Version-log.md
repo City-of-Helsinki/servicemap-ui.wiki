@@ -87,14 +87,14 @@
 - [#503](https://github.com/City-of-Helsinki/servicemap-ui/pull/503) Fixed highlighted popup not showing properly on zoom change
 - [#502](https://github.com/City-of-Helsinki/servicemap-ui/pull/502) Improved address and transit markers on high contrast map
 
-# v1.1.3
+## v1.1.3
 - Changed DOMAIN_MAP_POSITIONS array splitting to use standardized format
 - Fixed breaking mobile sticky element
 - Fixed division fetching to use proper ocd_id
 - Fixed unit geometry drawing to show when highlighted unit selected
 - Improve distance measuring line accessibility
 
-# v1.1.2
+## v1.1.2
 - Added configuration option to get accessibility sentences from PTV
 - Fix incorrect school year data on area view
 - Change marker clustering to use react-like solution
