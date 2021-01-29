@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- [#581](https://github.com/City-of-Helsinki/servicemap-ui/pull/581) Hide description <br> elements from screen readers
 
 ## v1.1.13
 - [#574](https://github.com/City-of-Helsinki/servicemap-ui/pull/574) Fix broken TestCafe tests
