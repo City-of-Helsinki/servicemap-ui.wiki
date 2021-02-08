@@ -4,7 +4,7 @@
 - [#581](https://github.com/City-of-Helsinki/servicemap-ui/pull/581) Hide description <br> elements from screen readers
 - [#584](https://github.com/City-of-Helsinki/servicemap-ui/pull/584) Change accessibility statement text
 - [#586](https://github.com/City-of-Helsinki/servicemap-ui/pull/586) Avoid service_nodes when setting searchbar initialSearchValue
-- [#589](https://github.com/City-of-Helsinki/servicemap-ui/pull/589) New previousSearch functionality
+- [#589](https://github.com/City-of-Helsinki/servicemap-ui/pull/589) New previous search suggestion functionality
 
 ## v1.1.13
 - [#574](https://github.com/City-of-Helsinki/servicemap-ui/pull/574) Fix broken TestCafe tests
