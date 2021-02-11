@@ -6,6 +6,7 @@
 - [#586](https://github.com/City-of-Helsinki/servicemap-ui/pull/586) Avoid service_nodes when setting searchbar initialSearchValue
 - [#589](https://github.com/City-of-Helsinki/servicemap-ui/pull/589) New previous search suggestion functionality
 - [#591](https://github.com/City-of-Helsinki/servicemap-ui/pull/591) Changeed embedder city settings to reflect settings and use checkboxes
+- [#596](https://github.com/City-of-Helsinki/servicemap-ui/pull/596) Fix missing translations for tool menu
 
 ## v1.1.13
 - [#574](https://github.com/City-of-Helsinki/servicemap-ui/pull/574) Fix broken TestCafe tests
