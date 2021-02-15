@@ -13,6 +13,7 @@
 - [#590](https://github.com/City-of-Helsinki/servicemap-ui/pull/590) Fix mobile map usability
 - [#599](https://github.com/City-of-Helsinki/servicemap-ui/pull/599) Add nature area popups to area view
 - [#597](https://github.com/City-of-Helsinki/servicemap-ui/pull/597) Change frontpage to show 2 news items
+- [#602](https://github.com/City-of-Helsinki/servicemap-ui/pull/602) Update sentry ignore list
 
 ## v1.1.13
 - [#574](https://github.com/City-of-Helsinki/servicemap-ui/pull/574) Fix broken TestCafe tests
