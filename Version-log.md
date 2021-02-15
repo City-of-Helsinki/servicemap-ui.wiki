@@ -5,7 +5,7 @@
 - [#584](https://github.com/City-of-Helsinki/servicemap-ui/pull/584) Change accessibility statement text
 - [#586](https://github.com/City-of-Helsinki/servicemap-ui/pull/586) Avoid service_nodes when setting searchbar initialSearchValue
 - [#589](https://github.com/City-of-Helsinki/servicemap-ui/pull/589) New previous search suggestion functionality
-- [#591](https://github.com/City-of-Helsinki/servicemap-ui/pull/591) Changeed embedder city settings to reflect settings and use checkboxes
+- [#591](https://github.com/City-of-Helsinki/servicemap-ui/pull/591) Changed embedder city settings to reflect settings and use checkboxes
 - [#596](https://github.com/City-of-Helsinki/servicemap-ui/pull/596) Fix missing translations for tool menu
 - [#594](https://github.com/City-of-Helsinki/servicemap-ui/pull/594) Fix unit focus to adjust to MultiPolygon geometry
 - [#593](https://github.com/City-of-Helsinki/servicemap-ui/pull/593) Fix paginated list's page parameter handling
