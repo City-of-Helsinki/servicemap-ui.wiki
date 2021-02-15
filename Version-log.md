@@ -11,6 +11,7 @@
 - [#593](https://github.com/City-of-Helsinki/servicemap-ui/pull/593) Fix paginated list's page parameter handling
 - [#598](https://github.com/City-of-Helsinki/servicemap-ui/pull/598) Refactor i18n object to LocaleUtility
 - [#590](https://github.com/City-of-Helsinki/servicemap-ui/pull/590) Fix mobile map usability
+- [#599](https://github.com/City-of-Helsinki/servicemap-ui/pull/599) Add nature area popups to area view
 
 ## v1.1.13
 - [#574](https://github.com/City-of-Helsinki/servicemap-ui/pull/574) Fix broken TestCafe tests
