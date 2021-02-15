@@ -10,6 +10,7 @@
 - [#594](https://github.com/City-of-Helsinki/servicemap-ui/pull/594) Fix unit focus to adjust to MultiPolygon geometry
 - [#593](https://github.com/City-of-Helsinki/servicemap-ui/pull/593) Fix paginated list's page parameter handling
 - [#598](https://github.com/City-of-Helsinki/servicemap-ui/pull/598) Refactor i18n object to LocaleUtility
+- [#590](https://github.com/City-of-Helsinki/servicemap-ui/pull/590) Fix mobile map usability
 
 ## v1.1.13
 - [#574](https://github.com/City-of-Helsinki/servicemap-ui/pull/574) Fix broken TestCafe tests
