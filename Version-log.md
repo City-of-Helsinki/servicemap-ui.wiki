@@ -16,7 +16,7 @@
 - [#602](https://github.com/City-of-Helsinki/servicemap-ui/pull/602) Update sentry ignore list
 - [#603](https://github.com/City-of-Helsinki/servicemap-ui/pull/603) Update area button text
 - [#604](https://github.com/City-of-Helsinki/servicemap-ui/pull/604) Fix issue with search history breaking if old data existed in object
-
+- [#592](https://github.com/City-of-Helsinki/servicemap-ui/pull/592) Improve search suggestion navigation accessibility for screen readers
 ## v1.1.13
 - [#574](https://github.com/City-of-Helsinki/servicemap-ui/pull/574) Fix broken TestCafe tests
 - [#571](https://github.com/City-of-Helsinki/servicemap-ui/pull/571) Add screen reader jump links for mobile search suggestion view to give option for user to close suggestion view
