@@ -6,6 +6,7 @@
 - [#609](https://github.com/City-of-Helsinki/servicemap-ui/pull/609) Cookiehub code snippets
 - [#606](https://github.com/City-of-Helsinki/servicemap-ui/pull/606) Add translated and contrast versions for home logos
 - [#611](https://github.com/City-of-Helsinki/servicemap-ui/pull/611) Fix feedback back button functionality to take user back to unit view
+- [#612](https://github.com/City-of-Helsinki/servicemap-ui/pull/612) Update children's hospital links and texts
 
 ## v1.1.14
 - [#581](https://github.com/City-of-Helsinki/servicemap-ui/pull/581) Hide description `<br />` elements from screen readers
