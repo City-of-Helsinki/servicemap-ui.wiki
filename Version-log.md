@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+- [#608](https://github.com/City-of-Helsinki/servicemap-ui/pull/608) Add proper error when invalid url is given for fetch
+
 ## v1.1.15
 - [#605](https://github.com/City-of-Helsinki/servicemap-ui/pull/605) Add area view button's translations
 - [#610](https://github.com/City-of-Helsinki/servicemap-ui/pull/610) Use source-maps on development mode
