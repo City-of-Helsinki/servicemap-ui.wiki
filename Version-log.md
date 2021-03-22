@@ -4,6 +4,11 @@
 - [#608](https://github.com/City-of-Helsinki/servicemap-ui/pull/608) Add proper error when invalid url is given for fetch
 - [#607](https://github.com/City-of-Helsinki/servicemap-ui/pull/607) Add social media meta tags
 - [#616](https://github.com/City-of-Helsinki/servicemap-ui/pull/616) Show settings as text on top bar and mobile drawer menu
+- [#624](https://github.com/City-of-Helsinki/servicemap-ui/pull/624) Update accessibility test
+- [#623](https://github.com/City-of-Helsinki/servicemap-ui/pull/623) Add timeout to search
+- [#620](https://github.com/City-of-Helsinki/servicemap-ui/pull/620) Fix multiple popup issue
+- [#618](https://github.com/City-of-Helsinki/servicemap-ui/pull/618) Improve address view unit handling
+
 
 ## v1.1.15
 - [#605](https://github.com/City-of-Helsinki/servicemap-ui/pull/605) Add area view button's translations
