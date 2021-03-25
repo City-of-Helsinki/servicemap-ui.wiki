@@ -9,6 +9,8 @@
 - [#620](https://github.com/City-of-Helsinki/servicemap-ui/pull/620) Fix multiple popup issue
 - [#618](https://github.com/City-of-Helsinki/servicemap-ui/pull/618) Improve address view unit handling
 - [#621](https://github.com/City-of-Helsinki/servicemap-ui/pull/621) New area view
+- [#627](https://github.com/City-of-Helsinki/servicemap-ui/pull/627) Add new parking area type to area view
+- [#626](https://github.com/City-of-Helsinki/servicemap-ui/pull/626) Add division id to protection division names
 
 
 ## v1.1.15
