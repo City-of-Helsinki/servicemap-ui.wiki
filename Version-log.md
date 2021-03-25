@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+
+## v1.2.0
 - [#608](https://github.com/City-of-Helsinki/servicemap-ui/pull/608) Add proper error when invalid url is given for fetch
 - [#607](https://github.com/City-of-Helsinki/servicemap-ui/pull/607) Add social media meta tags
 - [#616](https://github.com/City-of-Helsinki/servicemap-ui/pull/616) Show settings as text on top bar and mobile drawer menu
