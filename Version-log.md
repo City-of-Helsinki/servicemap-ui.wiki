@@ -2,6 +2,9 @@
 
 ## develop
 
+## v1.2.1
+- [#630](https://github.com/City-of-Helsinki/servicemap-ui/pull/630) Fix address search bar results
+
 ## v1.2.0
 - [#608](https://github.com/City-of-Helsinki/servicemap-ui/pull/608) Add proper error when invalid url is given for fetch
 - [#607](https://github.com/City-of-Helsinki/servicemap-ui/pull/607) Add social media meta tags
