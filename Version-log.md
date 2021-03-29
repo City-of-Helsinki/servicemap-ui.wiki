@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+
+## v1.2.2
 - [#633](https://github.com/City-of-Helsinki/servicemap-ui/pull/633) Fix nature area links
 
 ## v1.2.1
