@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- [#633](https://github.com/City-of-Helsinki/servicemap-ui/pull/633) Fix nature area links
 
 ## v1.2.1
 - [#630](https://github.com/City-of-Helsinki/servicemap-ui/pull/630) Fix address search bar results
