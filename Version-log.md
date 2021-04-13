@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+
+## v1.2.3
 - [#641](https://github.com/City-of-Helsinki/servicemap-ui/pull/641) Fix error caused by opening service accordion
 - [#640](https://github.com/City-of-Helsinki/servicemap-ui/pull/640) Fix hide sidebar button colors
 - [#639](https://github.com/City-of-Helsinki/servicemap-ui/pull/639) Fix unit services tab showing previous unit services
