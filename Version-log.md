@@ -1,6 +1,10 @@
 # Version log
 
 ## develop
+- [#641](https://github.com/City-of-Helsinki/servicemap-ui/pull/641) Fix error caused by opening service accordion
+- [#640](https://github.com/City-of-Helsinki/servicemap-ui/pull/640) Fix hide sidebar button colors
+- [#639](https://github.com/City-of-Helsinki/servicemap-ui/pull/639) Fix unit services tab showing previous unit services
+- [#638](https://github.com/City-of-Helsinki/servicemap-ui/pull/638) Fix print view crash caused by transit icons
 
 ## v1.2.2
 - [#633](https://github.com/City-of-Helsinki/servicemap-ui/pull/633) Fix nature area links
