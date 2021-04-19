@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- [#637](https://github.com/City-of-Helsinki/servicemap-ui/pull/637) Add SEO descriptions
 
 ## v1.2.3
 - [#641](https://github.com/City-of-Helsinki/servicemap-ui/pull/641) Fix error caused by opening service accordion
