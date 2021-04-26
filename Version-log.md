@@ -4,6 +4,7 @@
 - [#637](https://github.com/City-of-Helsinki/servicemap-ui/pull/637) Add SEO descriptions
 - [#644](https://github.com/City-of-Helsinki/servicemap-ui/pull/644) Remove search results from unit page
 - [#646](https://github.com/City-of-Helsinki/servicemap-ui/pull/646) Improve unit popup distance text
+- [#643](https://github.com/City-of-Helsinki/servicemap-ui/pull/643) Add unit entrances
 
 ## v1.2.3
 - [#641](https://github.com/City-of-Helsinki/servicemap-ui/pull/641) Fix error caused by opening service accordion
