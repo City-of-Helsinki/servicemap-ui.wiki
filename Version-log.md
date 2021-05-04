@@ -9,6 +9,7 @@
 - [#632](https://github.com/City-of-Helsinki/servicemap-ui/pull/632) Update class components to function components
 - [#658](https://github.com/City-of-Helsinki/servicemap-ui/pull/658) Change finnish and english texts for search result jump link
 - [#650](https://github.com/City-of-Helsinki/servicemap-ui/pull/650) Add missing html page titles
+- [#651](https://github.com/City-of-Helsinki/servicemap-ui/pull/651) Fix old serviceman link text
 
 ## v1.2.3
 - [#641](https://github.com/City-of-Helsinki/servicemap-ui/pull/641) Fix error caused by opening service accordion
