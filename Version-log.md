@@ -2,7 +2,7 @@
 
 ## develop
 - [#637](https://github.com/City-of-Helsinki/servicemap-ui/pull/637) Add SEO descriptions
-- [#644](https://github.com/City-of-Helsinki/servicemap-ui/pull/644) Remove search results from unit page
+- [#644](https://github.com/City-of-Helsinki/servicemap-ui/pull/644) Remove search results from unit page map
 - [#646](https://github.com/City-of-Helsinki/servicemap-ui/pull/646) Improve unit popup distance text
 - [#643](https://github.com/City-of-Helsinki/servicemap-ui/pull/643) Add unit entrances
 - [#645](https://github.com/City-of-Helsinki/servicemap-ui/pull/645) New title bar styles
