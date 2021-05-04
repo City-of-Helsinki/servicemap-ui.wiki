@@ -9,7 +9,7 @@
 - [#632](https://github.com/City-of-Helsinki/servicemap-ui/pull/632) Update class components to function components
 - [#658](https://github.com/City-of-Helsinki/servicemap-ui/pull/658) Change finnish and english texts for search result jump link
 - [#650](https://github.com/City-of-Helsinki/servicemap-ui/pull/650) Add missing html page titles
-- [#651](https://github.com/City-of-Helsinki/servicemap-ui/pull/651) Fix old serviceman link text
+- [#651](https://github.com/City-of-Helsinki/servicemap-ui/pull/651) Fix old servicemap link text
 - [#649](https://github.com/City-of-Helsinki/servicemap-ui/pull/649) Fix drawer menu accessibility
 - [#656](https://github.com/City-of-Helsinki/servicemap-ui/pull/656) Add title bar to service tree view
 
