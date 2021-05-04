@@ -7,6 +7,7 @@
 - [#643](https://github.com/City-of-Helsinki/servicemap-ui/pull/643) Add unit entrances
 - [#645](https://github.com/City-of-Helsinki/servicemap-ui/pull/645) New title bar styles
 - [#632](https://github.com/City-of-Helsinki/servicemap-ui/pull/632) Update class components to function components
+- [#658](https://github.com/City-of-Helsinki/servicemap-ui/pull/658) Change finnish and english texts for search result jump link
 
 ## v1.2.3
 - [#641](https://github.com/City-of-Helsinki/servicemap-ui/pull/641) Fix error caused by opening service accordion
