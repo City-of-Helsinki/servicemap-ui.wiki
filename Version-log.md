@@ -12,6 +12,7 @@
 - [#651](https://github.com/City-of-Helsinki/servicemap-ui/pull/651) Fix old servicemap link text
 - [#649](https://github.com/City-of-Helsinki/servicemap-ui/pull/649) Fix drawer menu accessibility
 - [#656](https://github.com/City-of-Helsinki/servicemap-ui/pull/656) Add title bar to service tree view
+- [#652](https://github.com/City-of-Helsinki/servicemap-ui/pull/652) Change logo button label and role and make visibile for assistive technologies
 
 ## v1.2.3
 - [#641](https://github.com/City-of-Helsinki/servicemap-ui/pull/641) Fix error caused by opening service accordion
