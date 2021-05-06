@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+
+## v1.2.4
 - [#637](https://github.com/City-of-Helsinki/servicemap-ui/pull/637) Add SEO descriptions
 - [#644](https://github.com/City-of-Helsinki/servicemap-ui/pull/644) Remove search results from unit page map
 - [#646](https://github.com/City-of-Helsinki/servicemap-ui/pull/646) Improve unit popup distance text
