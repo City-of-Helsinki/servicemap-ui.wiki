@@ -6,6 +6,9 @@
 - [#595](https://github.com/City-of-Helsinki/servicemap-ui/pull/595) New error message page
 - [#662](https://github.com/City-of-Helsinki/servicemap-ui/pull/662) Remove duplicate unit feedback links
 - [#654](https://github.com/City-of-Helsinki/servicemap-ui/pull/654) Fix top bar settings button roles
+- [#665](https://github.com/City-of-Helsinki/servicemap-ui/pull/665) Bump url-parse from 1.4.5 to 1.5.1
+- [#655](https://github.com/City-of-Helsinki/servicemap-ui/pull/655) Bump ssri from 6.0.1 to 6.0.2
+- [#664](https://github.com/City-of-Helsinki/servicemap-ui/pull/664) Bump handlebars from 4.5.3 to 4.7.7
 
 ## v1.2.4
 - [#637](https://github.com/City-of-Helsinki/servicemap-ui/pull/637) Add SEO descriptions
