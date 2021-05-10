@@ -4,6 +4,7 @@
 - [#661](https://github.com/City-of-Helsinki/servicemap-ui/pull/661) Fix area view element accessibility
 - [#663](https://github.com/City-of-Helsinki/servicemap-ui/pull/663) Fix embedder copy field accessibility
 - [#595](https://github.com/City-of-Helsinki/servicemap-ui/pull/595) New error message page
+- [#662](https://github.com/City-of-Helsinki/servicemap-ui/pull/662) Remove duplicate unit feedback links
 
 ## v1.2.4
 - [#637](https://github.com/City-of-Helsinki/servicemap-ui/pull/637) Add SEO descriptions
