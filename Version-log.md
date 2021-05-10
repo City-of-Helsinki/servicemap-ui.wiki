@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- [#661](https://github.com/City-of-Helsinki/servicemap-ui/pull/661) Fix area view element accessibility
 
 ## v1.2.4
 - [#637](https://github.com/City-of-Helsinki/servicemap-ui/pull/637) Add SEO descriptions
