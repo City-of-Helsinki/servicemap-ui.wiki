@@ -2,6 +2,7 @@
 
 ## develop
 - [#672](https://github.com/City-of-Helsinki/servicemap-ui/pull/672) Add dynamic aria-label for contrast change button
+- [#671](https://github.com/City-of-Helsinki/servicemap-ui/pull/671) Add focus indicator to map
 
 ## v1.2.5
 - [#661](https://github.com/City-of-Helsinki/servicemap-ui/pull/661) Fix area view element accessibility
