@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- [#672](https://github.com/City-of-Helsinki/servicemap-ui/pull/672) Add dynamic aria-label for contrast change button
 
 ## v1.2.5
 - [#661](https://github.com/City-of-Helsinki/servicemap-ui/pull/661) Fix area view element accessibility
