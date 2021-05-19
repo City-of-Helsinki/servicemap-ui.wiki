@@ -7,6 +7,7 @@
 - [#673](https://github.com/City-of-Helsinki/servicemap-ui/pull/673) Fix map control buttons focus problem
 - [#674](https://github.com/City-of-Helsinki/servicemap-ui/pull/674) Change embedder tool language selection text
 - [#670](https://github.com/City-of-Helsinki/servicemap-ui/pull/670) Remove transit stop icons from screen readers
+- [#668](https://github.com/City-of-Helsinki/servicemap-ui/pull/668) Bump lodash from 4.17.20 to 4.17.21
 
 ## v1.2.5
 - [#661](https://github.com/City-of-Helsinki/servicemap-ui/pull/661) Fix area view element accessibility
