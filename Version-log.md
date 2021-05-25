@@ -9,6 +9,7 @@
 - [#670](https://github.com/City-of-Helsinki/servicemap-ui/pull/670) Remove transit stop icons from screen readers
 - [#668](https://github.com/City-of-Helsinki/servicemap-ui/pull/668) Bump lodash from 4.17.20 to 4.17.21
 - [#636](https://github.com/City-of-Helsinki/servicemap-ui/pull/636) Create sitemap. Hide some pages from search engine crawlers
+- [#677](https://github.com/City-of-Helsinki/servicemap-ui/pull/677) Prevent AccessibilityInfo rendering if unit doesn't exist
 
 ## v1.2.5
 - [#661](https://github.com/City-of-Helsinki/servicemap-ui/pull/661) Fix area view element accessibility
