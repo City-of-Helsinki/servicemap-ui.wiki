@@ -10,6 +10,8 @@
 - [#668](https://github.com/City-of-Helsinki/servicemap-ui/pull/668) Bump lodash from 4.17.20 to 4.17.21
 - [#636](https://github.com/City-of-Helsinki/servicemap-ui/pull/636) Create sitemap. Hide some pages from search engine crawlers
 - [#677](https://github.com/City-of-Helsinki/servicemap-ui/pull/677) Prevent AccessibilityInfo rendering if unit doesn't exist
+- [#678](https://github.com/City-of-Helsinki/servicemap-ui/pull/678) Hide map completely from screen readers
+- [#676](https://github.com/City-of-Helsinki/servicemap-ui/pull/676) Use correct locale parameter on embedder locale text
 
 ## v1.2.5
 - [#661](https://github.com/City-of-Helsinki/servicemap-ui/pull/661) Fix area view element accessibility
