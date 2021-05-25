@@ -12,6 +12,7 @@
 - [#677](https://github.com/City-of-Helsinki/servicemap-ui/pull/677) Prevent AccessibilityInfo rendering if unit doesn't exist
 - [#678](https://github.com/City-of-Helsinki/servicemap-ui/pull/678) Hide map completely from screen readers
 - [#676](https://github.com/City-of-Helsinki/servicemap-ui/pull/676) Use correct locale parameter on embedder locale text
+- [#679](https://github.com/City-of-Helsinki/servicemap-ui/pull/679) Disable search engine crawling on staging
 
 ## v1.2.5
 - [#661](https://github.com/City-of-Helsinki/servicemap-ui/pull/661) Fix area view element accessibility
