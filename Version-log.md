@@ -2,7 +2,7 @@
 
 ## develop
 
-## v1.2.5
+## v1.2.6
 - [#672](https://github.com/City-of-Helsinki/servicemap-ui/pull/672) Add dynamic aria-label for contrast change button
 - [#671](https://github.com/City-of-Helsinki/servicemap-ui/pull/671) Add focus indicator to map
 - [#669](https://github.com/City-of-Helsinki/servicemap-ui/pull/669) Bump hosted-git-info from 2.7.1 to 2.8.9
