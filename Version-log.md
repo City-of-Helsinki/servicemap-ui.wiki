@@ -2,6 +2,7 @@
 
 ## develop
 - [#683](https://github.com/City-of-Helsinki/servicemap-ui/pull/683) Improved embedded view
+- [#684](https://github.com/City-of-Helsinki/servicemap-ui/pull/684) Add missing data consent
 
 ## v1.2.6
 - [#672](https://github.com/City-of-Helsinki/servicemap-ui/pull/672) Add dynamic aria-label for contrast change button
