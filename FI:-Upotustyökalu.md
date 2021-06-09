@@ -5,8 +5,8 @@ verkkosivua.
 
 # Upotustyökalu
 
-~~Toistaiseksi upotustyökalu löytyy vain vanhasta palvelukartasta.~~ Yksittäiset upotukset on helpointa tehdä vanhan Palvelukartan upotustyökalun
-avulla. Kun kartta on haluamassasi näkymässä, klikkaa kartan oikeassa
+~~Toistaiseksi upotustyökalu löytyy vain vanhasta palvelukartasta. Yksittäiset upotukset on helpointa tehdä vanhan Palvelukartan upotustyökalun
+avulla.~~ Kun kartta on haluamassasi näkymässä, klikkaa kartan oikeassa
 alakulmassa olevaa nappia jossa on upotuskoodin kaltainen kuvake. Pääset esikatselemaan, miltä äskeisen näkymän upotettu versio
 näyttäisi. Voit myös säätää upotuksen kokoa ja muita
 asetuksia. Lopuksi voit kopioida sivun alalaidassa olevan upotuskoodin
