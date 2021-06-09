@@ -2,7 +2,10 @@
 
 ## develop
 - [#683](https://github.com/City-of-Helsinki/servicemap-ui/pull/683) Improved embedded view
-- [#684](https://github.com/City-of-Helsinki/servicemap-ui/pull/684) Add missing data consent
+- [#684](https://github.com/City-of-Helsinki/servicemap-ui/pull/684) Added missing data consent
+- [#648](https://github.com/City-of-Helsinki/servicemap-ui/pull/648) Added area suggestions to search bar
+- [#686](https://github.com/City-of-Helsinki/servicemap-ui/pull/686) New area view high contrast borders
+- [#685](https://github.com/City-of-Helsinki/servicemap-ui/pull/685) Improved area view hover
 
 ## v1.2.6
 - [#672](https://github.com/City-of-Helsinki/servicemap-ui/pull/672) Add dynamic aria-label for contrast change button
