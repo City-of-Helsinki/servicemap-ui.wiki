@@ -6,6 +6,7 @@
 - [#648](https://github.com/City-of-Helsinki/servicemap-ui/pull/648) Added area suggestions to search bar
 - [#686](https://github.com/City-of-Helsinki/servicemap-ui/pull/686) New area view high contrast borders
 - [#685](https://github.com/City-of-Helsinki/servicemap-ui/pull/685) Improved area view hover
+- [#689](https://github.com/City-of-Helsinki/servicemap-ui/pull/689) New event search embedding functionality
 
 ## v1.2.6
 - [#672](https://github.com/City-of-Helsinki/servicemap-ui/pull/672) Add dynamic aria-label for contrast change button
