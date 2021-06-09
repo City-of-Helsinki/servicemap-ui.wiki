@@ -12,12 +12,12 @@ näyttäisi. Voit myös säätää upotuksen kokoa ja muita
 asetuksia. Lopuksi voit kopioida sivun alalaidassa olevan upotuskoodin
 osaksi haluamaasi sivua.
 
-Pääkaupunkiseudun palvelukartan vanhan versio on osoitteessa
+~~Pääkaupunkiseudun palvelukartan vanhan versio on osoitteessa
 [http://palvelukartta-vanha.hel.fi](http://palvelukartta-vanha.hel.fi). Ruotsinkielinen
 versio palvelukartasta löytyy osoitteesta [http://palvelukartta-vanha.hel.fi/?lang=sv](http://palvelukartta-vanha.hel.fi/?lang=sv) ja
-englanninkielinen osoitteesta [http://palvelukartta-vanha.hel.fi/?lang=en](http://palvelukartta-vanha.hel.fi/?lang=en).
+englanninkielinen osoitteesta [http://palvelukartta-vanha.hel.fi/?lang=en](http://palvelukartta-vanha.hel.fi/?lang=en).~~
 
-Upotuslinkistä pitää vain muistaa vaihtaa `palvelukartta-vanha.hel.fi` uuteen osoitteeseen `palvelukartta.hel.fi/:kieli` jossa :kieli on `fi`, `en` tai `sv`
+~~Upotuslinkistä pitää vain muistaa vaihtaa `palvelukartta-vanha.hel.fi` uuteen osoitteeseen `palvelukartta.hel.fi/:kieli` jossa :kieli on `fi`, `en` tai `sv`~~
 
 # Upotusnäkymien osoitteet
 
