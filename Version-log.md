@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+
+## v1.2.7
 - [#683](https://github.com/City-of-Helsinki/servicemap-ui/pull/683) Improved embedded view
 - [#684](https://github.com/City-of-Helsinki/servicemap-ui/pull/684) Added missing data consent
 - [#648](https://github.com/City-of-Helsinki/servicemap-ui/pull/648) Added area suggestions to search bar
