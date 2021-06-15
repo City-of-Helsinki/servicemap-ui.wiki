@@ -2,6 +2,7 @@
 
 ## develop
 - [#693](https://github.com/City-of-Helsinki/servicemap-ui/pull/693) Added map centering to event view
+- [#694](https://github.com/City-of-Helsinki/servicemap-ui/pull/694) Fixed embedded nature area popups
 
 ## v1.2.7
 - [#683](https://github.com/City-of-Helsinki/servicemap-ui/pull/683) Improved embedded view
