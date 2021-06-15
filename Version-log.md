@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- [#693](https://github.com/City-of-Helsinki/servicemap-ui/pull/693) Added map centering to event view
 
 ## v1.2.7
 - [#683](https://github.com/City-of-Helsinki/servicemap-ui/pull/683) Improved embedded view
