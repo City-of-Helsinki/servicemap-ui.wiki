@@ -5,6 +5,7 @@
 - [#694](https://github.com/City-of-Helsinki/servicemap-ui/pull/694) Fixed duplicate division data on area view
 - [#695](https://github.com/City-of-Helsinki/servicemap-ui/pull/695) Fixed embedded nature area missing popup
 - [#696](https://github.com/City-of-Helsinki/servicemap-ui/pull/696) Added feedback button back to private units
+- [#697](https://github.com/City-of-Helsinki/servicemap-ui/pull/697) Added missing units to area view unit list
 
 ## v1.2.7
 - [#683](https://github.com/City-of-Helsinki/servicemap-ui/pull/683) Improved embedded view
