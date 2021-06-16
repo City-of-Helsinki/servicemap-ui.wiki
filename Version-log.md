@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+
+## v1.2.8
 - [#693](https://github.com/City-of-Helsinki/servicemap-ui/pull/693) Added map centering to event view
 - [#694](https://github.com/City-of-Helsinki/servicemap-ui/pull/694) Fixed duplicate division data on area view
 - [#695](https://github.com/City-of-Helsinki/servicemap-ui/pull/695) Fixed embedded nature area missing popup
