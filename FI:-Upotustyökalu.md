@@ -143,7 +143,7 @@ muoto tukee pilkulla eroteltuna useaa kaupunginosaa, esimerkiksi
 
     http://palvelukartta.hel.fi/fi/embed/search?service_node=1065,1066,1062
 
-`service_node` on lista palvelujen id arvoja jotka on erotettu pilkuilla. Tätä hakua käytetään kun palveluluettelosta valitaan palveluita jotak halutaan hakea
+`service_node` on lista palvelujen id arvoja jotka on erotettu pilkuilla. Tätä hakua käytetään kun palveluluettelosta valitaan palveluita joita halutaan hakea
 
 ### Katuosoite
 
