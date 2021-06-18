@@ -5,8 +5,8 @@ verkkosivua.
 
 # Upotustyökalu
 
-Kun kartta on haluamassasi näkymässä, klikkaa kartan oikeassa
-alakulmassa olevaa nappia jossa on upotuskoodin kaltainen kuvake. Pääset esikatselemaan, miltä äskeisen näkymän upotettu versio
+Kun kartta on haluamassasi näkymässä, klikkaa sivun oikeassa
+yläkulmassa olevaa menu nappia. Menusta löytyy upotustyökalu. Pääset esikatselemaan, miltä äskeisen näkymän upotettu versio
 näyttäisi. Voit myös säätää upotuksen kokoa ja muita
 asetuksia. Lopuksi voit kopioida sivun alalaidassa olevan upotuskoodin
 osaksi haluamaasi sivua.
@@ -106,7 +106,7 @@ käyttöliittymässä tai upotustyökalussa.
 
 `:id` on toimipisteen tunnus.
 
-### Toimipisteet, jotka tarjoavat tiettyjä palveluita
+### Toimipisteet, jotka tarjoavat tiettyä palvelua
 
     http://palvelukartta.hel.fi/fi/embed/service/:id
 
@@ -138,6 +138,12 @@ muoto tukee pilkulla eroteltuna useaa kaupunginosaa, esimerkiksi
     http://palvelukartta.hel.fi/fi/embed/search?q=:hakutermi
 
 `:hakutermi` on vapaatekstihaun parametri.
+
+### Palveluiden haku
+
+    http://palvelukartta.hel.fi/fi/embed/search?service_node=1065,1066,1062
+
+`service_node` on lista palvelujen id arvoja jotka on erotettu pilkuilla. Tätä hakua käytetään kun palveluluettelosta valitaan palveluita jotak halutaan hakea
 
 ### Katuosoite
 
