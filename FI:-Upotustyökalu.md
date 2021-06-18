@@ -152,6 +152,23 @@ muoto tukee pilkulla eroteltuna useaa kaupunginosaa, esimerkiksi
 `:municipality` on kunta, `:street` kadunnimi ja `:number` osoitteen
 numero-osa.
 
+### Alueet
+#### Palvelualueen upotus
+    http://palvelukartta.hel.fi/fi/embed/area?selected=health_station_district&lat=60.2049198&lng=24.8995213
+
+`selected` on alueen id (administrative division type palvelukartan rajapinnassa).
+
+Vaihtoehtoiset arvot: `lat` valitun osoiteen latitude-koordinaatti ja `lng` valitun osoitteen longitude-koordinaatti
+numero-osa.
+
+#### Maantieteellisen alueen upotus
+    https://palvelukartta.hel.fi/fi/embedder/area?selected=neighborhood&districts=ocd-division/country:fi/kunta:helsinki/kaupunginosa:012,ocd-division/country:fi/kunta:helsinki/kaupunginosa:006&services=57,125,155
+Maantieteellisten alueiden upotuksessa voidaan käyttää lisäarvoja, joiden avulla näytetään tiettyjä alueita ja niiden toimipisteitä:
+
+* `districts` on lista alueiden id:istä (administrative division palvelukartan rajapinnassa), joka määrittää mitkä alueet ovat valittuna.
+* `services` on lista palveluista (id:t), joiden toimipisteet halutaan näyttää valittujen alueiden sisällä. Arvon pois jättäminen näyttää kaikki toimipisteet alueella.
+
+
 ## Muut upotukset
 
 ### Tapahtumien upotus avainsanalla
