@@ -5,19 +5,12 @@ verkkosivua.
 
 # Upotustyökalu
 
-~~Toistaiseksi upotustyökalu löytyy vain vanhasta palvelukartasta. Yksittäiset upotukset on helpointa tehdä vanhan Palvelukartan upotustyökalun
-avulla.~~ Kun kartta on haluamassasi näkymässä, klikkaa kartan oikeassa
+Kun kartta on haluamassasi näkymässä, klikkaa kartan oikeassa
 alakulmassa olevaa nappia jossa on upotuskoodin kaltainen kuvake. Pääset esikatselemaan, miltä äskeisen näkymän upotettu versio
 näyttäisi. Voit myös säätää upotuksen kokoa ja muita
 asetuksia. Lopuksi voit kopioida sivun alalaidassa olevan upotuskoodin
 osaksi haluamaasi sivua.
 
-~~Pääkaupunkiseudun palvelukartan vanhan versio on osoitteessa
-[http://palvelukartta-vanha.hel.fi](http://palvelukartta-vanha.hel.fi). Ruotsinkielinen
-versio palvelukartasta löytyy osoitteesta [http://palvelukartta-vanha.hel.fi/?lang=sv](http://palvelukartta-vanha.hel.fi/?lang=sv) ja
-englanninkielinen osoitteesta [http://palvelukartta-vanha.hel.fi/?lang=en](http://palvelukartta-vanha.hel.fi/?lang=en).~~
-
-~~Upotuslinkistä pitää vain muistaa vaihtaa `palvelukartta-vanha.hel.fi` uuteen osoitteeseen `palvelukartta.hel.fi/:kieli` jossa :kieli on `fi`, `en` tai `sv`~~
 
 # Upotusnäkymien osoitteet
 
@@ -37,8 +30,9 @@ itse palvelukartallakin. Suomenkieliset upotusosoitteet alkavat siis
 
 ## Yleiset parametrit
 
+### Taustakartta
 Kaikissa upotusnäkymissä voi käyttää seuraavia valinnaisia
-query-parametreja URL-osoittessa.
+query-parametreja URL-osoittessa. Osa parametreista löytyy myös upotustyökalusta visuaalisena.
 
 |  Parametri | Oletusarvo | Kuvaus | Arvot | |
 |------------|-------------|----------|--------|--|
@@ -46,6 +40,7 @@ query-parametreja URL-osoittessa.
 |            |             |             | `accessible_map` | suurikontrastinen kartta |
 |            |             |             | `ortographic` | ortografinen ilmakuva |
 
+### Toimipisterajaus
 Niissä upotusnäkymissä, joissa URL-osoite ei muulla tavoin
 määrää näytettäviä toimipisteitä, voidaan lisäksi käyttää
 seuraavaa parametria.
@@ -59,6 +54,8 @@ seuraavaa parametria.
 Arvoa `all` kannattaa välttää, sillä erilaisia toimipisteitä
 tulee helposti kartalle liikaa. Yleisimmät julkiset palvelut
 ovat koulut, terveysasemat ja päiväkodit.
+
+### Alueellinen rajaus
 
 Jos haluaa tehdä mielivaltaisen karttarajauksen, siihen
 voi käyttää bbox-parametria, joka määrittää koordinaatteina
@@ -78,6 +75,21 @@ upotuksen on pidettävä sisällään _vähintään_ määritellyt
 parametrit, mutta upotuksen koosta ja muodosta riippuen
 se voi sisältää laajemmankin alueen.
 
+### Kaupunki
+Kaupungit vot rajata asettamalla `city` parametrin. Jos parametria ei aseteta oletusarvoisesti rajausta kaupunkien mukaan ei tehdä. city=helsinki,espoo,kauniainen
+
+|  Parametri | Oletusarvo | Kuvaus | Arvot | |
+|------------|-------------|----------|--------|--|
+| `city`     |   empty   | `city` parametrilla voi rajata minkä kaupungin alueella toimipisteitä näytetään. Arvot toimivat listana joka erotellaan pilkulla esim. `espoo,vantaa`. Jos arvoa ei anneta rajausta ei tehdä ja kaikki toimipisteet näkyvät. | `helsinki` | helsingin toimipisteet  |
+| | | | `espoo` | espoon toimipisteet |
+| | | | `kauniainen` | kauniaisen toimipisteet |
+| | | | `vantaa` | vantaan toimipisteet |
+
+### Toimipisteiden piilottaminen
+Jos toimipisteet haluaa piilottaa onnistuu se `units=none` parametrilla
+
+### HSL pysäkkien näyttäminen
+Jos HSL pysäkit halutaan näyttää upotuksessa voi ne asettaa näkyväksi asettamalla parametrin `transit=1`. Oletusarvoisesti pysäkkejä ei näytetä upotuksissa ja pysäkit näkyvät parametrinkin kanssa vain lähelle kohdistetuissa näkymissä.
 
 ## Näkymät
 
