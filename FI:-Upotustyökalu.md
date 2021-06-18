@@ -152,3 +152,11 @@ muoto tukee pilkulla eroteltuna useaa kaupunginosaa, esimerkiksi
 `:municipality` on kunta, `:street` kadunnimi ja `:number` osoitteen
 numero-osa.
 
+## Muut upotukset
+
+### Tapahtumien upotus avainsanalla
+
+    http://palvelukartta.hel.fi/fi/embed/search?events=yso:p4354
+
+Linked Events rajapinnan tapahtumien avainsanojen pohjalta voidaan luoda upotusnäkymä, joka näyttää tapahtumien toimipisteiden sijainnit ja listaa niiden tapahtumat. `events` arvolle voidaan antaa Linked Events rajapinnan avainsanan (keyword) id.
+
