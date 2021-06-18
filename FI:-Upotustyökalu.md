@@ -177,3 +177,6 @@ Maantieteellisten alueiden upotuksessa voidaan käyttää lisäarvoja, joiden av
 
 Linked Events rajapinnan tapahtumien avainsanojen pohjalta voidaan luoda upotusnäkymä, joka näyttää tapahtumien toimipisteiden sijainnit ja listaa niiden tapahtumat. `events` arvolle voidaan antaa Linked Events rajapinnan avainsanan (keyword) id.
 
+### Koordinaattipisteen upottaminen
+
+    https://palvelukartta.hel.fi/fi/embed?lat=60.17174482127161&lon=24.934673309326172
