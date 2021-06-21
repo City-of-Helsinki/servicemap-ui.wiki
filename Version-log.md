@@ -2,6 +2,9 @@
 
 ## develop
 
+## v1.2.10
+- [#703](https://github.com/City-of-Helsinki/servicemap-ui/pull/703) Hotfix to cookiehub banner focus problem
+
 ## v1.2.9
 - [#701](https://github.com/City-of-Helsinki/servicemap-ui/pull/701) Fix focus conflict with cookiehub banner and title focus
 - [#682](https://github.com/City-of-Helsinki/servicemap-ui/pull/682) New HTTPClient and ServiceMapAPI classes for improved fetch handling
