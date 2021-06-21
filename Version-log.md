@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- [#701](https://github.com/City-of-Helsinki/servicemap-ui/pull/701) Fix focus conflict with cookiehub banner and title focus
 
 ## v1.2.8
 - [#693](https://github.com/City-of-Helsinki/servicemap-ui/pull/693) Added map centering to event view
