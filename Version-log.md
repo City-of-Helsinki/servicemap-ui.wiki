@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- [#699](https://github.com/City-of-Helsinki/servicemap-ui/pull/699) Fix area view embedder crash
 
 ## v1.2.10
 - [#703](https://github.com/City-of-Helsinki/servicemap-ui/pull/703) Hotfix to cookiehub banner focus problem
