@@ -3,6 +3,7 @@
 ## develop
 - [#699](https://github.com/City-of-Helsinki/servicemap-ui/pull/699) Fix area view embedder crash
 - [#704](https://github.com/City-of-Helsinki/servicemap-ui/pull/704) Change unit and location texts to service point
+- [#705](https://github.com/City-of-Helsinki/servicemap-ui/pull/705) Fix address test UnitItem not being found
 
 ## v1.2.10
 - [#703](https://github.com/City-of-Helsinki/servicemap-ui/pull/703) Hotfix to cookiehub banner focus problem
