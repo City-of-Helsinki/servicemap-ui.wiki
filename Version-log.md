@@ -7,6 +7,7 @@
 - [#700](https://github.com/City-of-Helsinki/servicemap-ui/pull/700) Add missing rescue districts to area and address view.
 - [#706](https://github.com/City-of-Helsinki/servicemap-ui/pull/706) List rescue districts and rescue sub districts in area view
 - [#707](https://github.com/City-of-Helsinki/servicemap-ui/pull/707) Sort rescue areas by origin id
+- [#708](https://github.com/City-of-Helsinki/servicemap-ui/pull/708) Prevent vertical overflow being hidden when not in mobile
 
 ## v1.2.10
 - [#703](https://github.com/City-of-Helsinki/servicemap-ui/pull/703) Hotfix to cookiehub banner focus problem
