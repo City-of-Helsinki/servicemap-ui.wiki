@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+
+## v1.2.11
 - [#699](https://github.com/City-of-Helsinki/servicemap-ui/pull/699) Fix area view embedder crash
 - [#704](https://github.com/City-of-Helsinki/servicemap-ui/pull/704) Change unit and location texts to service point
 - [#705](https://github.com/City-of-Helsinki/servicemap-ui/pull/705) Fix address test UnitItem not being found
