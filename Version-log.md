@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- [#714](https://github.com/City-of-Helsinki/servicemap-ui/pull/714) Fix geometry test by using different existing data
 
 ## v1.2.11
 - [#699](https://github.com/City-of-Helsinki/servicemap-ui/pull/699) Fix area view embedder crash
