@@ -18,6 +18,6 @@ Static texts which are shown in Servicemap can be found in `src/i18n/` folder in
 If you want to override specific texts you need to:
 1. First create a folder named `externalTranslations` in `src/i18n` if it doesn't exist.
 2. Then create a JSON file named with same language short as the main file ie. `src/i18n/externalTranslations/fi.json`.
-3. In `fi.json` file you can add language specific texts that override main texts by using same key as in main file ie `app.description`
+3. In `fi.json` file you can add language specific texts that override main texts by using same key as in main file ie `"app.description": "New app description"`
 
 Now when translations are imported by script it will combine both JSON objects in a way where externalTranslations override existing keys and return a single object.
