@@ -12,7 +12,7 @@ Since servicemap-ui is in use for multiple organizations we have multiple featur
 | USE_PTV_ACCESSIBILITY_API | false | Defines if accessibility sentences are set to fetch from PTV API or not. Requires that `ACCESSIBILITY_SENTENCE_API` is also set to point to PTV API. |
 | REITTIOPAS_URL | `https://reittiopas.hsl.fi/reitti/` | Root URL for Journey Planner used for creating Journey Planner links for location page.  |
 
-## Translations and overriding default translations
+## Overriding default translations
 Static texts which are shown in Servicemap can be found in `src/i18n/` folder in language specific files `fi.js`, `en.js`, `sv.js`.
 
 If you want to override specific texts you need to:
