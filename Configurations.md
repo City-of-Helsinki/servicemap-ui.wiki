@@ -11,3 +11,6 @@ Since servicemap-ui is in use for multiple organizations we have multiple featur
 | NATURE_AREA_URL | null | URL for adding links to correct nature area site based on area's origin_id | 
 | USE_PTV_ACCESSIBILITY_API | false | Defines if accessibility sentences are set to fetch from PTV API or not. Requires that `ACCESSIBILITY_SENTENCE_API` is also set to point to PTV API. |
 | REITTIOPAS_URL | `https://reittiopas.hsl.fi/reitti/` | Root URL for Journey Planner used for creating Journey Planner links for location page.  |
+
+## Translations and overriding default translations
+Static texts which are shown in Servicemap can be found in `src/i18n/` folder in language specific files `fi.js`, `en.js`, `sv.js`.If you want to override specific texts you need to first find the specific text in language specific file and take it's ID for example `app.description`. Then you need to create a folder named `externalTranslations` in `src/i18n` and create a JSON file named with same language short as the main file ie. `src/i18n/externalTranslations/fi.json`. In `fi.json` file you can add texts that override main texts by using same id as in main file ie
