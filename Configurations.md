@@ -21,3 +21,5 @@ If you want to override specific texts you need to:
 3. In `fi.json` file you can add language specific texts that override main texts by using same key as in main file ie `"app.description": "New app description"`
 
 Now when translations are imported by script it will combine both JSON objects in a way where externalTranslations override existing keys and return a single object.
+
+Notes: Having externalTranslations folder in src might not be best practice if there are ideas to improve this or different solutions we should take a look at those. 
