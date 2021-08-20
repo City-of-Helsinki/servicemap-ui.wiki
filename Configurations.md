@@ -13,4 +13,11 @@ Since servicemap-ui is in use for multiple organizations we have multiple featur
 | REITTIOPAS_URL | `https://reittiopas.hsl.fi/reitti/` | Root URL for Journey Planner used for creating Journey Planner links for location page.  |
 
 ## Translations and overriding default translations
-Static texts which are shown in Servicemap can be found in `src/i18n/` folder in language specific files `fi.js`, `en.js`, `sv.js`.If you want to override specific texts you need to first find the specific text in language specific file and take it's ID for example `app.description`. Then you need to create a folder named `externalTranslations` in `src/i18n` and create a JSON file named with same language short as the main file ie. `src/i18n/externalTranslations/fi.json`. In `fi.json` file you can add texts that override main texts by using same id as in main file ie
+Static texts which are shown in Servicemap can be found in `src/i18n/` folder in language specific files `fi.js`, `en.js`, `sv.js`.
+
+If you want to override specific texts you need to:
+1. First create a folder named `externalTranslations` in `src/i18n` if it doesn't exist.
+2. Then create a JSON file named with same language short as the main file ie. `src/i18n/externalTranslations/fi.json`.
+3. In `fi.json` file you can add lanugage specific texts that override main texts by using same key as in main file ie `app.description`
+
+Now when translations are imported by script it will combine both JSON objects in a way where externalTranslations override existing keys and return a single object.
