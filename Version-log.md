@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+
+## v1.2.12
 - [#714](https://github.com/City-of-Helsinki/servicemap-ui/pull/714) Fix geometry test by using different existing data
 - [#710](https://github.com/City-of-Helsinki/servicemap-ui/pull/710) Prevent sitemap creation by default unless configured to create it
 - [#719](https://github.com/City-of-Helsinki/servicemap-ui/pull/719) Add major districts to area view
