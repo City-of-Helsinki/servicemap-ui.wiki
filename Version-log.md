@@ -6,6 +6,7 @@
 - [#719](https://github.com/City-of-Helsinki/servicemap-ui/pull/719) Add major districts to area view
 - [#717](https://github.com/City-of-Helsinki/servicemap-ui/pull/717) Update info view texts
 - [#716](https://github.com/City-of-Helsinki/servicemap-ui/pull/716) Add Kirkkonummi city setting
+- [#720](https://github.com/City-of-Helsinki/servicemap-ui/pull/720) Fix area view zoom
 
 ## v1.2.11
 - [#699](https://github.com/City-of-Helsinki/servicemap-ui/pull/699) Fix area view embedder crash
