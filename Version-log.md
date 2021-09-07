@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+- [#718](https://github.com/City-of-Helsinki/servicemap-ui/pull/718) New unit services tab and map popups
+
 
 ## v1.2.12
 - [#714](https://github.com/City-of-Helsinki/servicemap-ui/pull/714) Fix geometry test by using different existing data
