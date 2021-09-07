@@ -2,6 +2,7 @@
 
 ## develop
 - [#718](https://github.com/City-of-Helsinki/servicemap-ui/pull/718) New unit services tab and map popups
+- [#726](https://github.com/City-of-Helsinki/servicemap-ui/pull/726) Fix errors found by sentry
 
 
 ## v1.2.12
