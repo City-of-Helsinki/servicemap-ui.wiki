@@ -5,6 +5,7 @@
 - [#726](https://github.com/City-of-Helsinki/servicemap-ui/pull/726) Fix errors found by sentry
 - [#715](https://github.com/City-of-Helsinki/servicemap-ui/pull/715) Update Webpack and React Leaflet
 - [#728](https://github.com/City-of-Helsinki/servicemap-ui/pull/728) Use district area list on rescue area service list
+- [#724](https://github.com/City-of-Helsinki/servicemap-ui/pull/724) Add area view tests
 
 
 ## v1.2.12
