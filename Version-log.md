@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+
+## v1.2.14
 - [#718](https://github.com/City-of-Helsinki/servicemap-ui/pull/718) New unit services tab and map popups
 - [#726](https://github.com/City-of-Helsinki/servicemap-ui/pull/726) Fix errors found by sentry
 - [#715](https://github.com/City-of-Helsinki/servicemap-ui/pull/715) Update Webpack and React Leaflet
