@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- [#732](https://github.com/City-of-Helsinki/servicemap-ui/pull/732) Add concurrent search to area view
 
 ## v1.2.14
 - [#718](https://github.com/City-of-Helsinki/servicemap-ui/pull/718) New unit services tab and map popups
