@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+
+## v1.2.17
 - [#732](https://github.com/City-of-Helsinki/servicemap-ui/pull/732) Add concurrent search to area view
 - [#733](https://github.com/City-of-Helsinki/servicemap-ui/pull/733) Updated matomo tracking to work on Single Page Application
 - [#735](https://github.com/City-of-Helsinki/servicemap-ui/pull/735) Fixed unit view services tab bugs
