@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- [#739](https://github.com/City-of-Helsinki/servicemap-ui/pull/739) Improve fetch error messages
 
 ## v1.2.17
 - [#732](https://github.com/City-of-Helsinki/servicemap-ui/pull/732) Add concurrent search to area view
