@@ -2,6 +2,7 @@
 
 ## develop
 - [#739](https://github.com/City-of-Helsinki/servicemap-ui/pull/739) Improve fetch error messages
+- [#738](https://github.com/City-of-Helsinki/servicemap-ui/pull/738) Add .nvmrc with v14.17.6
 
 ## v1.2.17
 - [#732](https://github.com/City-of-Helsinki/servicemap-ui/pull/732) Add concurrent search to area view
