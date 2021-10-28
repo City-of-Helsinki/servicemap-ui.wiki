@@ -5,6 +5,8 @@
 - [#738](https://github.com/City-of-Helsinki/servicemap-ui/pull/738) Add .nvmrc with v14.17.6
 - [#743](https://github.com/City-of-Helsinki/servicemap-ui/pull/743) Added new parking areas
 - [#740](https://github.com/City-of-Helsinki/servicemap-ui/pull/740) Improved embedded view marker cluster functionality
+- [#745](https://github.com/City-of-Helsinki/servicemap-ui/pull/745) Improve getLocaleText function
+- [#744](https://github.com/City-of-Helsinki/servicemap-ui/pull/744) Fix security problem and cookie issue
 
 ## v1.2.17
 - [#732](https://github.com/City-of-Helsinki/servicemap-ui/pull/732) Add concurrent search to area view
