@@ -1,6 +1,10 @@
 # Version log
 
 ## develop
+- [#753](https://github.com/City-of-Helsinki/servicemap-ui/pull/753) New box option for embedder tool
+- [#752](https://github.com/City-of-Helsinki/servicemap-ui/pull/752) Updated search suggestions
+- [#750](https://github.com/City-of-Helsinki/servicemap-ui/pull/750) Fixed address search bar enter press bug
+- [#749](https://github.com/City-of-Helsinki/servicemap-ui/pull/749) Updated accessibility statement
 
 ## v1.2.18
 - [#739](https://github.com/City-of-Helsinki/servicemap-ui/pull/739) Improve fetch error messages
