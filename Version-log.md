@@ -2,7 +2,7 @@
 
 ## develop
 
-## v1.2.19
+## v1.2.20
 - [#755](https://github.com/City-of-Helsinki/servicemap-ui/pull/755) Fix Matomo tracking
 
 ## v1.2.19
