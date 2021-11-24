@@ -3,6 +3,9 @@
 ## develop
 
 ## v1.2.19
+- [#755](https://github.com/City-of-Helsinki/servicemap-ui/pull/755) Fix Matomo tracking
+
+## v1.2.19
 - [#753](https://github.com/City-of-Helsinki/servicemap-ui/pull/753) New box option for embedder tool
 - [#752](https://github.com/City-of-Helsinki/servicemap-ui/pull/752) Updated search suggestions
 - [#750](https://github.com/City-of-Helsinki/servicemap-ui/pull/750) Fixed address search bar enter press bug
