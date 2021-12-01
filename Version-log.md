@@ -1,6 +1,7 @@
 # Version log
 
 ## develop
+- [#725](https://github.com/City-of-Helsinki/servicemap-ui/pull/725) New accessibility settings link sharing for units
 
 ## v1.2.21
 - [#757](https://github.com/City-of-Helsinki/servicemap-ui/pull/757) Added new unit charge information component
