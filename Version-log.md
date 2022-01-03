@@ -2,7 +2,7 @@
 
 ## develop
 
-## v1.2.21
+## v1.2.22
 - [#725](https://github.com/City-of-Helsinki/servicemap-ui/pull/725) New accessibility settings link sharing for units
 - [#759](https://github.com/City-of-Helsinki/servicemap-ui/pull/759) Improved map click coordinate popup
 
