@@ -1,6 +1,11 @@
 # Version log
 
 ## develop
+- [#771](https://github.com/City-of-Helsinki/servicemap-ui/pull/771) Moved unit events to first tab
+- [#770](https://github.com/City-of-Helsinki/servicemap-ui/pull/770) Fixed missing price info
+- [#768](https://github.com/City-of-Helsinki/servicemap-ui/pull/768) Send searches with no results to Matomo
+- [#767](https://github.com/City-of-Helsinki/servicemap-ui/pull/767) Improved area suggestions
+- [#766](https://github.com/City-of-Helsinki/servicemap-ui/pull/766) Added search history removing feature
 
 ## v1.2.22
 - [#725](https://github.com/City-of-Helsinki/servicemap-ui/pull/725) New accessibility settings link sharing for units
