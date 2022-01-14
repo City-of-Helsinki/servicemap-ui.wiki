@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+
+## v1.2.23
 - [#771](https://github.com/City-of-Helsinki/servicemap-ui/pull/771) Moved unit events to first tab
 - [#770](https://github.com/City-of-Helsinki/servicemap-ui/pull/770) Fixed missing price info
 - [#768](https://github.com/City-of-Helsinki/servicemap-ui/pull/768) Send searches with no results to Matomo
