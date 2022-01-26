@@ -2,6 +2,10 @@
 
 ## develop
 
+## v1.2.25
+- [#778](https://github.com/City-of-Helsinki/servicemap-ui/pull/778) Fixed mobility setting bug
+- [#777](https://github.com/City-of-Helsinki/servicemap-ui/pull/777) Improved Matomo search results Analytics data
+
 ## v1.2.23
 - [#771](https://github.com/City-of-Helsinki/servicemap-ui/pull/771) Moved unit events to first tab
 - [#770](https://github.com/City-of-Helsinki/servicemap-ui/pull/770) Fixed missing price info
