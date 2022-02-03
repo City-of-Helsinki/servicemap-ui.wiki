@@ -2,6 +2,9 @@
 
 ## develop
 
+## v1.2.26
+- [#781](https://github.com/City-of-Helsinki/servicemap-ui/pull/781) Added option for multiple unit embedding
+
 ## v1.2.25
 - [#778](https://github.com/City-of-Helsinki/servicemap-ui/pull/778) Fixed mobility setting bug
 - [#777](https://github.com/City-of-Helsinki/servicemap-ui/pull/777) Improved Matomo search results Analytics data
