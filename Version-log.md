@@ -2,6 +2,9 @@
 
 ## develop
 
+## v1.2.28
+- [#787](https://github.com/City-of-Helsinki/servicemap-ui/pull/787) Updated area view data handling
+
 ## v1.2.27
 - [#783](https://github.com/City-of-Helsinki/servicemap-ui/pull/783) Updated unit price field to work with links 
 - [#784](https://github.com/City-of-Helsinki/servicemap-ui/pull/784) Removed accessibility statement from code, use an external link instead
