@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+- [#797](https://github.com/City-of-Helsinki/servicemap-ui/pull/797) Added option for adding services to unit view map
+- [#796](https://github.com/City-of-Helsinki/servicemap-ui/pull/796) Added bike stations to map
 
 ## v1.2.28
 - [#787](https://github.com/City-of-Helsinki/servicemap-ui/pull/787) Updated area view data handling
