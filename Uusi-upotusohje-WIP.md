@@ -3,8 +3,11 @@
 <details>
   <summary>Yksittäinen toimipiste</summary>
 
-  http://palvelukartta.hel.fi/fi/embed/unit/:id
-  `:id` on toimipisteen tunnus.
+Yksittäisen toimipisteen upotuksen voi luoda hakemalla haluttu toimipiste Palvelukartalta ja valitsemalla upotustyökalu.
+
+    http://palvelukartta.hel.fi/fi/embed/unit/:id
+
+`:id` on toimipisteen tunnus.
 
   - Toimipisteen lähellä olevat palvelut
 
