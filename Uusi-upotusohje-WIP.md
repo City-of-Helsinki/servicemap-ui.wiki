@@ -1,0 +1,181 @@
+## Mahdolliset upottettavat näkymät
+
+<details>
+  <summary>Yksittäinen toimipiste</summary>
+
+  http://palvelukartta.hel.fi/fi/embed/unit/:id
+  `:id` on toimipisteen tunnus.
+
+  - Toimipisteen lähellä olevat palvelut
+
+***
+
+</details>
+
+
+<details>
+  <summary>Tekstihaun tuloksen toimipisteet</summary>
+
+     http://palvelukartta.hel.fi/fi/embed/search?q=:hakutermi
+
+`:hakutermi` on vapaatekstihaun parametri.
+
+***
+
+</details>
+
+
+<details>
+  <summary>Toimipisteet, jotka tarjoavat tiettyä palvelua</summary>
+
+  http://palvelukartta.hel.fi/fi/embed/service/:id
+
+`:id` on palvelun tunnus.
+
+Vaihtoehtoisia parametreja palvelusivulle.
+
+|  Parametri | Oletusarvo | Kuvaus |
+|------------|-------------|----------|
+| `lat`      |             | Lat ja lon tiedot keskittää kartan kyseisen koordinaattiin ja zoomaa lähitasolle. latitude tieto tarvitaan longitude tiedon kanssa |
+| `lon`      |             | Lat ja lon tiedot keskittää kartan kyseisen koordinaattiin ja zoomaa lähitasolle. longitude tieto tarvitaan latitude tiedon kanssa |
+| `hide_marker` | `false` |  hide_marker `true` tieto piilottaa oletusarvoisen punaisen karttamerkin |
+
+***
+
+</details>
+
+<details>
+  <summary>Omavalintainen joukko toimipisteitä</summary>
+  
+</details>
+
+<details>
+  <summary>Osoite ja sen lähipalvelut</summary>
+  
+    http://palvelukartta.hel.fi/fi/embed/address/:municipality/:street/:number
+
+`:municipality` on kunta, `:street` kadunnimi ja `:number` osoitteen
+numero-osa.
+
+***
+
+</details>
+
+<details>
+  <summary>Aluenäkymän alue (Terveysasema-alue, oppilaaksiottoalue, kauounginosa ym.)</summary>
+
+#### Palvelualueen upotus
+    http://palvelukartta.hel.fi/fi/embed/area?selected=health_station_district&lat=60.2049198&lng=24.8995213
+
+`selected` on alueen id (administrative division type palvelukartan rajapinnassa).
+
+Vaihtoehtoiset arvot: `lat` valitun osoiteen latitude-koordinaatti ja `lng` valitun osoitteen longitude-koordinaatti
+numero-osa.
+
+#### Maantieteellisen alueen upotus
+    https://palvelukartta.hel.fi/fi/embedder/area?selected=neighborhood&districts=ocd-division/country:fi/kunta:helsinki/kaupunginosa:012,ocd-division/country:fi/kunta:helsinki/kaupunginosa:006&services=57,125,155
+Maantieteellisten alueiden upotuksessa voidaan käyttää lisäarvoja, joiden avulla näytetään tiettyjä alueita ja niiden toimipisteitä:
+
+* `districts` on lista alueiden id:istä (administrative division palvelukartan rajapinnassa), joka määrittää mitkä alueet ovat valittuna.
+* `services` on lista palveluista (id:t), joiden toimipisteet halutaan näyttää valittujen alueiden sisällä. Arvon pois jättäminen näyttää kaikki toimipisteet alueella.
+
+***
+
+</details>
+
+<details>
+  <summary>Tapahtumat ja niiden toimipisteet tapahtumatyypin mukaan</summary>
+
+    http://palvelukartta.hel.fi/fi/embed/search?events=yso:p4354
+
+Linked Events rajapinnan tapahtumien avainsanojen pohjalta voidaan luoda upotusnäkymä, joka näyttää tapahtumien toimipisteiden sijainnit ja listaa niiden tapahtumat. `events` arvolle voidaan antaa Linked Events rajapinnan avainsanan (keyword) id.
+  
+***
+
+</details>
+
+<details>
+  <summary>Vapaavalintainen piste kartalla</summary>
+  
+#### Koordinaattipisteen upottaminen
+
+    https://palvelukartta.hel.fi/fi/embed?lat=60.17174482127161&lon=24.934673309326172
+
+#### Alueellinen rajaus
+
+Jos haluaa tehdä mielivaltaisen karttarajauksen, siihen
+voi käyttää bbox-parametria, joka määrittää koordinaatteina
+halutun alueen kartalla, jonka pitää näkyä upotuksessa.
+
+|  Parametri | Oletusarvo | Kuvaus | Arvot | |
+|------------|-------------|----------|--------|--|
+| `bbox`     |  -    | kartan rajat WGS-koordinaatteina, esim. 60.14294,24.83800,60.20365,24.99757 |  |
+
+***
+
+</details>
+
+## Upotusparametrit
+
+Näillä yleisillä URL-parametreilla voidaan määrittää upotuksen asetuksia.
+
+### Taustakartta
+Kaikissa upotusnäkymissä voi käyttää seuraavia valinnaisia
+query-parametreja URL-osoittessa. Osa parametreista löytyy myös upotustyökalusta visuaalisena.
+
+|  Parametri | Oletusarvo | Kuvaus | Arvot | |
+|------------|-------------|----------|--------|--|
+| `map`      |  `servicemap` | taustakartta | `servicemap` | palvelukartta | 
+|            |             |             | `accessible_map` | suurikontrastinen kartta |
+|            |             |             | `ortographic` | ortografinen ilmakuva |
+
+### Toimipisterajaus
+Niissä upotusnäkymissä, joissa URL-osoite ei muulla tavoin
+määrää näytettäviä toimipisteitä, voidaan lisäksi käyttää
+seuraavaa parametria.
+
+| Parametri | Oletusarvo | Kuvaus | Arvot | |
+|----------|-------|----------|--------|---|
+| `level`    | `none`  | mitä toimipisteitä näytetään | `all` | kaikki |
+|     |   | | `none` | ei mitään |
+|     |   | | `common` | yleisimmät julkiset palvelut |
+
+Arvoa `all` kannattaa välttää, sillä erilaisia toimipisteitä
+tulee helposti kartalle liikaa. Yleisimmät julkiset palvelut
+ovat koulut, terveysasemat ja päiväkodit.
+
+
+### Kaupunki
+Kaupungit vot rajata asettamalla `city` parametrin. Jos parametria ei aseteta oletusarvoisesti rajausta kaupunkien mukaan ei tehdä. city=helsinki,espoo,kauniainen
+
+|  Parametri | Oletusarvo | Kuvaus | Arvot | |
+|------------|-------------|----------|--------|--|
+| `city`     |   empty   | `city` parametrilla voi rajata minkä kaupungin alueella toimipisteitä näytetään. Arvot toimivat listana joka erotellaan pilkulla esim. `espoo,vantaa`. Jos arvoa ei anneta rajausta ei tehdä ja kaikki toimipisteet näkyvät. | `helsinki` | helsingin toimipisteet  |
+| | | | `espoo` | espoon toimipisteet |
+| | | | `kauniainen` | kauniaisen toimipisteet |
+| | | | `vantaa` | vantaan toimipisteet |
+
+### Alueellinen rajaus
+
+Jos kartan haluaa rajata tiettyyn alueeseen, siihen
+voi käyttää bbox-parametria, joka määrittää koordinaatteina
+halutun alueen kartalla.
+
+
+|  Parametri | Oletusarvo | Kuvaus | Arvot | |
+|------------|-------------|----------|--------|--|
+| `bbox`     |  -    | kartan rajat WGS-koordinaatteina, esim. 60.14294,24.83800,60.20365,24.99757 |  |
+
+
+`bbox`-parametrin karttarajaus tulkitaan niin, että
+upotuksen on pidettävä sisällään _vähintään_ määritellyt
+parametrit, mutta upotuksen koosta ja muodosta riippuen
+se voi sisältää laajemmankin alueen.
+
+
+### Toimipisteiden piilottaminen
+Jos toimipisteet haluaa piilottaa onnistuu se `units=none` parametrilla
+
+### HSL pysäkkien näyttäminen
+Jos HSL pysäkit halutaan näyttää upotuksessa voi ne asettaa näkyväksi asettamalla parametrin `transit=1`. Oletusarvoisesti pysäkkejä ei näytetä upotuksissa ja pysäkit näkyvät parametrinkin kanssa vain lähelle kohdistetuissa näkymissä.
+
