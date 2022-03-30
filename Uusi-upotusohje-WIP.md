@@ -5,6 +5,8 @@
 
 Yksittäisen toimipisteen upotuksen voi luoda hakemalla haluttu toimipiste Palvelukartalta ja valitsemalla upotustyökalu.
 
+Upotusosoite on muodoltaan:
+
     http://palvelukartta.hel.fi/fi/embed/unit/:id
 
 `:id` on toimipisteen tunnus.
@@ -19,6 +21,10 @@ Yksittäisen toimipisteen upotuksen voi luoda hakemalla haluttu toimipiste Palve
 <details>
   <summary>Tekstihaun tuloksen toimipisteet</summary>
 
+Hakutulosjoukon voi upottaa tekemällä haluttu haku Palvelukartalla ja valitsemalla upotustyökalu.
+
+Upotusosoite on muodoltaan:
+
      http://palvelukartta.hel.fi/fi/embed/search?q=:hakutermi
 
 `:hakutermi` on vapaatekstihaun parametri.
@@ -31,7 +37,11 @@ Yksittäisen toimipisteen upotuksen voi luoda hakemalla haluttu toimipiste Palve
 <details>
   <summary>Toimipisteet, jotka tarjoavat tiettyä palvelua</summary>
 
-  http://palvelukartta.hel.fi/fi/embed/service/:id
+Palvelun toimipisteet voidaan upottaa hakemalla Palvelukartalta palvelu haun kautta ja valitsemalla upotustyökalu.
+
+Upotusosoite on muodoltaan:
+
+    http://palvelukartta.hel.fi/fi/embed/service/:id
 
 `:id` on palvelun tunnus.
 
