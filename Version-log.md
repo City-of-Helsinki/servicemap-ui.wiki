@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+- [#800](https://github.com/City-of-Helsinki/servicemap-ui/pull/800) Added concurrent search to embedded multiple services fetch
+- [#799](https://github.com/City-of-Helsinki/servicemap-ui/pull/799) New embedded view unit list feature
 
 ## v1.2.29
 - [#797](https://github.com/City-of-Helsinki/servicemap-ui/pull/797) Added option for adding services to unit view map
