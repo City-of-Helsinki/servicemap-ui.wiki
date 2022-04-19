@@ -3,6 +3,8 @@
 <details>
   <summary>Yksittäinen toimipiste</summary>
 
+### Yksittäinen toimipiste
+
 Yksittäisen toimipisteen upotuksen voi luoda hakemalla haluttu toimipiste Palvelukartalta ja valitsemalla upotustyökalu.
 
 Upotusosoite on muodoltaan:
@@ -11,7 +13,11 @@ Upotusosoite on muodoltaan:
 
 `:id` on toimipisteen tunnus.
 
-  - Toimipisteen lähellä olevat palvelut
+  ### Toimipisteen lähellä olevat palvelut
+  Toimipisteen upotukseen voi lisätä muita lähellä olevia toimipisteitä palveluiden perusteella.
+
+  Esimerkki: kävelyreitin lähellä olevat museot ja kahvilat sadan metrin etäisyydellä: https://palvelukartta.hel.fi/fi/embed/unit/68398?services=961,239&distance=100
+
 
 ***
 
