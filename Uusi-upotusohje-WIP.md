@@ -104,9 +104,13 @@ numero-osa.
 </details>
 
 <details>
-  <summary>Aluenäkymän alue (Terveysasema-alue, oppilaaksiottoalue, kauounginosa ym.)</summary>
+  <summary>Alueen upotus (Terveysasema-alue, oppilaaksiottoalue, kauounginosa ym.)</summary>
 
-#### Palvelualueen upotus
+### Palvelualueen upotus
+Alueen upotus voidaan luoda siirtymällä Palvelukartan aluenäkymään, valitsemalla haluttu alue ja sen jälkeen valitsemalla upotustyökalu. Aluenäkymässä voidaan myös valita osoite, jos halutaan tarkastella tietyn osoitteen palvelualuetta.
+
+Upotusosoite on muodoltaan:
+
     http://palvelukartta.hel.fi/fi/embed/area?selected=health_station_district&lat=60.2049198&lng=24.8995213
 
 `selected` on alueen id (administrative division type palvelukartan rajapinnassa).
@@ -114,7 +118,7 @@ numero-osa.
 Vaihtoehtoiset arvot: `lat` valitun osoiteen latitude-koordinaatti ja `lng` valitun osoitteen longitude-koordinaatti
 numero-osa.
 
-#### Maantieteellisen alueen upotus
+### Maantieteellisen alueen upotus
     https://palvelukartta.hel.fi/fi/embedder/area?selected=neighborhood&districts=ocd-division/country:fi/kunta:helsinki/kaupunginosa:012,ocd-division/country:fi/kunta:helsinki/kaupunginosa:006&services=57,125,155
 Maantieteellisten alueiden upotuksessa voidaan käyttää lisäarvoja, joiden avulla näytetään tiettyjä alueita ja niiden toimipisteitä:
 
@@ -128,6 +132,8 @@ Maantieteellisten alueiden upotuksessa voidaan käyttää lisäarvoja, joiden av
 <details>
   <summary>Tapahtumat ja niiden toimipisteet tapahtumatyypin mukaan</summary>
 
+### Tapahtumat ja niiden toimipisteet tapahtumatyypin mukaan
+
     http://palvelukartta.hel.fi/fi/embed/search?events=yso:p4354
 
 Linked Events rajapinnan tapahtumien avainsanojen pohjalta voidaan luoda upotusnäkymä, joka näyttää tapahtumien toimipisteiden sijainnit ja listaa niiden tapahtumat. `events` arvolle voidaan antaa Linked Events rajapinnan avainsanan (keyword) id.
@@ -137,7 +143,9 @@ Linked Events rajapinnan tapahtumien avainsanojen pohjalta voidaan luoda upotusn
 </details>
 
 <details>
-  <summary>Vapaavalintainen piste kartalla</summary>
+  <summary>Vapaavalintainen piste tai sijainti kartalla</summary>
+
+### Vapaavalintainen piste tai sijainti kartalla
   
 #### Koordinaattipisteen upottaminen
 
@@ -149,9 +157,11 @@ Jos haluaa tehdä mielivaltaisen karttarajauksen, siihen
 voi käyttää bbox-parametria, joka määrittää koordinaatteina
 halutun alueen kartalla, jonka pitää näkyä upotuksessa.
 
+    https://palvelukartta.hel.fi/fi/embed/?bbox=60.17645,24.93664,60.18527,24.97078
+
 |  Parametri | Oletusarvo | Kuvaus | Arvot | |
 |------------|-------------|----------|--------|--|
-| `bbox`     |  -    | kartan rajat WGS-koordinaatteina, esim. 60.14294,24.83800,60.20365,24.99757 |  |
+| `bbox`     |  -    | kartan rajat WGS-koordinaatteina, esim. 60.17645,24.93664,60.18527,24.97078 |  |
 
 ***
 
