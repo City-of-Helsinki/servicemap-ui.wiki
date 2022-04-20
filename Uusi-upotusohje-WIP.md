@@ -93,6 +93,25 @@ Vaihtoehtoisia parametreja palvelusivulle.
 
       https://palvelukartta.hel.fi/fi/embed/search?units=8215,51342,8264,32359
 
+***
+
+</details>
+
+<details>
+  <summary>Palveluluettelon usean palvelun upotus</summary>
+  
+  ### Palveluluettelon usean palvelun upotus
+
+  Palvelukuartan [palveluluettelon](https://palvelukartta.hel.fi/fi/services) avulla voidaan upottaa joukko palveluita ja niiden toimipisteet. Upotuksen voi luoda valitsemalla palveluluettalosta halutut solmut ja tekemällä haun, jonka jälkeen hakutulossivulla valitaan upotustyökalu.
+
+Upotusosoite on muodoltaan:
+
+      https://palvelukartta.hel.fi/fi/embed/search?service_node=1065,1066,1062
+
+`service_node` on lista palvelujen id arvoja jotka on erotettu pilkuilla.
+
+***
+
 </details>
 
 <details>
