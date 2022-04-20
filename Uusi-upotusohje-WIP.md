@@ -25,7 +25,9 @@ Upotusosoite on muodoltaan:
 
 
 <details>
-  <summary>Tekstihaun tuloksen toimipisteet</summary>
+  <summary>Tekstihaun hakutulokset</summary>
+
+### Tekstihaun hakutulokset
 
 Hakutulosjoukon voi upottaa tekemällä haluttu haku Palvelukartalla ja valitsemalla upotustyökalu.
 
@@ -42,6 +44,8 @@ Upotusosoite on muodoltaan:
 
 <details>
   <summary>Toimipisteet, jotka tarjoavat tiettyä palvelua</summary>
+
+### Toimipisteet, jotka tarjoavat tiettyä palvelua
 
 Palvelun toimipisteet voidaan upottaa hakemalla Palvelukartalta palvelu haun kautta ja valitsemalla upotustyökalu.
 
@@ -133,6 +137,7 @@ halutun alueen kartalla, jonka pitää näkyä upotuksessa.
 ***
 
 </details>
+
 
 ## Upotusparametrit
 
