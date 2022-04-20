@@ -16,8 +16,11 @@ Upotusosoite on muodoltaan:
   ### Toimipisteen lähellä olevat palvelut
   Toimipisteen upotukseen voi lisätä muita lähellä olevia toimipisteitä palveluiden perusteella.
 
-  Esimerkki: kävelyreitin lähellä olevat museot ja kahvilat sadan metrin etäisyydellä: https://palvelukartta.hel.fi/fi/embed/unit/68398?services=961,239&distance=100
+  Esimerkki: kävelyreitin lähellä olevat museot ja kahvilat sadan metrin etäisyydellä: 
 
+    https://palvelukartta.hel.fi/fi/embed/unit/68398?services=961,239&distance=100
+
+  `services` on lista halutuista palveluista ja `distance` haluttu etäisyys, jolta toimipisteet näytetään.
 
 ***
 
@@ -47,7 +50,7 @@ Upotusosoite on muodoltaan:
 
 ### Toimipisteet, jotka tarjoavat tiettyä palvelua
 
-Palvelun toimipisteet voidaan upottaa hakemalla Palvelukartalta palvelu haun kautta ja valitsemalla upotustyökalu.
+Palvelun toimipisteet voidaan upottaa hakemalla haluttu palvelu Palvelukartan haun kautta ja valitsemalla upotustyökalu.
 
 Upotusosoite on muodoltaan:
 
@@ -68,17 +71,33 @@ Vaihtoehtoisia parametreja palvelusivulle.
 </details>
 
 <details>
-  <summary>Omavalintainen joukko toimipisteitä</summary>
+  <summary>Vapaavalintainen joukko toimipisteitä</summary>
   
+  ### Vapaavalintainen joukko toimipisteitä
+
+  Halutut toimipisteet voidaan upottaa listaamalla niiden id:t seuraavalla tavalla:
+
+      https://palvelukartta.hel.fi/fi/embed/search?units=8215,51342,8264,32359
+
 </details>
 
 <details>
   <summary>Osoite ja sen lähipalvelut</summary>
   
-    http://palvelukartta.hel.fi/fi/embed/address/:municipality/:street/:number
+  ### Osoite ja sen lähipalvelut
+
+  Osoite voidaan upottaa hakemalla haluttu osoite Palvelukartan hausta ja valitsemalla upotustyökalu.
+
+    https://palvelukartta.hel.fi/fi/embed/address/:municipality/:street/:number
 
 `:municipality` on kunta, `:street` kadunnimi ja `:number` osoitteen
 numero-osa.
+
+  Oletuksena upotus näyttää myös osoitteen lähipalveluiden toimipisteet. Nämä voidaan halutessa piilottaa lisäämällä parametri `units=none`.
+
+    https://palvelukartta.hel.fi/fi/embed/address/helsinki/Eläintarhantie/3?units=none
+
+
 
 ***
 
