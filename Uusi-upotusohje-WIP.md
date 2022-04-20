@@ -182,7 +182,7 @@ halutun alueen kartalla, jonka pitää näkyä upotuksessa.
 
 ## Upotusparametrit
 
-Näillä yleisillä URL-parametreilla voidaan määrittää upotuksen asetuksia.
+Näillä yleisillä URL-parametreilla voidaan määrittää upotuksen asetuksia. Nämä voidaan myös määrittää Palvelukartan upotustyökalussa.
 
 ### Taustakartta
 Kaikissa upotusnäkymissä voi käyttää seuraavia valinnaisia
