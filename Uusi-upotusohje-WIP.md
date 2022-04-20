@@ -1,4 +1,18 @@
+# Palvelukartan upotusohjeet
+
+Palvelukartan yksittäisiä näkymiä voi upottaa osaksi mitä tahansa
+verkkosivua. 
+
+## Palvelukartan upotustyökalu
+
+Kun kartta on haluamassasi näkymässä, klikkaa sivun oikeassa
+yläkulmassa olevaa menu nappia. Menusta löytyy upotustyökalu. Pääset esikatselemaan, miltä äskeisen näkymän upotettu versio
+näyttäisi. Voit myös säätää upotuksen kokoa ja muita
+asetuksia. Lopuksi voit kopioida sivun alalaidassa olevan upotuskoodin
+osaksi haluamaasi sivua.
+
 ## Mahdolliset upottettavat näkymät
+Tässä listataan esimerkkejä mahdollisista upotettavista kohteista. Esimerkeissä kuvataan URL-osoite, jolla upotus muodostetaan. Mallia URL-osoitteen käytöstä upottamisessa voi ottaa Palvelukartan upotustyökalun upotuskoodista: https://palvelukartta.hel.fi/fi/embedder/
 
 <details>
   <summary>Yksittäinen toimipiste</summary>
@@ -9,7 +23,7 @@ Yksittäisen toimipisteen upotuksen voi luoda hakemalla haluttu toimipiste Palve
 
 Upotusosoite on muodoltaan:
 
-    http://palvelukartta.hel.fi/fi/embed/unit/:id
+    https://palvelukartta.hel.fi/fi/embed/unit/:id
 
 `:id` on toimipisteen tunnus.
 
@@ -36,7 +50,7 @@ Hakutulosjoukon voi upottaa tekemällä haluttu haku Palvelukartalla ja valitsem
 
 Upotusosoite on muodoltaan:
 
-     http://palvelukartta.hel.fi/fi/embed/search?q=:hakutermi
+     https://palvelukartta.hel.fi/fi/embed/search?q=:hakutermi
 
 `:hakutermi` on vapaatekstihaun parametri.
 
@@ -54,7 +68,7 @@ Palvelun toimipisteet voidaan upottaa hakemalla haluttu palvelu Palvelukartan ha
 
 Upotusosoite on muodoltaan:
 
-    http://palvelukartta.hel.fi/fi/embed/service/:id
+    https://palvelukartta.hel.fi/fi/embed/service/:id
 
 `:id` on palvelun tunnus.
 
@@ -97,8 +111,6 @@ numero-osa.
 
     https://palvelukartta.hel.fi/fi/embed/address/helsinki/Eläintarhantie/3?units=none
 
-
-
 ***
 
 </details>
@@ -111,7 +123,7 @@ Alueen upotus voidaan luoda siirtymällä Palvelukartan aluenäkymään, valitse
 
 Upotusosoite on muodoltaan:
 
-    http://palvelukartta.hel.fi/fi/embed/area?selected=health_station_district&lat=60.2049198&lng=24.8995213
+    https://palvelukartta.hel.fi/fi/embed/area?selected=health_station_district&lat=60.2049198&lng=24.8995213
 
 `selected` on alueen id (administrative division type palvelukartan rajapinnassa).
 
@@ -134,7 +146,7 @@ Maantieteellisten alueiden upotuksessa voidaan käyttää lisäarvoja, joiden av
 
 ### Tapahtumat ja niiden toimipisteet tapahtumatyypin mukaan
 
-    http://palvelukartta.hel.fi/fi/embed/search?events=yso:p4354
+    https://palvelukartta.hel.fi/fi/embed/search?events=yso:p4354
 
 Linked Events rajapinnan tapahtumien avainsanojen pohjalta voidaan luoda upotusnäkymä, joka näyttää tapahtumien toimipisteiden sijainnit ja listaa niiden tapahtumat. `events` arvolle voidaan antaa Linked Events rajapinnan avainsanan (keyword) id.
   
@@ -182,21 +194,6 @@ query-parametreja URL-osoittessa. Osa parametreista löytyy myös upotustyökalu
 |            |             |             | `accessible_map` | suurikontrastinen kartta |
 |            |             |             | `ortographic` | ortografinen ilmakuva |
 
-### Toimipisterajaus
-Niissä upotusnäkymissä, joissa URL-osoite ei muulla tavoin
-määrää näytettäviä toimipisteitä, voidaan lisäksi käyttää
-seuraavaa parametria.
-
-| Parametri | Oletusarvo | Kuvaus | Arvot | |
-|----------|-------|----------|--------|---|
-| `level`    | `none`  | mitä toimipisteitä näytetään | `all` | kaikki |
-|     |   | | `none` | ei mitään |
-|     |   | | `common` | yleisimmät julkiset palvelut |
-
-Arvoa `all` kannattaa välttää, sillä erilaisia toimipisteitä
-tulee helposti kartalle liikaa. Yleisimmät julkiset palvelut
-ovat koulut, terveysasemat ja päiväkodit.
-
 
 ### Kaupunki
 Kaupungit vot rajata asettamalla `city` parametrin. Jos parametria ei aseteta oletusarvoisesti rajausta kaupunkien mukaan ei tehdä. city=helsinki,espoo,kauniainen
@@ -225,6 +222,25 @@ upotuksen on pidettävä sisällään _vähintään_ määritellyt
 parametrit, mutta upotuksen koosta ja muodosta riippuen
 se voi sisältää laajemmankin alueen.
 
+### Toimipisterajaus
+Niissä upotusnäkymissä, joissa URL-osoite ei muulla tavoin
+määrää näytettäviä toimipisteitä, voidaan lisäksi käyttää
+seuraavaa parametria.
+
+| Parametri | Oletusarvo | Kuvaus | Arvot | |
+|----------|-------|----------|--------|---|
+| `level`    | `none`  | mitä toimipisteitä näytetään | `all` | kaikki |
+|     |   | | `none` | ei mitään |
+|     |   | | `common` | yleisimmät julkiset palvelut |
+
+Arvoa `all` kannattaa välttää, sillä erilaisia toimipisteitä
+tulee helposti kartalle liikaa. Yleisimmät julkiset palvelut
+ovat koulut, terveysasemat ja päiväkodit.
+
+### Toimipistelistan näyttäminen upotuksessa
+Upotuksessa näkyvät toimipisteet voidaan myös näyttää listana upotuksen sisällä kartan vieressä. Tämä mahdollistaa upotuksen tiedon saamisen saavutettavasti apuvälineiden avulla. Listan näyttäminen onnistuu parametrilla `show_list=true` Esimerkiksi:
+
+    https://palvelukartta.hel.fi/fi/embed/search?q=kirjastot&show_list=true
 
 ### Toimipisteiden piilottaminen
 Jos toimipisteet haluaa piilottaa onnistuu se `units=none` parametrilla
