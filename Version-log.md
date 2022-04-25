@@ -2,6 +2,9 @@
 
 ## develop
 
+## v1.2.31
+- [#804](https://github.com/City-of-Helsinki/servicemap-ui/pull/804) Added new option for placing unit list on bottom of the embedded map.
+
 ## v1.2.30
 - [#800](https://github.com/City-of-Helsinki/servicemap-ui/pull/800) Added concurrent search to embedded multiple services fetch
 - [#799](https://github.com/City-of-Helsinki/servicemap-ui/pull/799) New embedded view unit list feature
