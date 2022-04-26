@@ -135,7 +135,7 @@ numero-osa.
 </details>
 
 <details>
-  <summary>Alueen upotus (Terveysasema-alue, oppilaaksiottoalue, kauounginosa ym.)</summary>
+  <summary>Alueen upotus (Terveysasema-alue, oppilaaksiottoalue, kaupunginosa ym.)</summary>
 
 ### Palvelualueen upotus
 Alueen upotus voidaan luoda siirtymällä Palvelukartan aluenäkymään, valitsemalla haluttu alue ja sen jälkeen valitsemalla upotustyökalu. Aluenäkymässä voidaan myös valita osoite, jos halutaan tarkastella tietyn osoitteen palvelualuetta.
