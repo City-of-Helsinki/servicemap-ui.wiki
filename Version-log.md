@@ -1,6 +1,8 @@
 # Version log
 
 ## develop
+- [#802](https://github.com/City-of-Helsinki/servicemap-ui/pull/802) Bump moment from 2.29.1 to 2.29.2
+- [#803](https://github.com/City-of-Helsinki/servicemap-ui/pull/803) Bump urijs from 1.19.10 to 1.19.11
 
 ## v1.2.31
 - [#804](https://github.com/City-of-Helsinki/servicemap-ui/pull/804) Added new option for placing unit list on bottom of the embedded map.
