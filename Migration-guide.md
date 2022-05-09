@@ -1,4 +1,4 @@
-# General
+# Migration guide
 Here is list of breaking changes for new versions.
 
 ## v1.3.0
