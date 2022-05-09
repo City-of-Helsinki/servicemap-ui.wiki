@@ -6,6 +6,11 @@
 - [#809](https://github.com/City-of-Helsinki/servicemap-ui/pull/809) Feature: Use digitransit for route link if destination is outside of specified municipalities
 - [#810](https://github.com/City-of-Helsinki/servicemap-ui/pull/810) Optimization: Export components from index file
 
+**Breaking Changes**
+- [#811](https://github.com/City-of-Helsinki/servicemap-ui/pull/811) Fix route planner links to use environment variables and change texts
+  - Translation key changes
+
+
 
 ## v1.2.31
 - [#804](https://github.com/City-of-Helsinki/servicemap-ui/pull/804) Added new option for placing unit list on bottom of the embedded map.
