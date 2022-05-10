@@ -5,6 +5,7 @@
 - [#803](https://github.com/City-of-Helsinki/servicemap-ui/pull/803) Bump urijs from 1.19.10 to 1.19.11
 - [#809](https://github.com/City-of-Helsinki/servicemap-ui/pull/809) Feature: Use digitransit for route link if destination is outside of specified municipalities
 - [#810](https://github.com/City-of-Helsinki/servicemap-ui/pull/810) Optimization: Export components from index file
+- [#808](https://github.com/City-of-Helsinki/servicemap-ui/pull/808) Fix duplicate period services 
 
 **Breaking Changes** - See [migration guide](https://github.com/City-of-Helsinki/servicemap-ui/wiki/Migration-guide#moving-to-v130)
 - [#811](https://github.com/City-of-Helsinki/servicemap-ui/pull/811) Fix route planner links to use environment variables and change texts
