@@ -3,7 +3,8 @@
 ## develop
 
 
-v1.3.0
+## v1.3.0
+
 - [#802](https://github.com/City-of-Helsinki/servicemap-ui/pull/802) Bump moment from 2.29.1 to 2.29.2
 - [#803](https://github.com/City-of-Helsinki/servicemap-ui/pull/803) Bump urijs from 1.19.10 to 1.19.11
 - [#809](https://github.com/City-of-Helsinki/servicemap-ui/pull/809) Feature: Use digitransit for route link if destination is outside of specified municipalities
