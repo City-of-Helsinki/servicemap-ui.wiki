@@ -1,7 +1,7 @@
 # Version log
 
 ## develop
-
+- [#813](https://github.com/City-of-Helsinki/servicemap-ui/pull/813) Library updates
 
 ## v1.3.0
 
