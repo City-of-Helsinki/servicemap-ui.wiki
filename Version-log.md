@@ -1,9 +1,11 @@
 # Version log
 
-## develop
+## develop - RC v1.4.0
 - [#813](https://github.com/City-of-Helsinki/servicemap-ui/pull/813) Library updates
-- [#817](https://github.com/City-of-Helsinki/servicemap-ui/pull/817) Update material UI and fix broken jest tests
 - [#818](https://github.com/City-of-Helsinki/servicemap-ui/pull/818) Fix unit address texts fro unit outside of capital area
+
+**Breaking Changes** - See [migration guide](https://github.com/City-of-Helsinki/servicemap-ui/wiki/Migration-guide#moving-to-v140)
+- [#817](https://github.com/City-of-Helsinki/servicemap-ui/pull/817) Update material UI and fix broken jest tests
 
 ## v1.3.0
 
