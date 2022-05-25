@@ -2,6 +2,7 @@
 
 ## develop
 - [#813](https://github.com/City-of-Helsinki/servicemap-ui/pull/813) Library updates
+- [#818](https://github.com/City-of-Helsinki/servicemap-ui/pull/818) Fix unit address texts fro unit outside of HSL area
 
 ## v1.3.0
 
