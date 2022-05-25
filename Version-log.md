@@ -3,6 +3,7 @@
 ## develop - RC v1.4.0
 - [#813](https://github.com/City-of-Helsinki/servicemap-ui/pull/813) Library updates
 - [#818](https://github.com/City-of-Helsinki/servicemap-ui/pull/818) Fix unit address texts fro unit outside of capital area
+- [#819](https://github.com/City-of-Helsinki/servicemap-ui/pull/819) Fix contrast map highlighted marker not using theme correctly
 
 **Breaking Changes** - See [migration guide](https://github.com/City-of-Helsinki/servicemap-ui/wiki/Migration-guide#moving-to-v140)
 - [#817](https://github.com/City-of-Helsinki/servicemap-ui/pull/817) Update material UI and fix broken jest tests
