@@ -5,6 +5,7 @@
 - [#818](https://github.com/City-of-Helsinki/servicemap-ui/pull/818) Fix unit address texts fro unit outside of capital area
 - [#819](https://github.com/City-of-Helsinki/servicemap-ui/pull/819) Fix contrast map highlighted marker not using theme correctly
 - [#822](https://github.com/City-of-Helsinki/servicemap-ui/pull/822) Fix browser tests to follow new MaterialUI changes
+- [#823](https://github.com/City-of-Helsinki/servicemap-ui/pull/823) Fix MaterialUI theme handling to follow v5
 
 **Breaking Changes** - See [migration guide](https://github.com/City-of-Helsinki/servicemap-ui/wiki/Migration-guide#moving-to-v140)
 - [#817](https://github.com/City-of-Helsinki/servicemap-ui/pull/817) Update material UI and fix broken jest tests
