@@ -1,7 +1,8 @@
 # Version log
 
 
-## develop
+## develop - RC v1.4.1
+- [#824](https://github.com/City-of-Helsinki/servicemap-ui/pull/824) Fix home logo aria label to include image text
 
 ## v1.4.0
 
