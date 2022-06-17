@@ -6,6 +6,7 @@
 - [#828](https://github.com/City-of-Helsinki/servicemap-ui/pull/828) Fix tool menu accessibility focus and menu closing functionality
 - [15d0d73](https://github.com/City-of-Helsinki/servicemap-ui/commit/15d0d734f533322b8909ea5afc6bae71ca62d69d) Remove node v12 tests from CI workflow
 - [#832](https://github.com/City-of-Helsinki/servicemap-ui/pull/832) Fix embedder tool crash on area page
+- [#830](https://github.com/City-of-Helsinki/servicemap-ui/pull/830) Bump minimist to 1.2.6
 
 ## v1.4.0
 
