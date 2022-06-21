@@ -8,6 +8,7 @@
 - [#828](https://github.com/City-of-Helsinki/servicemap-ui/pull/828) Fix tool menu accessibility focus and menu closing functionality
 - [#830](https://github.com/City-of-Helsinki/servicemap-ui/pull/830) Bump minimist to 1.2.6
 - [#832](https://github.com/City-of-Helsinki/servicemap-ui/pull/832) Fix embedder tool crash on area page
+- [#833](https://github.com/City-of-Helsinki/servicemap-ui/pull/833) Restructure browser test directory
 
 ## v1.4.0
 
