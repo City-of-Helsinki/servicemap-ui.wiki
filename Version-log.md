@@ -9,7 +9,9 @@
 - [#830](https://github.com/City-of-Helsinki/servicemap-ui/pull/830) Bump minimist to 1.2.6
 - [#832](https://github.com/City-of-Helsinki/servicemap-ui/pull/832) Fix embedder tool crash on area page
 - [#833](https://github.com/City-of-Helsinki/servicemap-ui/pull/833) Restructure browser test directory
+- [#834](https://github.com/City-of-Helsinki/servicemap-ui/pull/834) Fix link accessibility issues
 - [#837](https://github.com/City-of-Helsinki/servicemap-ui/pull/837) Move map tests to one file
+
 
 ## v1.4.0
 
