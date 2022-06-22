@@ -5,6 +5,7 @@
 - [15d0d73](https://github.com/City-of-Helsinki/servicemap-ui/commit/15d0d734f533322b8909ea5afc6bae71ca62d69d) Remove node v12 tests from CI workflow
 - [#824](https://github.com/City-of-Helsinki/servicemap-ui/pull/824) Fix home logo aria label to include image text
 - [#825](https://github.com/City-of-Helsinki/servicemap-ui/pull/825) Add better label for result order select element
+- [#826](https://github.com/City-of-Helsinki/servicemap-ui/pull/826) Fix aria-current attributes for top bar
 - [#828](https://github.com/City-of-Helsinki/servicemap-ui/pull/828) Fix tool menu accessibility focus and menu closing functionality
 - [#830](https://github.com/City-of-Helsinki/servicemap-ui/pull/830) Bump minimist to 1.2.6
 - [#832](https://github.com/City-of-Helsinki/servicemap-ui/pull/832) Fix embedder tool crash on area page
