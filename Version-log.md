@@ -4,6 +4,7 @@
 ## develop
 - [#839](https://github.com/City-of-Helsinki/servicemap-ui/pull/839) Fix test environment embedder crash issue
 - [#844](https://github.com/City-of-Helsinki/servicemap-ui/pull/844) Change hearing map fetching to use new fetch solution
+- [#842](https://github.com/City-of-Helsinki/servicemap-ui/pull/842) Fix iOS scroll bug
 
 ## v1.4.1
 - [15d0d73](https://github.com/City-of-Helsinki/servicemap-ui/commit/15d0d734f533322b8909ea5afc6bae71ca62d69d) Remove node v12 tests from CI workflow
