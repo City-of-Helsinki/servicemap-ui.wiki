@@ -9,6 +9,7 @@
 - [#843](https://github.com/City-of-Helsinki/servicemap-ui/pull/843) [#847](https://github.com/City-of-Helsinki/servicemap-ui/pull/847) Library updates
 - [#845](https://github.com/City-of-Helsinki/servicemap-ui/pull/845) Add unit view browser tests
 - [#845](https://github.com/City-of-Helsinki/servicemap-ui/pull/846) Fix duplicate key error
+. [#848](https://github.com/City-of-Helsinki/servicemap-ui/pull/848) Fix tabindex prop type error
 
 ## v1.4.1
 - [15d0d73](https://github.com/City-of-Helsinki/servicemap-ui/commit/15d0d734f533322b8909ea5afc6bae71ca62d69d) Remove node v12 tests from CI workflow
