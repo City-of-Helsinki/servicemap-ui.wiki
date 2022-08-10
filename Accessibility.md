@@ -49,6 +49,7 @@ Tool for checking contrast [https://webaim.org/resources/contrastchecker/](https
 ## Elements
 ### Headings
 * Use Headings (h1,h2) to structure your site in meaningful way. Screen readers have a way to move from heading to heading or next heading2 etc. So headings should be used in a way that allows screen reader users to move in a meaningful way.
+* Since Servicemap is a SPA (Single Page Application) it was decided that h1 is always title of the application.
 * *DO NOT* use h1,h2... for styling purposes. Headings are meant to be used for structural purposes as landmarks etc.
 ### Buttons
 * Use button elements or roles when the click doesn't take user to a new page or position in page.
