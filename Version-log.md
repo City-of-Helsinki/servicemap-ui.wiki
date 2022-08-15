@@ -12,6 +12,7 @@
 - [#845](https://github.com/City-of-Helsinki/servicemap-ui/pull/846) Fix duplicate key error
 - [#848](https://github.com/City-of-Helsinki/servicemap-ui/pull/848) Fix tabindex prop type error
 - [#850](https://github.com/City-of-Helsinki/servicemap-ui/pull/850) Improve settings view browser tests to check focus movement and test settings sections
+- [#851](https://github.com/City-of-Helsinki/servicemap-ui/pull/851) Improve address view browser tests
 - [#853](https://github.com/City-of-Helsinki/servicemap-ui/pull/853) Fix issue with unit page tests
 
 ## v1.4.1
