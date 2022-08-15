@@ -6,6 +6,7 @@
 - [#844](https://github.com/City-of-Helsinki/servicemap-ui/pull/844) Change hearing map fetching to use new fetch solution
 - [#842](https://github.com/City-of-Helsinki/servicemap-ui/pull/842) Fix iOS scroll bug
 - [#829](https://github.com/City-of-Helsinki/servicemap-ui/pull/829) Use MUI's new styled utility of AddressSearchBar
+- [#836](https://github.com/City-of-Helsinki/servicemap-ui/pull/836) Improve feedback form accessibility
 - [#843](https://github.com/City-of-Helsinki/servicemap-ui/pull/843) [#847](https://github.com/City-of-Helsinki/servicemap-ui/pull/847) Library updates
 - [#845](https://github.com/City-of-Helsinki/servicemap-ui/pull/845) Add unit view browser tests
 - [#845](https://github.com/City-of-Helsinki/servicemap-ui/pull/846) Fix duplicate key error
