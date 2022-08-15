@@ -11,6 +11,7 @@
 - [#845](https://github.com/City-of-Helsinki/servicemap-ui/pull/845) Add unit view browser tests
 - [#845](https://github.com/City-of-Helsinki/servicemap-ui/pull/846) Fix duplicate key error
 - [#848](https://github.com/City-of-Helsinki/servicemap-ui/pull/848) Fix tabindex prop type error
+- [#849](https://github.com/City-of-Helsinki/servicemap-ui/pull/849) Improve home view tests to check paper button functionality
 - [#850](https://github.com/City-of-Helsinki/servicemap-ui/pull/850) Improve settings view browser tests to check focus movement and test settings sections
 - [#851](https://github.com/City-of-Helsinki/servicemap-ui/pull/851) Improve address view browser tests
 - [#852](https://github.com/City-of-Helsinki/servicemap-ui/pull/852) Fix keyboard navigation focus highlight in buttons when using click
