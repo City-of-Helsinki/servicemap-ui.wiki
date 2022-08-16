@@ -16,6 +16,7 @@
 - [#851](https://github.com/City-of-Helsinki/servicemap-ui/pull/851) Improve address view browser tests
 - [#852](https://github.com/City-of-Helsinki/servicemap-ui/pull/852) Fix keyboard navigation focus highlight in buttons when using click
 - [#853](https://github.com/City-of-Helsinki/servicemap-ui/pull/853) Fix issue with unit page tests
+- [#854](https://github.com/City-of-Helsinki/servicemap-ui/pull/854) Refactor division tests to embed tests
 
 ## v1.4.1
 - [15d0d73](https://github.com/City-of-Helsinki/servicemap-ui/commit/15d0d734f533322b8909ea5afc6bae71ca62d69d) Remove node v12 tests from CI workflow
