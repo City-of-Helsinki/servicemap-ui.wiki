@@ -18,6 +18,7 @@
 - [#853](https://github.com/City-of-Helsinki/servicemap-ui/pull/853) Fix issue with unit page tests
 - [#854](https://github.com/City-of-Helsinki/servicemap-ui/pull/854) Refactor division tests to embed tests
 - [#855](https://github.com/City-of-Helsinki/servicemap-ui/pull/855) Refactor and update service view browser tests
+- [#856](https://github.com/City-of-Helsinki/servicemap-ui/pull/856) Add browser tests for service tree page
 
 ## v1.4.1
 - [15d0d73](https://github.com/City-of-Helsinki/servicemap-ui/commit/15d0d734f533322b8909ea5afc6bae71ca62d69d) Remove node v12 tests from CI workflow
