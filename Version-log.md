@@ -2,6 +2,8 @@
 
 
 ## develop
+
+## v1.4.2
 - [#839](https://github.com/City-of-Helsinki/servicemap-ui/pull/839) Fix test environment embedder crash issue
 - [#844](https://github.com/City-of-Helsinki/servicemap-ui/pull/844) Change hearing map fetching to use new fetch solution
 - [#842](https://github.com/City-of-Helsinki/servicemap-ui/pull/842) Fix iOS scroll bug
