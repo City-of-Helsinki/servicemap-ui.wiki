@@ -3,6 +3,7 @@
 
 ## develop
 - [4eb9f3c](https://github.com/City-of-Helsinki/servicemap-ui/commit/4eb9f3cccb130bd4977c82b6b842e44a31a3238d) Fix issue with matomo tracking being considered active since url and site id were strings of undefined text
+- [#858](https://github.com/City-of-Helsinki/servicemap-ui/pull/858) Update search tests and improve jest testing usability by refactoring certain repeating code to single file
 
 ## v1.4.2
 - [#839](https://github.com/City-of-Helsinki/servicemap-ui/pull/839) Fix test environment embedder crash issue
