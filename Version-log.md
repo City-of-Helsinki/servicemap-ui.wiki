@@ -7,6 +7,7 @@
 - [#859](https://github.com/City-of-Helsinki/servicemap-ui/pull/859) Clean up unused tests
 - [#862](https://github.com/City-of-Helsinki/servicemap-ui/pull/862) Add informative text for service tree view
 - [#863](https://github.com/City-of-Helsinki/servicemap-ui/pull/863) Optimize by refactoring jest providers to single file
+- [#835](https://github.com/City-of-Helsinki/servicemap-ui/pull/835) Fix large font accessibility
 
 ## v1.4.2
 - [#839](https://github.com/City-of-Helsinki/servicemap-ui/pull/839) Fix test environment embedder crash issue
