@@ -11,6 +11,7 @@
 - [#863](https://github.com/City-of-Helsinki/servicemap-ui/pull/863) Optimize by refactoring jest providers to single file
 - [#835](https://github.com/City-of-Helsinki/servicemap-ui/pull/835) Fix large font accessibility
 - [#865](https://github.com/City-of-Helsinki/servicemap-ui/pull/865) Fix broken pagination tests and navigation aria attributes
+- [#841](https://github.com/City-of-Helsinki/servicemap-ui/pull/841) Add unit info view to embedded unit views
 
 
 ## v1.4.2
