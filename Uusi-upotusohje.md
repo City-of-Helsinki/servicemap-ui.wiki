@@ -128,7 +128,7 @@ numero-osa.
 
   Oletuksena upotus näyttää myös osoitteen lähipalveluiden toimipisteet. Nämä voidaan halutessa piilottaa lisäämällä parametri `units=none`.
 
-    https://palvelukartta.hel.fi/fi/embed/address/helsinki/Eläintarhantie/3?units=none
+    https://palvelukartta.hel.fi/fi/embed/address/helsinki/Eläintarhantie 3/?units=none
 
 ***
 
