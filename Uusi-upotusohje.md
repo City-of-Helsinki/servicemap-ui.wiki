@@ -121,9 +121,9 @@ Upotusosoite on muodoltaan:
 
   Osoite voidaan upottaa hakemalla haluttu osoite Palvelukartan hausta ja valitsemalla upotustyökalu.
 
-    https://palvelukartta.hel.fi/fi/embed/address/:municipality/:street/:number
+    https://palvelukartta.hel.fi/fi/embed/address/:municipality/:address/
 
-`:municipality` on kunta, `:street` kadunnimi ja `:number` osoitteen
+`:municipality` on kunta ja `: address ` on osoite
 numero-osa.
 
   Oletuksena upotus näyttää myös osoitteen lähipalveluiden toimipisteet. Nämä voidaan halutessa piilottaa lisäämällä parametri `units=none`.
