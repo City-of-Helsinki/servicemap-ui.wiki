@@ -2,6 +2,7 @@
 
 
 ## develop
+- [#869](https://github.com/City-of-Helsinki/servicemap-ui/pull/869) Address search bar improvements
 
 ## v1.5.0
 - [4eb9f3c](https://github.com/City-of-Helsinki/servicemap-ui/commit/4eb9f3cccb130bd4977c82b6b842e44a31a3238d) Fix issue with matomo tracking being considered active since url and site id were strings of undefined text
