@@ -2,6 +2,8 @@
 
 
 ## develop
+
+## v1.5.2
 - [#869](https://github.com/City-of-Helsinki/servicemap-ui/pull/869) Address search bar improvements
 - [#868](https://github.com/City-of-Helsinki/servicemap-ui/pull/868) Embedded view fixes
 - [#870](https://github.com/City-of-Helsinki/servicemap-ui/pull/870) Remove redirect fetch
