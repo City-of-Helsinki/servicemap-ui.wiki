@@ -147,7 +147,7 @@ Vaihtoehtoiset arvot: `lat` valitun osoiteen latitude-koordinaatti ja `lng` vali
 numero-osa.
 
 ### Maantieteellisen alueen upotus
-    https://palvelukartta.hel.fi/fi/embedder/area?selected=neighborhood&districts=ocd-division/country:fi/kunta:helsinki/kaupunginosa:012,ocd-division/country:fi/kunta:helsinki/kaupunginosa:006&services=57,125,155
+    https://palvelukartta.hel.fi/fi/embed/area?selected=neighborhood&districts=ocd-division/country:fi/kunta:helsinki/kaupunginosa:012,ocd-division/country:fi/kunta:helsinki/kaupunginosa:006&services=57,125,155
 Maantieteellisten alueiden upotuksessa voidaan käyttää lisäarvoja, joiden avulla näytetään tiettyjä alueita ja niiden toimipisteitä:
 
 * `districts` on lista alueiden id:istä (administrative division palvelukartan rajapinnassa), joka määrittää mitkä alueet ovat valittuna.
