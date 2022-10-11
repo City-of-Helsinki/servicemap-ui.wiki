@@ -2,6 +2,9 @@
 
 
 ## develop
+- [#879](https://github.com/City-of-Helsinki/servicemap-ui/pull/879) Fix some search history bugs
+- [#880](https://github.com/City-of-Helsinki/servicemap-ui/pull/880) Update embedded view tests
+- [#882](https://github.com/City-of-Helsinki/servicemap-ui/pull/882) Fix accessibility sorting
 
 ## v1.5.2
 - [#869](https://github.com/City-of-Helsinki/servicemap-ui/pull/869) Address search bar improvements
