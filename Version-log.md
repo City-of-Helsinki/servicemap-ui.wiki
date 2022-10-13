@@ -2,7 +2,7 @@
 
 
 ## develop
-
+- [#891](https://github.com/City-of-Helsinki/servicemap-ui/pull/891) Show opening hour object values in unit view
 ## v1.5.3
 - [#879](https://github.com/City-of-Helsinki/servicemap-ui/pull/879) Fix some search history bugs
 - [#880](https://github.com/City-of-Helsinki/servicemap-ui/pull/880) Update embedded view tests
