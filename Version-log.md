@@ -2,7 +2,11 @@
 
 
 ## develop
+
 ## v1.5.4
+- Update libraries
+- Remove old Servicemap link from front page
+
 - [#891](https://github.com/City-of-Helsinki/servicemap-ui/pull/891) Show opening hour object values in unit view
 ## v1.5.3
 - [#879](https://github.com/City-of-Helsinki/servicemap-ui/pull/879) Fix some search history bugs
