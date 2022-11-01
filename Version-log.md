@@ -2,6 +2,7 @@
 
 
 ## develop
+## v1.6.0
 - [#893](https://github.com/City-of-Helsinki/servicemap-ui/pull/893) New feature statistical geometry
 
 ## v1.5.5
