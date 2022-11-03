@@ -2,6 +2,8 @@
 
 
 ## develop
+- [#912](https://github.com/City-of-Helsinki/servicemap-ui/pull/912) New styles for area view accordion listing
+
 ## v1.6.0
 - [#893](https://github.com/City-of-Helsinki/servicemap-ui/pull/893) New feature statistical geometry
 
