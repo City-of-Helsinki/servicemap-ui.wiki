@@ -1,8 +1,15 @@
 # Version log
 
 
-## develop
+## develop - RC v1.7.0
 - [#912](https://github.com/City-of-Helsinki/servicemap-ui/pull/912) New styles for area view accordion listing
+- [#914](https://github.com/City-of-Helsinki/servicemap-ui/pull/914) New simple pageview tracking
+
+Deployment notes:
+* Environment variables must be checked on deployment
+  * SERVICEMAP_API="{baseUrl}"
+    * contains base url without slash at the end
+  * SERVICEMAP_API_VERSION="v2"
 
 ## v1.6.0
 - [#893](https://github.com/City-of-Helsinki/servicemap-ui/pull/893) New feature statistical geometry
