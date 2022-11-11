@@ -9,7 +9,10 @@ Deployment notes:
 * Environment variables must be checked on deployment
   * SERVICEMAP_API="{baseUrl}"
     * contains base url without slash at the end
-  * SERVICEMAP_API_VERSION="v2"
+  * SERVICEMAP_API_VERSION="/v2"
+    * Requires dash as prefix
+  * FEATURE_SERVICEMAP_PAGE_TRACKING="true"
+    * Feature is hidden behind feature flag which needs to be set true in order of it working
 
 ## v1.6.0
 - [#893](https://github.com/City-of-Helsinki/servicemap-ui/pull/893) New feature statistical geometry
