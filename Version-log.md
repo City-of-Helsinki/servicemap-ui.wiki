@@ -1,6 +1,11 @@
 # Version log
 
 
+NOTE: Version log is maintained in the [releases](https://github.com/City-of-Helsinki/servicemap-ui/releases) page from now on
+
+
+
+
 ## develop - RC v1.7.0
 - [#912](https://github.com/City-of-Helsinki/servicemap-ui/pull/912) New styles for area view accordion listing
 - [#914](https://github.com/City-of-Helsinki/servicemap-ui/pull/914) New simple pageview tracking
