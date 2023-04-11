@@ -119,7 +119,9 @@ Upotusosoite on muodoltaan:
   
   ### Osoite ja sen lähipalvelut
 
-  Osoite voidaan upottaa hakemalla haluttu osoite Palvelukartan hausta ja valitsemalla upotustyökalu.
+  Osoite voidaan upottaa hakemalla haluttu osoite Palvelukartan hausta ja valitsemalla upotustyökalu. 
+  
+  Esimerkki upotetusta osoitteesta:
 
     https://palvelukartta.hel.fi/fi/embed/address/helsinki/Eläintarhantie 3/
 
