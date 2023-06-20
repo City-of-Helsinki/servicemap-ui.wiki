@@ -1,6 +1,8 @@
 # Application version
 Palvelukartta project uses semantic versioning numbers (vx.y.z, for example v2.0.8). Application version is displayed on "Info page" https://palvelukartta.hel.fi/fi/info. Displayed information contains the application version (a.k.a tag) and short commit sha (8 characters). For example it might read (`Version: v2.0.8 - d92d244d`) Application version is the latest tag counted from "the build commit". Commit sha is the sha of "the build commit".
 
+Tag and commit information is read by custom plugin during webpack build. It defines variables `GIT_TAG` and `GIT_COMMIT`.
+
 # Branches
 Production environment follows `master` branch. Test environment follows `develop` branch. New commits, features, fixes, etc are pushed / merged to `develop` branch.
 
